@@ -37,8 +37,7 @@ jobs:
         # gate. The model path is exercised by the nightly run.
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install -e '.[crawl,dev]'
+          uv sync --locked --python 3.12 --extra crawl --extra dev
 
       - name: Run the tests
         run: uv run pytest -q -m "not model"

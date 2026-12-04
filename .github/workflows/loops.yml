@@ -31,8 +31,7 @@ jobs:
       - name: Install the pipeline
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install -e '.[crawl]'
+          uv sync --locked --python 3.12 --extra crawl
 
       - name: Plan the loops
         id: plan
@@ -66,8 +65,7 @@ jobs:
       - name: Install the pipeline
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install -e '.[crawl]'
+          uv sync --locked --python 3.12 --extra crawl
 
       - name: Fetch and extract this loop's feeds
         env:
@@ -116,11 +114,7 @@ jobs:
       - name: Install the pipeline
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install --index-strategy unsafe-best-match \
-            --extra-index-url https://download.pytorch.org/whl/cpu \
-            "torch>=2.0" "laya>=0.3.20"
-          uv pip install -e '.[crawl,model,ocr,dev]'
+          uv sync --locked --python 3.12 --extra crawl --extra model --extra ocr --extra dev
 
       - name: Download every loop's downloads
         # With no loop artifacts the merge below finds nothing and the run ends

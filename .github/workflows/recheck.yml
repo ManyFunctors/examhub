@@ -65,14 +65,7 @@ jobs:
       - name: Install the pipeline
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          # CPU-only torch first. The default PyPI wheel drags in ~2.5 GB of
-          # CUDA libraries for a runner that has no GPU, and the download
-          # alone is most of this job's wall clock.
-          uv pip install --index-strategy unsafe-best-match \
-            --extra-index-url https://download.pytorch.org/whl/cpu \
-            "torch>=2.0" "laya>=0.3.20"
-          uv pip install -e '.[crawl,model,ocr,dev]'
+          uv sync --locked --python 3.12 --extra crawl --extra model --extra ocr --extra dev
 
       - name: Install tesseract
         run: |

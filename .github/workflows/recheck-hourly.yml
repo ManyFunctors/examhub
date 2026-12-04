@@ -46,8 +46,7 @@ jobs:
         # stay cheap, since it runs every hour and is a no-op almost every time.
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install -e '.[dev]'
+          uv sync --locked --python 3.12 --extra dev
 
       - name: Anything due within a day?
         id: pick
@@ -59,10 +58,7 @@ jobs:
       - name: Install the model and OCR extras
         if: steps.pick.outputs.sources != ''
         run: |
-          uv pip install --index-strategy unsafe-best-match \
-            --extra-index-url https://download.pytorch.org/whl/cpu \
-            "torch>=2.0" "laya>=0.3.20"
-          uv pip install -e '.[crawl,model,ocr]'
+          uv sync --locked --python 3.12 --extra crawl --extra model --extra ocr --extra dev
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-hin tesseract-ocr-mar tesseract-ocr-ben tesseract-ocr-guj tesseract-ocr-kan tesseract-ocr-mal tesseract-ocr-ori tesseract-ocr-pan tesseract-ocr-tam tesseract-ocr-tel tesseract-ocr-asm tesseract-ocr-urd ocrmypdf
 
@@ -112,7 +108,6 @@ jobs:
         run: |
           set +e
           ok=true
-          uv pip install -q -e '.[dev]'
           uv run pytest -q -m "not model" || ok=false
           uv run python -m examhub_pipeline catalogue lint || ok=false
           (cd site && TZ=Asia/Kolkata hugo --gc --minify --baseURL "/" && node tools/check-home.mjs public) || ok=false
