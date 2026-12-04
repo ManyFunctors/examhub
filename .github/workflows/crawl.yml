@@ -45,8 +45,7 @@ jobs:
       - name: Install
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install -e '.[crawl,dev,ocr]'
+          uv sync --locked --python 3.12 --extra crawl --extra dev --extra ocr
 
       - name: Firefox and geckodriver
         # Both ship on ubuntu-latest; settings.py finds geckodriver through

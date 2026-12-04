@@ -1,0 +1,10 @@
+# Upgrades arrive as a weekly pull request, so tests run before they are used.
+version: 2
+updates:
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      python:
+        patterns: ["*"]

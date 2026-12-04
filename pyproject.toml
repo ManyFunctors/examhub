@@ -29,7 +29,7 @@ dependencies = [
 ocr = ["pytesseract>=0.3.10", "pillow>=10.0"]
 # The verification layer. Heavy: pulls torch + transformers. The pipeline runs
 # without it -- everything lands as `not_validated` and is flagged for review.
-model = ["laya>=0.3.20"]
+model = ["laya>=0.3.20", "torch>=2.0"]
 # The catalogue crawler: feeds, URL health. Headless Firefox (via selenium and
 # geckodriver, both preinstalled on GitHub's ubuntu runners) is used only for
 # feeds marked `render = "browser"`.
@@ -50,6 +50,15 @@ DataModel = "https://github.com/manyfunctors/examhub/blob/main/docs/data-model-n
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+# runners have no GPU: the CPU wheels avoid ~2.5 GB of CUDA libraries
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/examhub_pipeline"]

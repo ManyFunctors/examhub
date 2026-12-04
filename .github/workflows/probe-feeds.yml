@@ -36,8 +36,7 @@ jobs:
       - name: Install
         run: |
           uv python install 3.12
-          uv venv --python 3.12
-          uv pip install -e '.[crawl]'
+          uv sync --locked --python 3.12 --extra crawl
 
       - name: Look at pages
         if: inputs.pages != ''
