@@ -88,8 +88,15 @@ def _exam_window(rec: dict) -> tuple[dict, str] | None:
     return (win, path) if win is not None else None
 
 
+def pooled(exam_id: object) -> bool:
+    """A catch-all id ("jk-jkssb-other") pools unrelated recruitments: its profile speaks for none."""
+    return str(exam_id).endswith("-other")
+
+
 def fill_record(rec: dict, profile: dict, *, same_cycle_records: int) -> list[str]:
     """Fill one record from its exam's profile. Returns what was written."""
+    if pooled(rec.get("exam_id")):
+        return []
     cycle = _year(rec.get("cycle"))
     if cycle is None or _year(profile.get("cycle")) != cycle:
         return []
@@ -235,7 +242,7 @@ def attach_notices(rec: dict, notices: list[dict], *, same_cycle_records: int) -
     (a series split into posts) cannot say which record a notice belongs to."""
     year = _year(rec.get("cycle"))
     exam = rec.get("exam_id")
-    can_add = not (year is None or same_cycle_records != 1 or exam in SENTINELS)
+    can_add = not (year is None or same_cycle_records != 1 or exam in SENTINELS or pooled(exam))
     links = rec.get("links")
     if not isinstance(links, dict) or not isinstance(links.get("documents"), list):
         return []

@@ -221,3 +221,10 @@ def test_born_between_dates_fill_the_age_rule():
     age = rec["eligibility"][0]["age"]
     assert notes and str(age["age_born_from"]) == "1994-08-02" and str(age["age_born_to"]) == "2005-08-01"
     assert str(age["age_as_of"]) == "2026-08-01" and age["applies"] == "yes"
+
+
+def test_a_catch_all_exam_never_fills_a_record():
+    r = rec()
+    r["exam_id"] = "jk-jkssb-other"
+    p = profile(**dates(registration_deadline={"until": "2026-10-28"}))
+    assert profile_fill.fill_record(r, p, same_cycle_records=1) == []
