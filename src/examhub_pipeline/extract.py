@@ -146,15 +146,6 @@ def _chunk_text(text: str, size: int, overlap: int) -> list[str]:
 # --------------------------------------------------------------------------
 
 
-def _selectolax():
-    try:
-        from selectolax.parser import HTMLParser  # noqa: F401
-
-        return HTMLParser
-    except Exception:  # pragma: no cover - optional at runtime
-        return None
-
-
 def html_to_text(html: str, base_url: str | None = None) -> tuple[str, str | None, list[tuple[str, str]]]:
     """Return ``(text, title, links)``.
 
@@ -163,11 +154,9 @@ def html_to_text(html: str, base_url: str | None = None) -> tuple[str, str | Non
     links on a government notice board are navigation, and fetching them all
     would be both rude and useless.
     """
-    HTMLParser = _selectolax()
-    if HTMLParser is None:  # pragma: no cover - dependency is declared
-        raise ExtractionError("selectolax is not installed; cannot parse HTML")
-
     from urllib.parse import urljoin
+
+    from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
     tree = HTMLParser(html)
     for tag in _DROP_TAGS:

@@ -8,3 +8,16 @@ updates:
     groups:
       python:
         patterns: ["*"]
+    # capped in pyproject.toml: their newer releases failed to import on the runners
+    ignore:
+      - dependency-name: scrapy
+        versions: [">=2.20"]
+      - dependency-name: w3lib
+        versions: [">=2.5"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]

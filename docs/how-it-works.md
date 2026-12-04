@@ -74,7 +74,7 @@ python -m examhub_pipeline.crawl.probe in-upsc/active-exams   # what does the ad
 ```
 
 ```bash
-uv pip install -e '.[crawl,ocr]'                 # ocr: tesseract for scanned PDFs
+uv sync --extra crawl --extra ocr                # ocr: tesseract for scanned PDFs
 python -m examhub_pipeline catalogue lint        # ids, enums, references, regexes
 python -m examhub_pipeline catalogue stats
 python -m examhub_pipeline catalogue coverage -v # which exams have live evidence, and which do not
