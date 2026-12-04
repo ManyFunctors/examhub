@@ -365,11 +365,22 @@ def ocr_pdf(content: bytes, settings: Settings, *, max_pages: int | None = None,
             continue
         try:
             png = _render_page_png(content, number)
-            pages.append(_clean_text(_ocr_image_bytes(png, settings)))
+            pages.append(_clean_text(fix_ordinals(_ocr_image_bytes(png, settings))))
         except Exception as exc:
             warnings.append(f"page {number + 1}: OCR failed ({exc})")
             pages.append("")
     return pages, engine, warnings
+
+
+_MONTH_NAME = (r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|"
+               r"Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b")
+#: what OCR makes of a raised "th" or "nd" after a day: 09™, 22", 27%
+_ORDINAL_DEBRIS = re.compile(
+    rf"\b(0?[1-9]|[12]\d|3[01])[™®°*%\"'”“’]+(?=(?:\s*(?:,|and\b|&)\s*\d{{1,2}}[^\w,&]{{0,3}}){{0,4}}\s*{_MONTH_NAME})")
+
+
+def fix_ordinals(text: str) -> str:
+    return _ORDINAL_DEBRIS.sub(r"\1", text)
 
 
 #: Words that any English notice is full of. A page of Latin letters with none of

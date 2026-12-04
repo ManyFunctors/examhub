@@ -55,6 +55,9 @@ FRESH_PER_EXAM = 2
 #: Documents per host per run.
 MAX_PER_HOST = 3
 
+#: Titles of notices that state terms or dates.
+_TERMS_TITLE = re.compile(r"inviting|application|advertisement|notification|extension|schedule|last\s+date", re.I)
+
 #: A failed fetch is tried again on later runs, at most this many times.
 MAX_ATTEMPTS = 3
 #: Only notices first seen this recently are fetched on a normal run; the
@@ -128,7 +131,7 @@ def select(
     today = today or datetime.now(harvest.IST)
     cutoff = (today - timedelta(days=recent_days)).date().isoformat() if recent_days else ""
     yesterday = (today - timedelta(hours=20)).isoformat(timespec="seconds")
-    fresh, redo = [], []
+    fresh, redo, scans = [], [], []
     backlog: dict[str, list[dict]] = defaultdict(list)
     for n in notices:
         if not wanted(n):
@@ -145,7 +148,9 @@ def select(
         if status == "ok":
             if done.get("schema", 0) < documents.SCHEMA_VERSION:
                 redo.append(n)
-        elif (status in ("needs_ocr", "legacy_font") and ocr) or (
+        elif status in ("needs_ocr", "legacy_font") and ocr:
+            scans.append(n)
+        elif (
             status == "failed"
             and done.get("attempts", 0) < MAX_ATTEMPTS
             and done.get("tried", "") < yesterday
@@ -154,6 +159,9 @@ def select(
     key = lambda n: str(n.get("published") or n.get("first_seen") or "")  # noqa: E731
     fresh.sort(key=key, reverse=True)
     redo.sort(key=key, reverse=True)
+    # Scans waiting for OCR: those stating an exam's terms or dates first.
+    scans.sort(key=key, reverse=True)
+    scans.sort(key=lambda n: not _TERMS_TITLE.search(n.get("title") or ""))
     # A new feed's first crawl makes its whole archive look new. At most two
     # new documents per exam per run; the rest wait their turn as backlog.
     per_exam: dict[str, int] = defaultdict(int)
@@ -177,10 +185,12 @@ def select(
             if backlog[exam]:
                 filling.append(backlog[exam].pop(0))
     # A few per host per run: one slow host must not take the whole budget.
-    per_host: dict[str, int] = {}
+    # Scans have their own allowance, or newer notices from the same host starve them.
+    per_host: dict[tuple[str, bool], int] = {}
+    waiting = {n["id"] for n in scans}
     out = []
-    for n in fresh + filling + redo:
-        host = urlsplit(n["url"]).hostname or ""
+    for n in scans[:limit // 3] + fresh + filling + redo + scans[limit // 3:]:
+        host = (urlsplit(n["url"]).hostname or "", n["id"] in waiting)
         if per_host.get(host, 0) >= MAX_PER_HOST:
             continue
         per_host[host] = per_host.get(host, 0) + 1
