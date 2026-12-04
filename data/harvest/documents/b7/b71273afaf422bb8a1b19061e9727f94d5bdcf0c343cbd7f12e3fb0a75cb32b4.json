@@ -1,0 +1,28 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "b71273afaf422bb8a1b19061e9727f94d5bdcf0c343cbd7f12e3fb0a75cb32b4",
+  "url": "https://www.jnu.ac.in/sites/default/files/admission/PhD_admission_Notice_02.12.2026.pdf",
+  "title": "Notice reg. PhD admissions for the AY 2026-27",
+  "body": "dl-jnu",
+  "exam": "dl-jnu-phd",
+  "feed": "dl-jnu/home",
+  "published": "2026-12-02",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "a79e0ee479f6472dbf30db8f990fb262d5ccd1191d0e4951c8e6c4a1459f3a45",
+  "bytes": 59877,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:15+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "page 1: OCR failed (no result after 300s)",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

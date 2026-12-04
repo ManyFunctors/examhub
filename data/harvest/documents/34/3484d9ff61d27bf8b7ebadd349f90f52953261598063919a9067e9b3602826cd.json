@@ -1,0 +1,46 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "3484d9ff61d27bf8b7ebadd349f90f52953261598063919a9067e9b3602826cd",
+  "url": "https://www.iob.bank.in/documents/d/guest/rseti-recruitment-application-form-2024",
+  "title": "Application Form - (View)",
+  "body": "in-iob",
+  "exam": "in-iob-recruitment",
+  "feed": "in-iob/careers",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "6f7e926ec26ffce8ef4113f2646d966ac66065291066f5c0788a8d8d6fe98a38",
+  "bytes": 144443,
+  "pages": 4,
+  "chars": 2237,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:12+05:30"
+ },
+ "kind": "notice",
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 200,
+   "raw": "  Rs .200/ -",
+   "page": 3
+  }
+ ],
+ "eligibility": {
+  "clauses": [
+   {
+    "text": "9 Educational Qualification :",
+    "page": 2
+   }
+  ]
+ },
+ "summary": {
+  "fee": {
+   "min": 200,
+   "max": 200
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "32eab58c06d944248b1f8486675bbb1446ebae07d4933cb639a6a23b603be9fa",
+  "url": "https://ukmssb.org/wp-content/uploads/2026/11/waiting-advertisment.pdf",
+  "title": "सूचना- उत्तराखंड चिकित्सा शिक्षा विभागान्तर्गत राजकीय मेडिकल कॉलेज में फार्मासिस्ट (भेषज) के रिक्त 73 पदों पर जारी परीक्षा परिणाम के सापेक्ष प्रतीक्षा सूची",
+  "body": "uk-ukmssb",
+  "exam": "uk-ukmssb-recruitment",
+  "feed": "uk-ukmssb/home",
+  "published": "2026-11-17",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "76a17a35688570df9c8431550dfb8f0e6c420b542d839676567a2a1a9c33ea85",
+  "bytes": 452230,
+  "pages": 1,
+  "chars": 1589,
+  "ocr": true,
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:00+05:30"
+ },
+ "kind": "notice",
+ "links": {
+  "other": [
+   "https://www.ukmssb.org"
+  ]
+ },
+ "warnings": [
+  "page 1: OCR failed (no result after 300s)",
+  "text layer is Hindi in a legacy font and unreadable: 1 of 1 pages (from page 1); an English edition of the notice is needed to read it",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

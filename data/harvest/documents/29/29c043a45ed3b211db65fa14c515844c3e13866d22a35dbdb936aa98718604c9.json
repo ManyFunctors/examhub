@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "29c043a45ed3b211db65fa14c515844c3e13866d22a35dbdb936aa98718604c9",
+  "url": "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2017-09-2026.pdf",
+  "title": "17 Sep 2026 Police Recruitment — Press Release",
+  "body": "tg-tgprb",
+  "exam": "tg-tgprb-constable",
+  "feed": "tg-tgprb/home",
+  "published": "2026-11-29",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "6489fd777530063df3b695a4605765a0380fcfd49810951457cf52be4c474e49",
+  "bytes": 300984,
+  "pages": 4,
+  "chars": 7374,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:26+05:30"
+ },
+ "kind": "advertisement",
+ "dates": {
+  "exam_date": {
+   "date": "2026-11-29",
+   "provisional": true,
+   "evidence": "Preliminary Written Test for nearly 1,60,756* Candidates of SCT SI Civil and / or equivalent Posts is likely to be conducted on 29th November 2026 (Sunday) Forenoon at all the erstwhile 10 District Headquarters of Telangana and the Prelimin",
+   "page": 4,
+   "from": "text"
+  },
+  "registration_open": {
+   "date": "2026-08-19",
+   "provisional": true,
+   "evidence": "Telangana State Level Police Recruitment Board received Applications through Online mode in the prescribed proforma that has been made available on Website (www.tgprb.in) from 19th August 2026 till 16th September 2026  [document-level hedge",
+   "page": 1,
+   "from": "text"
+  },
+  "registration_deadline": {
+   "date": "2026-09-16",
+   "provisional": true,
+   "evidence": "Telangana State Level Police Recruitment Board received Applications through Online mode in the prescribed proforma that has been made available on Website (www.tgprb.in) from 19th August 2026 till 16th September 2026  [document-level hedge",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 7437,
+  "rows": [
+   {
+    "label": "Police",
+    "total": 5000,
+    "page": 1
+   },
+   {
+    "label": "Special Protection Force",
+    "total": 1424,
+    "page": 1
+   },
+   {
+    "label": "Fire DisasterResponse Emergency&Ci vilDefence , ,",
+    "total": 790,
+    "page": 1
+   },
+   {
+    "label": "Prisons & Correctional Services",
+    "total": 223,
+    "page": 1
+   }
+  ],
+  "from": "table"
+ },
+ "links": {
+  "other": [
+   "http://www.tgprb.in/",
+   "https://www.tgprb.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 7437,
+  "apply": {
+   "from": "2026-08-19",
+   "until": "2026-09-16"
+  },
+  "exam_date": "2026-11-29"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "13c56719bf21e04c3a5c031f12bc9322b0a24bd24338935cfe4262ceae931f67",
+  "url": "https://cohsem.nic.in/docs/Notice/Notice06112027.pdf",
+  "title": "Notified information to all concerned Principals regarding the eligiblity for casual and private students. Dated 6 th November, 2026. Notified information to all concerned Principals/Head of Institutions that the Examination Forms for ensuring Class -XI and Higher Secondary (Class XII) Examination, 2027 will be issued. Dated 6 th November, 2026. Notified information to all concerned Principals/Head of Institutions regarding the appointment of Supervising Offices (S.O.) for the ensuing Higher Sec",
+  "body": "mn-cohsem",
+  "exam": "mn-cohsem-class-12",
+  "feed": "mn-cohsem/notice",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "776481b05f9c90bd285fe4b1b378dff2961ce9bfea9f32b84a356c8947bd1046",
+  "bytes": 1106008,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:30:02+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "page 1: OCR failed (no result after 300s)",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

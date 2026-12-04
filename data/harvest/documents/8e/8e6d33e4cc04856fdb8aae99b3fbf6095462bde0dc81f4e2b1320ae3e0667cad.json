@@ -1,0 +1,27 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "8e6d33e4cc04856fdb8aae99b3fbf6095462bde0dc81f4e2b1320ae3e0667cad",
+  "url": "https://cohsem.nic.in/docs/Notice/2027ProgrammeNotice.pdf",
+  "title": "Notified information to all the concerned about the Programmes (Time Table) for Class XI and Higher Secondary Examination, 2027. Dated 10 th November, 2026. Annexure I (Class XI Time Table) Annexure II (HSE Time Table) Notified information to all concerned Principals regarding the eligiblity for casual and private students. Dated 6 th November, 2026. Notified information to all concerned Principals/Head of Institutions that the Examination Forms for ensuring Class -XI and Higher Secondary (Class",
+  "body": "mn-cohsem",
+  "exam": "mn-cohsem-class-12",
+  "feed": "mn-cohsem/notice",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "f83f2ff4875f580635ec34c7323548359e43ed3c5be5ca3821ad1a88ad1cba05",
+  "bytes": 1056761,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:33:37+05:30"
+ },
+ "kind": "schedule",
+ "warnings": [
+  "page 1: OCR failed (no result after 300s)",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

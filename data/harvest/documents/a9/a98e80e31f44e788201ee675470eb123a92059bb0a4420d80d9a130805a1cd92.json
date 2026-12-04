@@ -1,0 +1,53 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "a98e80e31f44e788201ee675470eb123a92059bb0a4420d80d9a130805a1cd92",
+  "url": "https://www.hudco.org.in/writereaddata/Adv-dcp-191126.pdf",
+  "title": "Advertisement for the Post of Director (Corporate Planning), HUDCO",
+  "body": "in-hudco",
+  "exam": "in-hudco-recruitment",
+  "feed": "in-hudco/careers",
+  "published": "2026-11-20",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "f06f571f2947a44c08b8292083563c5d0eb4c92ea7814feb24d970737836ee14",
+  "bytes": 1180720,
+  "pages": 4,
+  "chars": 10213,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:14+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "119/2026",
+ "pay": [
+  {
+   "levels": [
+    14
+   ],
+   "low": 144200,
+   "high": 218200,
+   "text": "Pay Level 14, ₹144,200–218,200",
+   "evidence": "(viii) Rs. 144200-218200 (Level 14) (CDA) Post 01/01/2016 (a) Central Public Sector Enterprises- Eligible Scale of Pay Missions/Programs of Govt. of India or Infrastructure Financing will be given preference",
+   "page": 3
+  }
+ ],
+ "eligibility": {
+  "clauses": [
+   {
+    "text": "The applicant should possess cumulative experience of at least 5 years during the last 1 O Years in infrastructure financing or resolution of stressed assets or Business Development in infrastructure or Corporate Planning or Asset Monetization or HR and Legal framework at senior level of…",
+    "page": 2
+   }
+  ]
+ },
+ "exam": {
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "summary": {
+  "pay": "Pay Level 14, ₹144,200–218,200"
+ }
+}

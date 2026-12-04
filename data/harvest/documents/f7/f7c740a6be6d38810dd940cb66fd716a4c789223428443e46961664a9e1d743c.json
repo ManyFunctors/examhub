@@ -1,0 +1,154 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "f7c740a6be6d38810dd940cb66fd716a4c789223428443e46961664a9e1d743c",
+  "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
+  "title": "Proficiency Training of Dresser Cum Compounder in M&HS, CFP",
+  "body": "in-sail",
+  "exam": "in-sail-recruitment",
+  "feed": "in-sail/careers",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "5d7fe0b9a601f0c4c13d36eb40bae0551d3c5a49c091a033291ba28ce8384624",
+  "bytes": 879026,
+  "pages": 6,
+  "chars": 15307,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:34+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2026-11-26",
+   "evidence": "Chandrapur ForDocumentverification 1000AM . Interview 02:30PM Venue- HR L & D hall - , ChandrapurFerroAlloyPlant , Chandrapur Maharashtra , Contact Person– 1 Um",
+   "page": 3,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Chandrapur ForDocumentverification 1000AM . Interview 02:30PM Venue- HR L & D hall - , ChandrapurFerroAlloyPlant , Chandrapur Maharashtra , Contact Person– 1 Um",
+   "key": "exam_date",
+   "date": "2026-11-26",
+   "page": 3
+  }
+ ],
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 260,
+   "raw": "20daysormore Rs .260/ - per working day",
+   "page": 1
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 130,
+   "raw": "15 -19days Rs .130/ - per working day",
+   "page": 1
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 0,
+   "raw": "Lessthan15days Nil",
+   "page": 1
+  }
+ ],
+ "age": {
+  "limits": [
+   {
+    "max": 18,
+    "evidence": "(b) The minimum age of engagement as “Proficiency Trainee Dresser Cum Compounder (Male)” is 18 years",
+    "page": 2
+   }
+  ],
+  "relaxations": [
+   {
+    "categories": [
+     "OBC-NCL",
+     "SC",
+     "ST"
+    ],
+    "years": 3,
+    "raw": "UPPER AGE LIMIT (VALID AS ON DATE OF WALK-IN INTERVIEW) : 30 years Relaxation in Upper age limit by 3 years for Other Backward Class (Non-Creamy Layer-OBC-NCL and 5 years for SC & ST candidates",
+    "page": 1
+   },
+   {
+    "categories": [
+     "OBC-NCL",
+     "SC",
+     "ST"
+    ],
+    "years": 5,
+    "raw": "UPPER AGE LIMIT (VALID AS ON DATE OF WALK-IN INTERVIEW) : 30 years Relaxation in Upper age limit by 3 years for Other Backward Class (Non-Creamy Layer-OBC-NCL and 5 years for SC & ST candidates",
+    "page": 1
+   }
+  ]
+ },
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "any information provided by the candidate is found to be false OR found not in conformity with requisite eligibility criteria mentioned in the advertisement OR Impersonation during selection process including interview",
+    "page": 3
+   },
+   {
+    "text": "15 Educational Qualification:",
+    "page": 5
+   },
+   {
+    "text": "16 Professional Qualification: (*) Aggregate of all years/semesters Qualification Board / University Passing Yr",
+    "page": 5
+   },
+   {
+    "text": "(v) Self-attested Pass Certificate(s) & Mark sheets for educational qualification (all years / semesters) (vi) Self-attested Pass Certificate(s) & Mark sheets (all years / semesters) for professional qualification",
+    "page": 5
+   },
+   {
+    "text": "if information not in conformity with requisite eligibility criteria mentioned in the advertisement OR iii",
+    "page": 6
+   },
+   {
+    "text": "I fulfill all the eligibility criteria, as specified in the advertisement and I agree to produce all requisite documents in original at the time of interview & admittance, failing which my candidature will be cancelled",
+    "page": 6
+   }
+  ]
+ },
+ "selection": [
+  "Interview",
+  "Document verification"
+ ],
+ "exam": {
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 3
+  },
+  "duration": {
+   "value": "DAILY WORKING HOURS: 8 hrs shift - One day off per week",
+   "page": 1
+  }
+ },
+ "summary": {
+  "exam_date": "2026-11-26",
+  "fee": {
+   "min": 0,
+   "max": 260
+  },
+  "age": {
+   "max": 18
+  },
+  "education": [
+   "Graduate"
+  ],
+  "selection": "Interview → Document verification"
+ }
+}

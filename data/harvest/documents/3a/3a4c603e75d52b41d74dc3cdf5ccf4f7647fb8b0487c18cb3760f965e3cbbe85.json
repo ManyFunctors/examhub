@@ -1,0 +1,47 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "3a4c603e75d52b41d74dc3cdf5ccf4f7647fb8b0487c18cb3760f965e3cbbe85",
+  "url": "https://www.mbse.edu.in/wp-content/uploads/2026/11/HSLC-2027-Exam-Routine.pdf",
+  "title": "2027 HSLC Examination Routine",
+  "body": "mz-mbse",
+  "exam": "mz-mbse-class-10",
+  "feed": "mz-mbse/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "014827250b8e82be7dcdcea4d32567227f6e7124d293e8f9cd46d048d8f3cc86",
+  "bytes": 617399,
+  "pages": 2,
+  "chars": 3261,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:14+05:30"
+ },
+ "kind": "schedule",
+ "dates": {
+  "exam_date": {
+   "date": "2027-02-10",
+   "evidence": "Certificate Examination, 2027 u per the programme given below DATE & DAY",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Certificate Examination, 2027 u per the programme given below DATE & DAY",
+   "key": "exam_date",
+   "date": "2027-02-10",
+   "page": 1
+  },
+  {
+   "event": "Practical Examination shall be held as per the programme given below –",
+   "key": "exam_date",
+   "date": "2027-02-04",
+   "page": 2
+  }
+ ],
+ "summary": {
+  "exam_date": "2027-02-10"
+ }
+}

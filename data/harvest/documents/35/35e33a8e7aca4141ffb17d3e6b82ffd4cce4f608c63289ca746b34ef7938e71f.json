@@ -1,0 +1,276 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
+  "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
+  "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+  "body": "tg-tgpsc",
+  "exam": "tg-tgpsc-other",
+  "feed": "tg-tgpsc/direct-recruitment",
+  "published": "2026-10-30",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "915cdf54fdb36b8d95e6f2cdd5aab3c2a03be747dc1a3551ae8dd8f0be9faf44",
+  "bytes": 632854,
+  "pages": 35,
+  "chars": 86707,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:32:12+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "07/G/ES/2026",
+ "dates": {
+  "registration_open": {
+   "date": "2026-10-30",
+   "evidence": "Submission of Online Application",
+   "page": 1,
+   "from": "table"
+  },
+  "registration_deadline": {
+   "date": "2026-11-27",
+   "evidence": "Last Date & Time of submission of Online Application",
+   "page": 1,
+   "from": "table"
+  },
+  "exam_date": {
+   "date": "2026-11-27",
+   "provisional": true,
+   "evidence": "Last Date & Time of submission of Online Application 27/11/2026 at 5:00 PM Downloading of Hall tickets 7 days prior to the date of examination and upto 5:00 PM on the previous day of Examination  [document-level hedge: Tentative Schedule]",
+   "page": 1,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2026-07-01",
+   "provisional": true,
+   "evidence": "The details of vacancies are as follows:- Name of the Post Cadre / Level No. of Vacancies Age as on 01/07/2026 Min  [document-level hedge: Tentative Schedule]",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Submission of Online Application",
+   "key": "registration_open",
+   "date": "2026-10-30",
+   "page": 1
+  },
+  {
+   "event": "Last Date & Time of submission of Online Application",
+   "key": "registration_deadline",
+   "date": "2026-11-27",
+   "page": 1
+  },
+  {
+   "event": "Name of the Post Cadre / Level No of . Vacancies Scale of Pay Rs .",
+   "date": "2026-07-01",
+   "page": 2
+  }
+ ],
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 80,
+   "raw": "8.2 Examination fee:- Each applicant has to pay Rs.80/- (Rupees Eighty Only) towards the examination fee, subject to the following:",
+   "page": 9
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 500,
+   "raw": "11.2 The candidate is required to pay a fee of Rs.500/-(Rupees Five Hundred only) for objection for each question raised through online by payment gateway duly following the online instructions",
+   "page": 9
+  }
+ ],
+ "age": {
+  "limits": [
+   {
+    "min": 34,
+    "max": 44,
+    "evidence": "Note : (As per G.O.Ms.No.86, G.A.(Ser.A) Department, Dt. 18/05/2026 the upper age limit is raised up to 10 years i.e., from 34 years to 44 years)",
+    "page": 2
+   },
+   {
+    "min": 18,
+    "evidence": "6.2 Minimum age (18 years), an applicant should not be born after 01/07/2008",
+    "page": 7
+   },
+   {
+    "max": 44,
+    "evidence": "6.3 Maximum age (44 years), an applicant should not be born before 02/07/1982",
+    "page": 7
+   }
+  ],
+  "as_on": "2026-07-01",
+  "relaxations": [
+   {
+    "categories": [
+     "SC",
+     "ST",
+     "EWS"
+    ],
+    "for": "SC/ST/BCs & EWS",
+    "years": 5,
+    "raw": "1 SC/ST/BCs & EWS 5 Years",
+    "page": 7
+   },
+   {
+    "categories": [
+     "PwBD"
+    ],
+    "for": "Physically Handicapped persons",
+    "years": 10,
+    "raw": "2 Physically Handicapped persons 10 Years",
+    "page": 7
+   },
+   {
+    "categories": [
+     "Government Employee"
+    ],
+    "for": "Telangana State Government Employees (Employees of Corporations , Municipalities etc are not eligible) ., .",
+    "years": 5,
+    "raw": "3 Telangana State Government Employees (Employees of Corporations , Municipalities etc are not eligible) ., . Up to 5 Years based on the length of regular service .",
+    "page": 7
+   },
+   {
+    "categories": [
+     "Ex-Servicemen"
+    ],
+    "for": "Ex-Servicemen",
+    "years": 3,
+    "raw": "4 Ex-Servicemen 3 years & length of service rendered in the armed forces .",
+    "page": 7
+   },
+   {
+    "for": "N C C (who have worked as Instructor . . . in N C C ) . . .",
+    "years": 3,
+    "raw": "5 N C C (who have worked as Instructor . . . in N C C ) . . . 3 Years & length of service rendered in the N C C . . .",
+    "page": 7
+   }
+  ]
+ },
+ "eligibility": {
+  "education_levels": [
+   "Postgraduate",
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "SECTION 3: EDUCATIONALQUALIFICATION:",
+    "page": 2
+   },
+   {
+    "text": "3.1 The applicant should possess the prescribed academic qualification as on the date of Notification i.e., 28/10/2026",
+    "page": 2
+   },
+   {
+    "text": "3.2 It shall be noted that the result of requisite educational qualification must have been declared by the concerned University as on the date of notification",
+    "page": 3
+   },
+   {
+    "text": "Conduct of the examination or mere processing of the result by the University by the cut-off date does not fulfil the educational qualifications requirement",
+    "page": 3
+   },
+   {
+    "text": "Name of the Post Educational Qualifications as specified in the Service Rules of the department",
+    "page": 3
+   },
+   {
+    "text": "Mandal Planning and Statistical Officers / Assistant Statistical Officers Must possess (i) Bachelor’s Degree with Statistics as one of the main subjects",
+    "page": 3
+   },
+   {
+    "text": "Unless such Degrees have been recognised by the relevant Statutory Authority, they will not be accepted for purpose of educational qualification vide its Public Notice No",
+    "page": 3
+   },
+   {
+    "text": "3.4 Equivalent qualification: If the applicant possesses an equivalence of qualification other than prescribed qualification in the Commission’s Notification, on such qualification/subjects related matters, an Expert Committee including the Unit Officer concerned will be constituted by the…",
+    "page": 3
+   },
+   {
+    "text": "The applicants have to produce proof of the community claimed in their application at all stages of selection along with the certificates relating to educational qualifications and local status certificates, etc",
+    "page": 5
+   },
+   {
+    "text": "5.2 Definition of Local Candidate as per Para-7 of G.O.Ms.No.124 General Administration (SPF-MC) Department, Dated: 30.08.2018:- “(1) A candidate for direct recruitment to any post shall be regarded as a local candidate in relation to a local area,- (a) in cases where a minimum educational…",
+    "page": 5
+   },
+   {
+    "text": "(2) A candidate for direct recruitment to any post who is not regarded as a local candidate under sub-paragraph(1)in relation to any local area shall,- (a) in cases where a minimum educational qualification has been prescribed for recruitment to the post,- (i) If he has studied in educational…",
+    "page": 6
+   },
+   {
+    "text": "(iv) Proof of Educational Qualifications",
+    "page": 32
+   }
+  ]
+ },
+ "selection": [
+  "Written examination"
+ ],
+ "exam_pattern": [
+  {
+   "paper": "Paper-I: General Studies and General Abilities",
+   "page": 15,
+   "questions": 150
+  },
+  {
+   "paper": "Paper-II: Statistics (Common for all) (Degree Level)",
+   "page": 15,
+   "questions": 150
+  },
+  {
+   "paper": "Name of the Papers",
+   "page": 15
+  },
+  {
+   "paper": "PAPER -I: General Studies and General Abilities",
+   "page": 15
+  },
+  {
+   "paper": "Paper-II: Statistics (Common for all) (",
+   "page": 15
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.tgpsc.gov.in/",
+   "https://websitenew.tgpsc.gov.in/certificateformats.jsp",
+   "https://www.tgpsc.govin/"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "from": "2026-10-30",
+   "until": "2026-11-27"
+  },
+  "exam_date": "2026-11-27",
+  "fee": {
+   "min": 80,
+   "max": 500
+  },
+  "age": {
+   "min": 34,
+   "max": 44
+  },
+  "education": [
+   "Postgraduate",
+   "Graduate"
+  ],
+  "selection": "Written examination"
+ }
+}

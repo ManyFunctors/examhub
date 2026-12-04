@@ -1,0 +1,27 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "511b60d5891b593781beb54621c9158178270c90a66d5fe78a3e6294b920783c",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32dbf21633f03afcf882eaf10e4b5caca/uploads/2026/12/202612021777149015.pdf",
+  "title": "Intermediate PH Students List",
+  "body": "uk-ubse",
+  "exam": "uk-ubse-class-12",
+  "feed": "uk-ubse/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "9735068420d056a162f12d40e155c7b624e066af4127aee4cc83cd08c1f9496c",
+  "bytes": 3259591,
+  "pages": 7,
+  "chars": 7911,
+  "ocr": true,
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T17:33:32+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "page 6: OCR failed (no result after 300s)",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
