@@ -68,6 +68,8 @@ jobs:
           echo "tier=$tier" >> "$GITHUB_OUTPUT"
 
       - name: Poll
+        id: poll
+        continue-on-error: true
         env:
           EXAMHUB_HTTPCACHE: "0"
           EXAMHUB_HOST_DELAY: "2"
@@ -76,18 +78,20 @@ jobs:
           EXAMHUB_WAYBACK: "0"
         run: |
           uv run scrapy crawl feeds -a tier=${{ steps.tier.outputs.tier }} \
-            -s LOG_LEVEL=INFO -s LOG_FILE=work/watch.log -s DOWNLOAD_TIMEOUT=30 -s RETRY_TIMES=1 || true
+            -s LOG_LEVEL=INFO -s LOG_FILE=work/watch.log -s DOWNLOAD_TIMEOUT=30 -s RETRY_TIMES=1
           cat work/last-crawl.json || true
 
       - name: Read new notification PDFs
+        id: documents
+        continue-on-error: true
         # A few, text layer only, so the push can say what the PDF says.
         # Scans are left for the daily crawl, which has OCR.
         env:
           EXAMHUB_ENABLE_OCR: "0"
         run: |
           uv run scrapy crawl documents -a limit=6 -a recent_days=3 -a ocr=0 \
-            -s LOG_LEVEL=INFO -s LOG_FILE=work/documents.log -s DOWNLOAD_TIMEOUT=30 -s CLOSESPIDER_TIMEOUT=240 || true
-          uv run python -m examhub_pipeline documents build || true
+            -s LOG_LEVEL=INFO -s LOG_FILE=work/documents.log -s DOWNLOAD_TIMEOUT=30 -s CLOSESPIDER_TIMEOUT=240
+          uv run python -m examhub_pipeline documents build
 
       - name: List new notices
         run: uv run python -m examhub_pipeline.crawl.notify
@@ -96,6 +100,16 @@ jobs:
         with:
           mode: save
           message: "watch(${{ steps.tier.outputs.tier }}): new notices"
+
+      # a swallowed failure still has to fail the run, so report.yml sees it
+      - name: Fail if any step failed
+        if: >-
+          always() && contains(toJSON(steps), '"outcome": "failure"')
+        env:
+          STEPS: ${{ toJSON(steps) }}
+        run: |
+          echo "$STEPS"
+          exit 1
 
       - name: Upload log
         if: failure()

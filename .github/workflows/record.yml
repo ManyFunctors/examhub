@@ -79,7 +79,7 @@ jobs:
           uv run python -m examhub_pipeline aliases --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::checking other names failed; records left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::checking other names failed; records left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Fix official page links
@@ -91,7 +91,7 @@ jobs:
           uv run python -m examhub_pipeline links --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::fixing official page links failed; records left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::fixing official page links failed; records left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Link Wayback copies
@@ -107,7 +107,7 @@ jobs:
             echo "no archived.jsonl on the harvest branch yet"; code=2
           fi
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::linking Wayback copies failed; records left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::linking Wayback copies failed; records left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Give live tracked exams a page
@@ -119,7 +119,7 @@ jobs:
           uv run python -m examhub_pipeline promote --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::promoting tracked exams failed; nothing added"; fi
+          if [ "$code" = 1 ]; then echo "::warning::promoting tracked exams failed; nothing added"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Fill dates and vacancies from the PDFs
@@ -131,7 +131,7 @@ jobs:
           uv run python -m examhub_pipeline fill-profiles --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::filling from the PDFs failed; records left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::filling from the PDFs failed; records left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Merge duplicate records
@@ -144,7 +144,7 @@ jobs:
           uv run python -m examhub_pipeline dedupe --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::merging duplicates failed; records left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::merging duplicates failed; records left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Fill short titles
@@ -157,7 +157,7 @@ jobs:
           uv run python -m examhub_pipeline names --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::short titles failed; titles left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::short titles failed; titles left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Regenerate tracked-exam stubs
@@ -171,7 +171,7 @@ jobs:
           uv run python -m examhub_pipeline tracked --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::tracked-exam stubs failed; left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::tracked-exam stubs failed; left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Refresh the README's stats table
@@ -185,7 +185,7 @@ jobs:
           uv run python -m examhub_pipeline readme-stats --apply
           code=$?
           if [ "$code" = 0 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-          if [ "$code" = 1 ]; then echo "::warning::readme stats failed; README left unchanged"; fi
+          if [ "$code" = 1 ]; then echo "::warning::readme stats failed; README left unchanged"; echo "failed=true" >> "$GITHUB_OUTPUT"; fi
           exit 0
 
       - name: Install Hugo
@@ -271,3 +271,14 @@ jobs:
       - name: No pull request needed
         if: inputs.review_exit == '2' && steps.names.outputs.changed != 'true' && steps.dedupe.outputs.changed != 'true' && steps.wayback.outputs.changed != 'true' && steps.fill.outputs.changed != 'true' && steps.promote.outputs.changed != 'true' && steps.links.outputs.changed != 'true' && steps.aliases.outputs.changed != 'true' && steps.tracked.outputs.changed != 'true'
         run: echo "Nothing changed. No pull request, which is the point."
+
+      - name: Fail if the review or any step failed
+        if: always()
+        env:
+          STEPS: ${{ toJSON(steps) }}
+          REVIEW: ${{ inputs.review_exit }}
+        run: |
+          bad=false
+          case "$REVIEW" in 0|2|3) ;; *) echo "::error::review exited '$REVIEW'"; bad=true ;; esac
+          if grep -qE '"failed": "true"|"ok": "false"' <<< "$STEPS"; then echo "::error::a step or the gate failed"; bad=true; fi
+          [ "$bad" = false ]

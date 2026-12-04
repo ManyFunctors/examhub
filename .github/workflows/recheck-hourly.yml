@@ -157,3 +157,7 @@ jobs:
         run: |
           gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --squash --delete-branch
           gh workflow run site.yml --ref main
+
+      - name: Fail if the review or the gate failed
+        if: always() && (steps.gate.outputs.ok == 'false' || steps.review.outputs.exit_code == '1')
+        run: exit 1

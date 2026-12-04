@@ -1,0 +1,40 @@
+# One open issue per failing workflow: opened on the first failure, its body
+# kept pointing at the latest one (edits notify nobody), closed on a pass.
+name: report
+
+on:
+  workflow_run:
+    workflows: [watch, crawl, recheck, recheck-hourly, loops, site]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  issues: write
+
+concurrency:
+  group: report-${{ github.event.workflow_run.name }}
+
+jobs:
+  report:
+    if: contains(fromJSON('["success", "failure", "timed_out", "startup_failure"]'), github.event.workflow_run.conclusion)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: "${{ github.event.workflow_run.name }} is failing"
+      CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+      RUN_URL: ${{ github.event.workflow_run.html_url }}
+      RUN_AT: ${{ github.event.workflow_run.created_at }}
+    steps:
+      - name: Open, update or close the issue
+        run: |
+          issue=$(gh issue list --state open --author "app/github-actions" --limit 100 \
+            --json number,title -q "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+          if [ "$CONCLUSION" = success ]; then
+            [ -z "$issue" ] || gh issue close "$issue" --comment "Passing again: $RUN_URL"
+          else
+            body="Latest failed run ($CONCLUSION, $RUN_AT): $RUN_URL"
+            if [ -n "$issue" ]; then gh issue edit "$issue" --body "$body"
+            else gh issue create --title "$TITLE" --body "$body"; fi
+          fi
