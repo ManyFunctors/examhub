@@ -295,7 +295,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://admission.jmi.ac.in/'
+link_official_page = 'https://jmi.ac.in/'
 link_apply         = 'https://admission.jmi.ac.in/CDOE/Admissions?rtextcrs=mTZZQA==&rtextsess=6EIkM1Fa7w==&rtextcrsugpg=mTY=&rtextsubsess=kAd6fA=='
 
   [[links.documents]]
@@ -305,6 +305,13 @@ link_apply         = 'https://admission.jmi.ac.in/CDOE/Admissions?rtextcrs=mTZZQ
   document_url       = 'https://admission.jmi.ac.in/application/assets/pdfFile/notices/UniversityNotices/2026-27/University_Entrance_Test_Dates_2026_2027.pdf'
   document_archive   = 'not_archived'
   document_title     = 'University Entrance Test Dates 2026 2027'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://admission.jmi.ac.in/'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

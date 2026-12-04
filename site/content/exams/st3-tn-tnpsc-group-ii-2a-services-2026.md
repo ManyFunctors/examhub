@@ -329,7 +329,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://tnpsc.gov.in/'
-link_apply         = 'unknown'
+link_apply         = 'https://apply.tnpscexams.in/registration?app_id=UElZMDAwMDAwMQ=='
 
   [[links.documents]]
   document_type      = 'other'

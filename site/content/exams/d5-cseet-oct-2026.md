@@ -307,7 +307,7 @@ link_apply         = 'https://www.icsi.edu/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.icsi.edu/media/webmodules/STUDENT_SERVICE/CSEET_October_2026_Announcement.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260808071901/https://www.icsi.edu/media/webmodules/STUDENT_SERVICE/CSEET_October_2026_Announcement.pdf'
   document_title     = 'CSEET October 2026 Announcement'
 
   [[links.documents]]

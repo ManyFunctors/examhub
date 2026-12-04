@@ -293,7 +293,15 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://meghealth.gov.in/'
-link_apply         = 'unknown'
+link_apply         = 'https://megedistrict.gov.in/directApply.do?serviceId=1560'
+
+  [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 2026-11-18
+  document_title     = 'Advertisement for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya…'
+  document_url       = 'https://meghealth.gov.in/news/2026-11-18-DHSMER-215-USTM-BAMS-2026-8178-Advertisement for Admission to 1st Year BAMS.pdf'
+  document_archive   = 'not_archived'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -301,7 +309,7 @@ link_apply         = 'unknown'
   document_published = 2026-11-04
   document_title     = 'Advertisement for the Stray Vacancy Round Counselling of 1st Year BAMS AY 2026-27 to IA Ayurvedic Medical…'
   document_url       = 'https://meghealth.gov.in/news/2026-11-04-DHSMER-215-USTM-BAMS-2026-7715-Advertisement-StrayRoundCounselling.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261106040702/https://meghealth.gov.in/news/2026-11-04-DHSMER-215-USTM-BAMS-2026-7715-Advertisement-StrayRoundCounselling.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -309,7 +317,7 @@ link_apply         = 'unknown'
   document_published = 2026-10-08
   document_title     = 'Advertisement for Admission for 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya…'
   document_url       = 'https://meghealth.gov.in/news/2026-10-08-DHSMER-215-USTM-BAMS-2026-6916-Advertisement for the admission of BAMS.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261013032933/https://www.meghealth.gov.in/news/2026-10-08-DHSMER-215-USTM-BAMS-2026-6916-Advertisement%20for%20the%20admission%20of%20BAMS.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -325,7 +333,7 @@ link_apply         = 'unknown'
   document_published = 2026-09-11
   document_title     = 'Notification - List of Selected Candidates to MBBS Study & BDS seats allotted to the State of Meghalaya for…'
   document_url       = 'https://meghealth.gov.in/news/2026-09-11-DHSMER-150-MBBS-Admission2026-27-5607.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261006084032/https://meghealth.gov.in/news/2026-09-11-DHSMER-150-MBBS-Admission2026-27-5607.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -333,14 +341,22 @@ link_apply         = 'unknown'
   document_published = 2026-09-11
   document_title     = 'Notification - List of Selected Candidates to Study in Paramedical/Allied Courses in seats allotted to the…'
   document_url       = 'https://meghealth.gov.in/news/2026-09-11-DHSMER-Estt-Para-Med-44-2026-5614.pdf.pdf'
+  document_archive   = 'http://web.archive.org/web/20261013032816/https://www.meghealth.gov.in/news/2026-09-11-DHSMER-Estt-Para-Med-44-2026-5614.pdf.pdf'
+
+  [[links.documents]]
+  document_type      = 'corrigendum'
+  document_stage     = 'all'
+  document_published = 2026-11-12
+  document_title     = 'Notice - Revised cut-off score for the State Common Entrance Examination towards eligibility of candidature…'
+  document_url       = 'https://meghealth.gov.in/news/2026-11-12-DHSMER-Estt-CEE-2025-2-7967-Revised Notice CEE 2026.pdf'
   document_archive   = 'not_archived'
 
   [[links.documents]]
-  document_type      = 'notification'
+  document_type      = 'corrigendum'
   document_stage     = 'all'
-  document_published = 2026-08-31
-  document_title     = 'Advertisement for (1) B.Pharm (2) D.Pharm (3) BMLT/BMLS (4) B.Optom (5) BMRIT (6) BPT (7) BASLP AND (8) BND…'
-  document_url       = 'https://meghealth.gov.in/news/2026-08-31-DHSMER-Estt-Para-Med-29-2026-27-5252-Advertisement Form 2026-27.pdf'
+  document_published = 2026-11-09
+  document_title     = 'Notice - Revised cut-off score for the State Common Entrance Examination for B.Sc. Nursing Courses in Private…'
+  document_url       = 'https://meghealth.gov.in/news/2026-11-09-DHSMER-Estt-CEE-2025-27854-Revised Notice CEE.pdf'
   document_archive   = 'not_archived'
 
   [[links.documents]]
@@ -349,12 +365,12 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_title     = 'Common Entrance Examination (CEE) for B.Sc. Nursing Course Session 2025-2026 Apply Here | Advertisement |…'
   document_url       = 'https://meghealth.gov.in/news/DHSMER-Estt- CEE-2025-26- -2267.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260810132056/https://www.meghealth.gov.in/news/DHSMER-Estt-%20CEE-2025-26-%20-2267.pdf'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-11-05T06:49:12+05:30
-provenance_last_checked = 2026-11-06T06:51:47+05:30
+provenance_last_checked = 2026-12-04T16:05:52+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'

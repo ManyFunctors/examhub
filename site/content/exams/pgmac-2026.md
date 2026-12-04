@@ -314,6 +314,14 @@ link_apply         = 'unknown'
   [[links.documents]]
   document_type      = 'schedule'
   document_stage     = 'all'
+  document_published = 2026-11-30
+  document_title     = 'Revised Document Verification Schedule for PGMAC-2026 Round-2 (Adv. No. BCECEB(PGMAC)-2026/06 Dated…'
+  document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_06.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'schedule'
+  document_stage     = 'all'
   document_published = 2026-11-02
   document_title     = 'Revised Document Verification Schedule of PGMAC-2026 (Adv. No. BCECEB(PGMAC)-2026/03 Dated 02.11.2026)'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_03.pdf'
@@ -327,18 +335,10 @@ link_apply         = 'unknown'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_04.pdf'
   document_archive   = 'http://web.archive.org/web/20261028031222/https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_04.pdf'
 
-  [[links.documents]]
-  document_type      = 'schedule'
-  document_stage     = 'all'
-  document_published = 2026-08-25
-  document_title     = 'Notice for First Round Document Verification of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/03 Dated 25.08.2026)'
-  document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_03.pdf'
-  document_archive   = 'http://web.archive.org/web/20261028031324/https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_03.pdf'
-
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-10-22T14:56:20+05:30
-provenance_last_checked = 2026-11-03T08:31:21+05:30
+provenance_last_checked = 2026-12-04T16:05:53+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'

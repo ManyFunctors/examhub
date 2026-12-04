@@ -303,13 +303,13 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_url       = 'https://cetcell.mahacet.org/wp-content/uploads/2026/08/CAP-Round-I-LLB-3-Yrs_2026.pdf'
   document_archive   = 'http://web.archive.org/web/20260830012433/https://cetcell.mahacet.org/wp-content/uploads/2026/08/CAP-Round-I-LLB-3-Yrs_2026.pdf'
-  document_title     = '4 LLB 3 Yrs. Centralized Admission Process (CAP) Schedule for LLB 3 Yrs Course Academic Year 2026-27…'
+  document_title     = '5 LLB 3 Yrs. Centralized Admission Process (CAP) Schedule for LLB 3 Yrs Course Academic Year 2026-27…'
 
   [[links.documents]]
   document_type      = 'schedule'
   document_stage     = 'all'
   document_published = 2026-08-14
-  document_title     = '5 LLB 5 Yrs. Centralized Admission Process (CAP) Schedule for LLB 5 Yrs Integrated Course Academic Year…'
+  document_title     = '6 LLB 5 Yrs. Centralized Admission Process (CAP) Schedule for LLB 5 Yrs Integrated Course Academic Year…'
   document_url       = 'https://cetcell.mahacet.org/wp-content/uploads/2026/08/CAP-Round-I-LLB-5-Yrs_2026.pdf'
   document_archive   = 'http://web.archive.org/web/20260824195827/https://cetcell.mahacet.org/wp-content/uploads/2026/08/CAP-Round-I-LLB-5-Yrs_2026.pdf'
 
@@ -317,7 +317,7 @@ link_apply         = 'unknown'
   document_type      = 'press_release'
   document_stage     = 'all'
   document_published = 2026-08-14
-  document_title     = '6 LLB.5 Yrs. & LLB.3 Yrs. PUBLIC NOTICE : Regarding Lock-In / Final Submission of the Option Form for Law 5…'
+  document_title     = '7 LLB.5 Yrs. & LLB.3 Yrs. PUBLIC NOTICE : Regarding Lock-In / Final Submission of the Option Form for Law 5…'
   document_url       = 'https://cetcell.mahacet.org/wp-content/uploads/2026/08/Public-Notice-Ext-to-LLB-3-5-for-option-form-filling_2026.pdf'
   document_archive   = 'http://web.archive.org/web/20260824195826/https://cetcell.mahacet.org/wp-content/uploads/2026/08/Public-Notice-Ext-to-LLB-3-5-for-option-form-filling_2026.pdf'
 
@@ -325,7 +325,7 @@ link_apply         = 'unknown'
   document_type      = 'press_release'
   document_stage     = 'all'
   document_published = 2026-08-13
-  document_title     = '7 LLB.5 Yrs. & LLB.3 Yrs. PUBLIC NOTICE : LL.B. 3 Years and LL.B. 5 Years – Centralised Admission Process…'
+  document_title     = '8 LLB.5 Yrs. & LLB.3 Yrs. PUBLIC NOTICE : LL.B. 3 Years and LL.B. 5 Years – Centralised Admission Process…'
   document_url       = 'https://cetcell.mahacet.org/wp-content/uploads/2026/08/Public-Notice-LLB-3-5-for-option-form-filling_2026.pdf'
   document_archive   = 'https://web.archive.org/web/20261025002719/https://cetcell.mahacet.org/wp-content/uploads/2026/08/Public-Notice-LLB-3-5-for-option-form-filling_2026.pdf'
 
@@ -340,7 +340,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-10-22T16:05:43+05:30
-provenance_last_checked = 2026-11-05T06:49:12+05:30
+provenance_last_checked = 2026-12-04T16:05:52+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'

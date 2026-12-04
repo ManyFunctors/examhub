@@ -338,7 +338,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://www.ibps.in/'
-link_apply         = 'unknown'
+link_apply         = 'https://ibpsreg.ibps.in/sidbimay26/'
 
   [[links.documents]]
   document_type      = 'notification'

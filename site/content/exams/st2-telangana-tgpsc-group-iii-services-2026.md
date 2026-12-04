@@ -300,7 +300,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://www.tgpsc.gov.in/'
-link_apply         = 'unknown'
+link_apply         = 'https://otr.tgpsc.gov.in/login?type=new'
 
   [[links.documents]]
   document_type      = 'other'

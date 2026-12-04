@@ -343,6 +343,14 @@ link_apply         = 'https://nationallawuniversitydelhi.in/'
   document_archive   = 'http://web.archive.org/web/20260724034800/https://nationallawuniversitydelhi.in/notification/AILET_2027.pdf'
 
   [[links.documents]]
+  document_type      = 'press_release'
+  document_stage     = 'all'
+  document_published = 2026-11-23
+  document_title     = 'AILET 2027'
+  document_url       = 'https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -353,7 +361,7 @@ link_apply         = 'https://nationallawuniversitydelhi.in/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:24+05:30
+provenance_last_checked = 2026-12-04T16:05:52+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

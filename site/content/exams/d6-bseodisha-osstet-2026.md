@@ -325,6 +325,14 @@ link_official_page = 'https://bseodisha.ac.in/'
 link_apply         = 'https://onlineapp.bseodisha.ac.in/osstetI2026'
 
   [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = '2026-11-09 NOTIFICATION REGARDING NON-RECEIPT & CORRECTION OF CERTIFCATES OF SOTET-2025, OTET-2025…'
+  document_url       = 'https://bseodisha.ac.in/certificates.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -335,7 +343,7 @@ link_apply         = 'https://onlineapp.bseodisha.ac.in/osstetI2026'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-24T02:49:10+05:30
+provenance_last_checked = 2026-12-04T16:05:51+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

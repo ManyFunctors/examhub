@@ -353,7 +353,7 @@ link_apply         = 'https://recruitment.sbi.bank.in/crpd-sco-2026-27-25/apply'
   document_published = 'unknown'
   document_title     = 'RECRUITMENT OF PROBATIONARY OFFICERS (INTERVIEW CALL LETTER IS AVAILABLE TO DOWNLOAD) ADVERTISEMENT…'
   document_url       = 'https://sbi.bank.in/documents/77530/59067274/02092026SBIPOMainsEnglish.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261101025056/https://sbi.bank.in/documents/77530/59067274/02092026SBIPOMainsEnglish.pdf'
 
   [[links.documents]]
   document_type      = 'other'
