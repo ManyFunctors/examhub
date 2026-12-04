@@ -75,3 +75,13 @@ def test_a_kept_record_with_aliases_still_gets_the_removed_pages_url():
     other = rec("eng")
     merged = dedupe.merge(keep, other)
     assert merged["aliases"] == ["/exams/old-name/", "/exams/eng/"]
+
+
+def test_a_document_heading_page_redirects_to_the_exam_holding_its_document():
+    docs = {"documents": [{"document_url": "https://x.in/b.pdf"}]}
+    real = rec("ceed", links=docs)
+    junk = rec("brochure", title_official="Information Brochure", exam_id="unknown", links=docs)
+    orphan = rec("scribe", title_official="services of a scribe", exam_id="unknown",
+                 links={"documents": [{"document_url": "https://x.in/other.pdf"}]})
+    recs = {"ceed.md": real, "brochure.md": junk, "scribe.md": orphan}
+    assert dedupe.headings(recs) == [("brochure.md", "ceed.md")]
