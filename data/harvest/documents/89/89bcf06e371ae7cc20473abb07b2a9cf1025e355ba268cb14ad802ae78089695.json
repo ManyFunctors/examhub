@@ -1,0 +1,57 @@
+{
+ "schema": 2,
+ "notice": {
+  "id": "89bcf06e371ae7cc20473abb07b2a9cf1025e355ba268cb14ad802ae78089695",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHSLE 2024 Option cum preference notice_4225.pdf",
+  "title": "Important Notice - Combined Higher Secondary (10+2) Level Examination, 2024",
+  "body": "in-ssc",
+  "exam": "in-ssc-chsl",
+  "feed": "in-ssc/notices-api",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "b195cebb0049d285dc9632c5230470a9ca911cdb6830c3fb70039db19d3b39ef",
+  "bytes": 974986,
+  "pages": 2,
+  "chars": 3944,
+  "ocr": false,
+  "indic_share": 0.03,
+  "fetched": "2026-12-04T07:45:05+05:30"
+ },
+ "kind": "result",
+ "dates": {
+  "registration_open": {
+   "date": "2025-02-04",
+   "evidence": "Accordingly, all candidates, who have appeared in Tier-II, are advised to submit their Option-cum- Preference for post(s)/Department(s) for CHSLE-2024 through their respective 'CANDIDATE LOGIN' on the website of SSC (Headquarters) i.e., htt",
+   "page": 1,
+   "from": "text"
+  },
+  "registration_deadline": {
+   "date": "2025-02-08",
+   "evidence": "Accordingly, all candidates, who have appeared in Tier-II, are advised to submit their Option-cum- Preference for post(s)/Department(s) for CHSLE-2024 through their respective 'CANDIDATE LOGIN' on the website of SSC (Headquarters) i.e., htt",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://ssc.gov.in/"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "from": "2025-02-04",
+   "until": "2025-02-08"
+  }
+ }
+}

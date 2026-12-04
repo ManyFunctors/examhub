@@ -1,0 +1,44 @@
+{
+ "schema": 2,
+ "notice": {
+  "id": "f3e997bef65c7fa443ae1249fbeb77fed0b3c527d676967f76e9e9c79a4f40e3",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SampleOptioncumpreferenceformofCHSLE2024_4225.pdf",
+  "title": "Sample Option-cum-Preference Form - Combined Higher Secondary (10+2) Level Examination, 2024",
+  "body": "in-ssc",
+  "exam": "in-ssc-chsl",
+  "feed": "in-ssc/notices-api",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "67b31a7e882c4ef5747bc1efe6e12fdc7f66536307ae5fe9c60c21a4cc628d55",
+  "bytes": 444927,
+  "pages": 4,
+  "chars": 6764,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T07:45:08+05:30"
+ },
+ "kind": "schedule",
+ "eligibility": {
+  "education_levels": [
+   "Postgraduate",
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "I have gone through the eligibility criteria in respect of Educational Qualification, Age, caste/ category certificate, PwBDs certificate, etc. as prescribed in the notice of examination for the post(s) opted by me",
+    "page": 3
+   },
+   {
+    "text": "I understand that the Post/ Department allocated to me would be final and any failure on my part to produce the requisite documents of eligibility in support of my candidature would lead to cancellation of my candidature and there would be no further consideration of my candidature for any other…",
+    "page": 3
+   }
+  ]
+ },
+ "summary": {
+  "education": [
+   "Postgraduate",
+   "Graduate"
+  ]
+ }
+}

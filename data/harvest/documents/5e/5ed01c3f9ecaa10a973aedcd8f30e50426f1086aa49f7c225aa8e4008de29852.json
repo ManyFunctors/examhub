@@ -1,0 +1,57 @@
+{
+ "schema": 2,
+ "notice": {
+  "id": "5ed01c3f9ecaa10a973aedcd8f30e50426f1086aa49f7c225aa8e4008de29852",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_03.pdf",
+  "title": "Details of Registration-cum-Choice Filling for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (Ayurveda) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/03 Dated 05.11.2026)",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/notice-board",
+  "published": "2026-11-05",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "8e535a588d8d789b1187030b97beeb7c3f114ee88d5e4cf4f4c9cf00aa751381",
+  "bytes": 269522,
+  "pages": 6,
+  "chars": 32152,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T07:45:14+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "BCECEB",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-11-11",
+   "evidence": "Last date of online Registration ............................................................................... : 11.11.2026 (10.00 pm) iv",
+   "page": 5,
+   "from": "text"
+  }
+ },
+ "eligibility": {
+  "education_levels": [
+   "Postgraduate",
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "Eligibility criteria, instructions and other details are available in the Prospectus of PGMAC(Ayush)-2026 for MD / MS (Ayurveda) which can be downloaded from the Board's website bceceboard.bihar.gov.in by clicking on the link “PGMAC(Ayurveda)-2026” under Prospectus Section",
+    "page": 1
+   },
+   {
+    "text": "* For Eligibility Criteria and other details, required Documents for admission on (DQ) Quota, candidates are advised to see 'Annexure-I' of Information Bulletin of AACCC which can be seen on AACCC Official Website",
+    "page": 4
+   }
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2026-11-11"
+  },
+  "education": [
+   "Postgraduate",
+   "Graduate"
+  ]
+ }
+}

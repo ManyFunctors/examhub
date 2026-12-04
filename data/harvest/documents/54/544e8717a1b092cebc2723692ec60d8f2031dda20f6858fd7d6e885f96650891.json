@@ -1,0 +1,76 @@
+{
+ "schema": 2,
+ "notice": {
+  "id": "544e8717a1b092cebc2723692ec60d8f2031dda20f6858fd7d6e885f96650891",
+  "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
+  "title": "Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027",
+  "body": "in-nta",
+  "exam": "in-nta-national-institute-of-fashion-technology",
+  "feed": "in-nta/niftee",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
+  "bytes": 396057,
+  "pages": 1,
+  "chars": 2238,
+  "ocr": false,
+  "indic_share": 0.06,
+  "fetched": "2026-12-04T07:45:17+05:30"
+ },
+ "kind": "corrigendum",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-10-16",
+   "evidence": "Revised Last Date(s) Online submission of Application Form",
+   "page": 1,
+   "from": "table"
+  },
+  "payment_deadline": {
+   "date": "2026-11-17",
+   "evidence": "Last date for submission of online application with late fee",
+   "page": 1,
+   "from": "table"
+  },
+  "correction_window": {
+   "date": "2026-11-22",
+   "evidence": "Correction particulars Application Form",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Revised Last Date(s) Online submission of Application Form",
+   "key": "registration_deadline",
+   "date": "2026-10-16",
+   "page": 1
+  },
+  {
+   "event": "Last date for submission of online application with late fee",
+   "key": "payment_deadline",
+   "date": "2026-11-17",
+   "page": 1
+  },
+  {
+   "event": "Correction particulars Application Form",
+   "key": "correction_window",
+   "date": "2026-11-22",
+   "page": 1
+  }
+ ],
+ "links": {
+  "apply": [
+   "https://exams.nta.nic.in/niftee/"
+  ],
+  "other": [
+   "http://www.nta.ac.in/",
+   "https://www.nta.ac.in"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2026-10-16"
+  }
+ }
+}

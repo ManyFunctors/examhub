@@ -1,0 +1,27 @@
+{
+ "schema": 2,
+ "notice": {
+  "id": "37e297218f0dd7720cdd03e5711664b207ce2681b0af07710e15edc8a5fe1db4",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261120161527.pdf",
+  "title": "Subject-wise Schedule of Joint CSIR-UGC NET December 2026 Read More",
+  "body": "in-nta",
+  "exam": "in-csir-net",
+  "feed": "in-nta/home",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "ad2879cc864a3dde59144c4afe0fddbf53ce173ad950441de8b0ff4c0bfad692",
+  "bytes": 409528,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T07:45:06+05:30"
+ },
+ "kind": "schedule",
+ "warnings": [
+  "page 1: OCR failed (no result after 300s)",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
