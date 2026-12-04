@@ -18,7 +18,7 @@ classifiers = [
 # HTTP and file IO. No model, no torch, no LLM in the extraction path.
 dependencies = [
   "httpx>=0.27",
-  "selectolax>=0.3.21,<1",  # 1.0 drops selectolax.parser
+  "selectolax>=0.3.21,<2",  # 1.0 drops selectolax.parser
   "pymupdf>=1.24",
   "pymupdf-layout>=1.28",
   "parsel>=1.9",
@@ -37,7 +37,7 @@ model = ["laya>=0.3.20", "torch>=2.0"]
 # and several NIC hosts answer zstd whatever the request says.
 # psycopg: crt.sh's public database, for Certificate Transparency discovery.
 # scrapy 2.20 + w3lib 2.6 fail to import on the runners (html_encoding).
-crawl = ["scrapy>=2.13,<2.20", "w3lib<2.5", "parsel>=1.9", "selenium>=4.20", "brotli>=1.1", "zstandard>=0.22", "psycopg[binary]>=3.2"]
+crawl = ["scrapy>=2.13,<2.20", "w3lib<2.7", "parsel>=1.9", "selenium>=4.20", "brotli>=1.1", "zstandard>=0.22", "psycopg[binary]>=3.2"]
 dev = ["pytest>=8.0", "tomli-w>=1.0"]
 
 [project.scripts]
