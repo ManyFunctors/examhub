@@ -8,12 +8,13 @@ parameters in the catalogue, never by writing a new adapter.
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import re
 from datetime import date
 from typing import Any, Iterator
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 
 from parsel import Selector
 
@@ -116,11 +117,30 @@ def canonical_url(url: str) -> str:
     return urlunsplit((parts.scheme.lower(), host, path, query, ""))
 
 
+#: base64("<file number>|<expiry>").<signature>, minted anew on every page load
+_EXPIRING = re.compile(r"(?<=[?&]token=)([A-Za-z0-9+/]+(?:%3D|=)*)\.[0-9a-f]{32,}", re.I)
+
+
+def _stable(url: str) -> str:
+    """An expiring download link reduced to the file number it names. For identity
+    only: the stored URL keeps its token, which is what fetches the file."""
+    def number(m: re.Match) -> str:
+        raw = unquote(m[1])
+        try:
+            text = base64.b64decode(raw + "=" * (-len(raw) % 4)).decode("ascii")
+        except ValueError:
+            return m[0]
+        found = re.fullmatch(r"(\d+)\|\d{9,}", text)
+        return found[1] if found else m[0]
+
+    return _EXPIRING.sub(number, url)
+
+
 def notice_id(url: str, title: str | None = None) -> str:
     """sha256 of the canonical URL; with ``title``, of URL and title. The
     second form is for feeds with ``identity = "url_title"``: update lists
     that reuse one URL per category and change only the dated title."""
-    key = canonical_url(url) + (f"\n{title}" if title else "")
+    key = _stable(canonical_url(url)) + (f"\n{title}" if title else "")
     return hashlib.sha256(key.encode()).hexdigest()
 
 
