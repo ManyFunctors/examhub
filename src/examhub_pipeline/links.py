@@ -56,6 +56,8 @@ def domain_of(url: str) -> str:
     return ".".join(labels[-keep:])
 
 
+#: a portal saying it is one particular recruitment's form
+_ONE_RECRUITMENT = re.compile(r"recruitment\s+(?:of|to)\b|for\s+the\s+post\s+of\b", re.I)
 #: Logins of civic services a jobs page happens to link to; none is an application form.
 _CIVIC_SERVICE = re.compile(r"admin|domicile|certificate|civil\s*registration|digilocker|aadhaar|ration\s*card|pension|property\s*tax|rti\b|citizens?\b|help\s*hub|grievance", re.I)
 
@@ -162,8 +164,20 @@ def fix(rec: dict, cat, checks: dict[str, dict] | None = None) -> list[str]:
         return (kind(u, checks) == "page" and bool(_APPLY_PATH.search(urlsplit(u).path)) and not _SESSION_URL.search(u)
                 and domain_of(u) in {domain_of(a) for a in anchors})
 
+    # a front page lists whatever its body is running, so a form found only there that says
+    # it is one recruitment's must name this exam (IBPS's offered another employer's)
+    listed = [u for u in urls if u != apply]
+
+    def front_only(u: str) -> bool:
+        by = [p for p, c in checks.items() if u in (c.get("apply_links") or [])
+              or f"apply-link:{p}" in (checks.get(u) or {}).get("refs", [])]
+        info = checks.get(u) or {}
+        return (bool(by) and u not in listed and all(not urlsplit(p).path.strip("/") for p in by)
+                and bool(_ONE_RECRUITMENT.search(f"{info.get('title', '')} {info.get('text', '')}"))
+                and not names_exam(info, called))
+
     portals = list(dict.fromkeys(
-        u for u in [*urls, *offered] if not _SESSION_URL.search(u) and not VOLATILE.search(u) and not THIRD_PARTY.search(u)
+        u for u in [*urls, *offered] if not front_only(u) and not _SESSION_URL.search(u) and not VOLATILE.search(u) and not THIRD_PARTY.search(u)
         # the record's own other links were put there for a reason; the current apply link and
         # anything a page offers must prove they are this exam's
         if (kind(u, checks) == "portal" and (fits(u) or (u in urls and u != apply))) or (u in urls and apply_like(u))))
@@ -173,7 +187,7 @@ def fix(rec: dict, cat, checks: dict[str, dict] | None = None) -> list[str]:
     new_apply = apply
     if portals:
         new_apply = apply if apply in portals else portals[0]
-    elif apply and kind(apply, checks) == "portal" and not fits(apply):
+    elif apply and kind(apply, checks) == "portal" and (not fits(apply) or front_only(apply)):
         new_apply = None  # a login that is not this exam's: no link beats a wrong one
     elif apply and (VOLATILE.search(apply) or kind(apply, checks) in ("file", "broken")):
         new_apply = None
@@ -196,7 +210,7 @@ def fix(rec: dict, cat, checks: dict[str, dict] | None = None) -> list[str]:
         new_official = official
 
     # every link not placed stays, as a document
-    unrelated = apply if new_apply is None and apply and kind(apply, checks) == "portal" and not fits(apply) else None
+    unrelated = apply if new_apply is None and apply and kind(apply, checks) == "portal" and (not fits(apply) or front_only(apply)) else None
     for u in urls:
         if u in (new_official, new_apply, unrelated) or any(d.get("document_url") == u for d in docs):
             continue
