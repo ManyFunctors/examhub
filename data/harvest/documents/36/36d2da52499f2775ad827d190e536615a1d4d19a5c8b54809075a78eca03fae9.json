@@ -1,0 +1,59 @@
+{
+ "schema": 2,
+ "notice": {
+  "id": "36d2da52499f2775ad827d190e536615a1d4d19a5c8b54809075a78eca03fae9",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
+  "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg. Read More",
+  "body": "in-nta",
+  "exam": "in-csir-net",
+  "feed": "in-nta/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "36b1a7bf45a6b10037bdc9bf55899d20bb803f46050d0fe276c9b093bcc6f70a",
+  "bytes": 316057,
+  "pages": 1,
+  "chars": 2147,
+  "ocr": false,
+  "indic_share": 0.06,
+  "fetched": "2026-12-04T06:23:02+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-19",
+   "until": "2026-12-27",
+   "evidence": "Joint CSIR-UGC NET December 2026-reg. 1. National Testing Agency (NTA) will conduct the Joint CSIR-UGC NET December 2026 examination in Computer-Based Test (CBT",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Joint CSIR-UGC NET December 2026-reg. 1. National Testing Agency (NTA) will conduct the Joint CSIR-UGC NET December 2026 examination in Computer-Based Test (CBT",
+   "key": "exam_date",
+   "date": "2026-12-19",
+   "page": 1,
+   "until": "2026-12-27"
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "links": {
+  "apply": [
+   "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+   "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK"
+  ],
+  "other": [
+   "https://csirnet.nta.nic.in/",
+   "https://www.nta.ac.in/"
+  ]
+ },
+ "summary": {
+  "exam_date": "2026-12-19"
+ }
+}

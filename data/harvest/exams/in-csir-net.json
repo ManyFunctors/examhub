@@ -5,9 +5,44 @@
  "body": "in-nta",
  "purpose": "eligibility",
  "cycle": "2026-12",
- "documents": 40,
- "documents_in_cycle": 4,
+ "documents": 42,
+ "documents_in_cycle": 6,
  "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2026-12-19",
+    "until": "2026-12-27",
+    "source": {
+     "notice": "36d2da52499f2775ad827d190e536615a1d4d19a5c8b54809075a78eca03fae9",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
+     "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg. Read More",
+     "kind": "notice",
+     "page": 1
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2026-12-19",
+   "source": {
+    "notice": "36d2da52499f2775ad827d190e536615a1d4d19a5c8b54809075a78eca03fae9",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
+    "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg. Read More",
+    "kind": "notice",
+    "page": 1
+   }
+  },
+  "apply_links": {
+   "value": [
+    "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+    "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK"
+   ],
+   "source": {
+    "notice": "36d2da52499f2775ad827d190e536615a1d4d19a5c8b54809075a78eca03fae9",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
+    "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg. Read More",
+    "kind": "notice"
+   }
+  },
   "eligibility": {
    "value": {
     "clauses": [
@@ -32,7 +67,6 @@
  },
  "gaps": [
   "apply",
-  "exam_date",
   "fee",
   "exam_pattern"
  ],
