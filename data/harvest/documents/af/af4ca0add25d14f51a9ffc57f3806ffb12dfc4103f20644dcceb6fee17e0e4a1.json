@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "af4ca0add25d14f51a9ffc57f3806ffb12dfc4103f20644dcceb6fee17e0e4a1",
   "url": "https://setexam.unipune.ac.in/SET_2026/Extension_SETAppplicationForm_WithLateFee_New.pdf",
@@ -16,12 +16,13 @@
   "pages": 1,
   "chars": 0,
   "ocr": true,
+  "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-10-23T08:01:05+05:30"
+  "fetched": "2026-12-04T21:21:09+05:30"
  },
  "kind": "corrigendum",
  "warnings": [
-  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "page 1: OCR failed (no result after 300s)",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }
