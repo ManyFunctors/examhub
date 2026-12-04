@@ -85,3 +85,11 @@ def test_a_document_heading_page_redirects_to_the_exam_holding_its_document():
                  links={"documents": [{"document_url": "https://x.in/other.pdf"}]})
     recs = {"ceed.md": real, "brochure.md": junk, "scribe.md": orphan}
     assert dedupe.headings(recs) == [("brochure.md", "ceed.md")]
+
+
+@pytest.mark.parametrize("title, heading", [
+    ("Information Brochure", True), ("services of a scribe", True),
+    ("CLAT 2027 Press Release — Click to read", True),
+    ("CEED 2027", False), ("Scribe Recruitment 2027", False)])
+def test_document_headings_are_told_from_exam_names(title, heading):
+    assert bool(dedupe.DOCUMENT_HEADING.search(title)) is heading

@@ -1,0 +1,15 @@
+name: install-hugo
+description: Install the pinned Hugo, verified against its published checksum
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        VERSION: "0.166.0"
+        SHA256: 52b06555f739b1a08e04f5c31296e9bdf166a012e9b7e3137befc889dbc24db8
+      run: |
+        set -euo pipefail
+        curl -fsSL --retry 3 --retry-all-errors -o "$RUNNER_TEMP/hugo.deb" \
+          "https://github.com/gohugoio/hugo/releases/download/v$VERSION/hugo_extended_${VERSION}_linux-amd64.deb"
+        echo "$SHA256  $RUNNER_TEMP/hugo.deb" | sha256sum -c -
+        sudo dpkg -i "$RUNNER_TEMP/hugo.deb"

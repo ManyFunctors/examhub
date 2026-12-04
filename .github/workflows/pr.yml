@@ -46,6 +46,11 @@ jobs:
         # Rules in pyproject.toml: unused / shadowed / undefined names, imports.
         run: uvx ruff check src tests
 
+      - name: Lint the workflows
+        uses: docker://rhysd/actionlint:1.7.7
+        with:
+          args: -shellcheck=
+
       - name: Lint the catalogue
         # Ids, vocabularies, references, regexes. A bad catalogue edit fails
         # here, before it can mislabel a single notice.

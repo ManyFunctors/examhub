@@ -53,7 +53,8 @@ has two escape hatches:
    `POST /repos/{owner}/{repo}/dispatches` with `{"event_type": "watch"}`
    every 5 minutes. It needs a fine-grained token with *Contents: write* on
    this repository only. `watch.yml` already listens for it. GitHub's own
-   schedule stays as the fallback.
+   schedule stays as the fallback. The same call with `recheck-hourly` as the
+   event type, hourly, does the same for the deadline check.
 2. **Stay public.** A */10 loop costs roughly 3 minutes per run, about
    13,000 minutes a month; a private repository gets 2,000 on Free. The
    repository is public for that reason (the data is public notices).
