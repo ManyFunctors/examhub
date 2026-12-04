@@ -1,0 +1,39 @@
+{
+ "schema": 3,
+ "notice": {
+  "id": "016bbbce9298f76c2a1932410a8b6fcd1eba5e356f4d6b0abe16df76d63d2ab5",
+  "url": "https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Media_Release_30-Nov-2026.pdf",
+  "title": "CAT 2026 Media Release 30 Nov 2026",
+  "body": "in-iims",
+  "exam": "in-cat",
+  "feed": "in-iims/cat",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "723b164465c9b2005331d7d6b71d062872577853af1375a5e4c8c4c7468a6211",
+  "bytes": 106942,
+  "pages": 1,
+  "chars": 837,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-04T15:41:49+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2026-11-29",
+   "evidence": "Common Admission Test 2026 (CAT 2026) was conducted on 29 November 2026 (Sunday) at 307 test centres spread across 170 cities in India",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "exam": {
+  "duration": {
+   "value": "The duration of the test was 120 minutes (160 minutes for PwBD candidates)",
+   "page": 1
+  }
+ },
+ "summary": {
+  "exam_date": "2026-11-29"
+ }
+}

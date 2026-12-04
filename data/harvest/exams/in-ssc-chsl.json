@@ -5,9 +5,35 @@
  "body": "in-ssc",
  "purpose": "recruitment",
  "cycle": "2025",
- "documents": 1,
+ "documents": 3,
  "documents_in_cycle": 1,
- "fields": {},
+ "fields": {
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Postgraduate",
+     "Graduate"
+    ],
+    "clauses": [
+     {
+      "text": "I have gone through the eligibility criteria in respect of Educational Qualification, Age, caste/ category certificate, PwBDs certificate, etc. as prescribed in the notice of examination for the post(s) opted by me",
+      "page": 3
+     },
+     {
+      "text": "I understand that the Post/ Department allocated to me would be final and any failure on my part to produce the requisite documents of eligibility in support of my candidature would lead to cancellation of my candidature and there would be no further consideration of my candidature for any other…",
+      "page": 3
+     }
+    ]
+   },
+   "source": {
+    "notice": "f3e997bef65c7fa443ae1249fbeb77fed0b3c527d676967f76e9e9c79a4f40e3",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SampleOptioncumpreferenceformofCHSLE2024_4225.pdf",
+    "title": "Sample Option-cum-Preference Form - Combined Higher Secondary (10+2) Level Examination, 2024",
+    "kind": "schedule"
+   },
+   "carried_from": "2024"
+  }
+ },
  "gaps": [
   "vacancies",
   "apply",
@@ -15,8 +41,7 @@
   "fee",
   "age",
   "pay",
-  "eligibility",
   "selection"
  ],
- "older_documents": 0
+ "older_documents": 2
 }

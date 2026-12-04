@@ -5,8 +5,8 @@
  "body": "in-indian-bank",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 31,
- "documents_in_cycle": 1,
+ "documents": 32,
+ "documents_in_cycle": 2,
  "fields": {
   "vacancies": {
    "value": {
@@ -483,15 +483,26 @@
    }
   },
   "dates": {
-   "registration_deadline": {
-    "date": "2026-11-25",
+   "age_as_on": {
+    "date": "2026-11-01",
     "source": {
-     "notice": "0016aa0c649c199d60b4709f872fb4bd86ba4b58e53dee2ecba4e3d95e6ad1db",
-     "url": "https://indianbank.bank.in/documents/20117/34414/FINAL UPDATED ADVERTISEMENT FOR ENGAGEMENT OF APPRENTICES FOR FY 2026-27 - 04.11.20262026_11_04_04_14_20.pdf/451450a2-0501-51ba-e37c-db63b9c27425",
-     "title": "Detailed advertisement for Engagement of Apprentices for FY 2026-27 under the Apprentices Act 1961",
+     "notice": "01f57fa8c5c7955c6c0c458b00cd1e7d22ebaeb654492c563e6a371dca5d7a6a",
+     "url": "https://indianbank.bank.in/documents/20117/34414/Detailed Advertisment for engagement of Consultant for Information Technology along with annexure2026_11_11_02_43_59.pdf/4ba14148-6ffd-8fc2-b957-f0faa1489ee3",
+     "title": "DETAILED ADVERTISEMENT - ENGAGEMENT OF CONSULTANT FOR INFORMATION TECHNOLOGY DEPARTMENT ON CONTRACT BASIS – 2026.",
      "kind": "advertisement",
-     "page": 15
+     "page": 7
     }
+   },
+   "registration_deadline": {
+    "date": "2026-12-01",
+    "source": {
+     "notice": "01f57fa8c5c7955c6c0c458b00cd1e7d22ebaeb654492c563e6a371dca5d7a6a",
+     "url": "https://indianbank.bank.in/documents/20117/34414/Detailed Advertisment for engagement of Consultant for Information Technology along with annexure2026_11_11_02_43_59.pdf/4ba14148-6ffd-8fc2-b957-f0faa1489ee3",
+     "title": "DETAILED ADVERTISEMENT - ENGAGEMENT OF CONSULTANT FOR INFORMATION TECHNOLOGY DEPARTMENT ON CONTRACT BASIS – 2026.",
+     "kind": "advertisement",
+     "page": 4
+    },
+    "alternatives": 1
    },
    "registration_open": {
     "date": "2026-11-05",
@@ -507,14 +518,14 @@
   "apply": {
    "value": {
     "from": "2026-11-05",
-    "until": "2026-11-25"
+    "until": "2026-12-01"
    },
    "source": {
-    "notice": "0016aa0c649c199d60b4709f872fb4bd86ba4b58e53dee2ecba4e3d95e6ad1db",
-    "url": "https://indianbank.bank.in/documents/20117/34414/FINAL UPDATED ADVERTISEMENT FOR ENGAGEMENT OF APPRENTICES FOR FY 2026-27 - 04.11.20262026_11_04_04_14_20.pdf/451450a2-0501-51ba-e37c-db63b9c27425",
-    "title": "Detailed advertisement for Engagement of Apprentices for FY 2026-27 under the Apprentices Act 1961",
+    "notice": "01f57fa8c5c7955c6c0c458b00cd1e7d22ebaeb654492c563e6a371dca5d7a6a",
+    "url": "https://indianbank.bank.in/documents/20117/34414/Detailed Advertisment for engagement of Consultant for Information Technology along with annexure2026_11_11_02_43_59.pdf/4ba14148-6ffd-8fc2-b957-f0faa1489ee3",
+    "title": "DETAILED ADVERTISEMENT - ENGAGEMENT OF CONSULTANT FOR INFORMATION TECHNOLOGY DEPARTMENT ON CONTRACT BASIS – 2026.",
     "kind": "advertisement",
-    "page": 15
+    "page": 4
    }
   },
   "apply_links": {
@@ -531,85 +542,74 @@
   "eligibility": {
    "value": {
     "education_levels": [
+     "Postgraduate",
      "Graduate"
     ],
     "clauses": [
      {
-      "text": "AGE & EDUCATIONAL QUALIFICATION:",
-      "page": 3
+      "text": "The eligibility criteria and terms of engagement is furnished hereunder:",
+      "page": 1
      },
      {
-      "text": "(For fulfillment of eligibility criteria relating to age, educational qualification, etc.)",
-      "page": 3
+      "text": "Age Minimum Age – 50 Years and Maximum Age - 65 years (inclusive of all relaxations) as on 01.11.2026 Educational Qualification Mandatory: Engineering Graduate or MCA or equivalent qualification from a recognized University / Institution",
+      "page": 1
      },
      {
-      "text": "Minimum 20 years and Maximum 28 years as on cut-off date i.e. candidates must have been born not later than 01.11.2006 and not earlier than 02.11.1998 (both days inclusive)",
-      "page": 3
+      "text": "The last assignment should have been:",
+      "page": 1
      },
      {
-      "text": "Educational Qualification",
-      "page": 3
+      "text": "The Bank reserves the right to alter, modify or change the eligibility criteria and / or any of the other terms and conditions spelt out in this notice, including criteria for qualifying/method and procedure for selection",
+      "page": 5
      },
      {
-      "text": "Graduate degree in any discipline from a recognized University or any equivalent qualifications recognized as such by the Central Government",
-      "page": 3
+      "text": "Only those candidates who fulfil the eligibility criteria will be called for interview and intimated by email",
+      "page": 5
      },
      {
-      "text": "Candidates must have passed their Graduation on or after 01.04.2022 and",
-      "page": 3
+      "text": "Candidates will have to produce original certificates for educational qualifications, experience, age, category etc. at the time of interview, in support of his/her eligibility, as per the details furnished in the application, failing which the candidate will not be allowed for interview and their…",
+      "page": 5
      },
      {
-      "text": "The candidate should possess a valid OBC certificate with a non-creamy layer clause as per the Government of India guidelines, from time to time",
-      "page": 4
-     },
-     {
-      "text": " Both the candidate as well as scribe will have to give a suitable undertaking confirming that the scribe fulfils all the stipulated eligibility criteria for a scribe mentioned above",
+      "text": "Only those candidates who agree to the terms and conditions as stipulated by the Bank in this advertisement and fulfil the eligibility criteria need apply",
       "page": 6
      },
      {
-      "text": "Further in case it later transpires that he/she did not fulfil any laid down eligibility criteria or suppressed material facts the candidature of the applicant will stand cancelled, irrespective of the result",
-      "page": 6
-     },
-     {
-      "text": "Registration Process All eligible candidates need to register himself/herself on the apprenticeship portal (NATS 2.0 Portal) - www.nats.education.gov.in before applying for apprenticeship in the Bank. (Only for candidates who have passed their graduation examination on or after 1st April 2022)",
+      "text": "Educational Qualification (please enclose copies of certificates)",
       "page": 8
      },
      {
-      "text": " Candidates who have already undergone apprenticeship training or have job experience for a period of 01 year or more after completion of educational qualifications shall not be eligible for being engaged as apprentice",
-      "page": 9
+      "text": "Further, I hereby declare/certify that all the information/statements furnished in this application are true and correct and also declare that I fulfil the eligibility criteria for the post applied for to the best of my knowledge and belief",
+      "page": 8
      },
      {
-      "text": " Mark sheets or certificates for educational qualifications",
-      "page": 18
-     },
-     {
-      "text": "Only those candidates who agree to the terms and conditions as stipulated by the Bank and fulfil the eligibility criteria need to apply",
-      "page": 22
-     },
-     {
-      "text": "My educational qualification is _______________________",
-      "page": 29
+      "text": "I understand that in the event of any information being found false or incorrect, or not satisfying the stipulated eligibility criteria for this post, my candidature is liable to be cancelled / rejected at any stage even after engagement in Bank",
+      "page": 8
      }
     ]
    },
    "source": {
-    "notice": "0016aa0c649c199d60b4709f872fb4bd86ba4b58e53dee2ecba4e3d95e6ad1db",
-    "url": "https://indianbank.bank.in/documents/20117/34414/FINAL UPDATED ADVERTISEMENT FOR ENGAGEMENT OF APPRENTICES FOR FY 2026-27 - 04.11.20262026_11_04_04_14_20.pdf/451450a2-0501-51ba-e37c-db63b9c27425",
-    "title": "Detailed advertisement for Engagement of Apprentices for FY 2026-27 under the Apprentices Act 1961",
+    "notice": "01f57fa8c5c7955c6c0c458b00cd1e7d22ebaeb654492c563e6a371dca5d7a6a",
+    "url": "https://indianbank.bank.in/documents/20117/34414/Detailed Advertisment for engagement of Consultant for Information Technology along with annexure2026_11_11_02_43_59.pdf/4ba14148-6ffd-8fc2-b957-f0faa1489ee3",
+    "title": "DETAILED ADVERTISEMENT - ENGAGEMENT OF CONSULTANT FOR INFORMATION TECHNOLOGY DEPARTMENT ON CONTRACT BASIS – 2026.",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "selection": {
    "value": [
-    "Computer-based test",
-    "Interview"
+    "Interview",
+    "Written examination",
+    "Group discussion",
+    "Preliminary examination"
    ],
    "source": {
-    "notice": "0016aa0c649c199d60b4709f872fb4bd86ba4b58e53dee2ecba4e3d95e6ad1db",
-    "url": "https://indianbank.bank.in/documents/20117/34414/FINAL UPDATED ADVERTISEMENT FOR ENGAGEMENT OF APPRENTICES FOR FY 2026-27 - 04.11.20262026_11_04_04_14_20.pdf/451450a2-0501-51ba-e37c-db63b9c27425",
-    "title": "Detailed advertisement for Engagement of Apprentices for FY 2026-27 under the Apprentices Act 1961",
+    "notice": "01f57fa8c5c7955c6c0c458b00cd1e7d22ebaeb654492c563e6a371dca5d7a6a",
+    "url": "https://indianbank.bank.in/documents/20117/34414/Detailed Advertisment for engagement of Consultant for Information Technology along with annexure2026_11_11_02_43_59.pdf/4ba14148-6ffd-8fc2-b957-f0faa1489ee3",
+    "title": "DETAILED ADVERTISEMENT - ENGAGEMENT OF CONSULTANT FOR INFORMATION TECHNOLOGY DEPARTMENT ON CONTRACT BASIS – 2026.",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "exam_pattern": {
    "value": [
