@@ -800,6 +800,14 @@ _VACANCY = re.compile(
     re.I,
 )
 
+def _is_year_label(clause: str, match: re.Match[str], number: int) -> bool:
+    """"Vacancies of 2027-28" and "vacancies 2026:CGHC:44352" name a year, not a count."""
+    if not 1990 <= number <= 2099:
+        return False
+    start, end = next(match.span(i) for i in range(1, (match.lastindex or 0) + 1) if match.group(i))
+    return bool(re.match(r"\s*[-–/:]\s*\w", clause[end:]) or re.search(r"\b(of|for|year)\s*$", clause[:start], re.I))
+
+
 _FEE_AMOUNT = re.compile(
     rf"{_INR}\s*\.?\s*{_NUM}\s*(?:/\s*-|-/\s*|-)?(?:\s*(?:only|per\s+(?:category|post|application)))?",
     re.I,
@@ -1307,8 +1315,8 @@ def _candidates_in_unit(
 
         # --- vacancy counts ------------------------------------------------
         for match in _VACANCY.finditer(clause):
-            number = parse_int(match.group(1))
-            if number is None or number <= 0 or number > 500000:
+            number = parse_int(next((g for g in match.groups() if g), ""))
+            if number is None or number <= 0 or number > 500000 or _is_year_label(clause, match, number):
                 continue
             out.append(
                 Candidate(
