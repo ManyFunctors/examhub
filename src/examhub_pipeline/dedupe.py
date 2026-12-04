@@ -25,7 +25,7 @@ from urllib.parse import urlsplit
 from . import catalogue as catalogue_mod
 from . import names as names_mod
 from . import record as record_mod
-from .crawl.adapters import UNINFORMATIVE
+from .crawl.adapters import DOCUMENT_HEADING, UNINFORMATIVE
 
 #: stands for "not known yet", so a known value replaces it
 _FILLABLE = {"unknown", "not_announced", ""}
@@ -271,6 +271,25 @@ def papers(recs: dict[str, dict]) -> list[tuple[str, list[str]]]:
     return out
 
 
+def _documents(rec: dict) -> dict[str, dict]:
+    return {d["document_url"]: d for d in (rec.get("links") or {}).get("documents") or [] if d.get("document_url")}
+
+
+def headings(recs: dict[str, dict]) -> list[tuple[str, str]]:
+    """(page titled by a document heading, the catalogued exam holding all its documents).
+    Its facts came from those same documents, so they are not merged in."""
+    out = []
+    for name, rec in recs.items():
+        mine = set(_documents(rec))
+        if rec.get("exam_id") != "unknown" or not mine or not DOCUMENT_HEADING.search(str(rec.get("title_official", ""))):
+            continue
+        real = sorted(n for n, r in recs.items()
+                      if r.get("exam_id") not in ("unknown", None, "") and mine <= set(_documents(r)))
+        if real:
+            out.append((name, real[0]))
+    return out
+
+
 def run(exams_dir: Path, *, apply: bool = False, log: Callable[[str], None] = print) -> Result:
     out = Result()
     loaded = {p.name: record_mod.load(p) for p in sorted(exams_dir.glob("*.md"))}
@@ -282,6 +301,20 @@ def run(exams_dir: Path, *, apply: bool = False, log: Callable[[str], None] = pr
             (exams_dir / name).unlink()
         del loaded[name]
     recs = {k: v[0] for k, v in loaded.items()}
+    for name, keep in headings(recs):
+        out.merged[name] = keep
+        log(f"dedupe: {name} is a document heading, its URL redirects to {keep}")
+        old, rec = recs.pop(name), recs[keep]
+        moved = [f"/exams/{old['slug']}/", *(old.get("aliases") or [])]
+        rec["aliases"] = list(dict.fromkeys([*(rec.get("aliases") or []), *moved]))
+        # an archived copy of a shared document is worth keeping
+        for url, doc in _documents(rec).items():
+            archive = _documents(old).get(url, {}).get("document_archive")
+            if archive and doc.get("document_archive", "unknown") == "unknown":
+                doc["document_archive"] = archive
+        if apply:
+            (exams_dir / keep).write_text(record_mod.dumps(rec, loaded[keep][1]), encoding="utf-8")
+            (exams_dir / name).unlink()
     for group in groups(recs, catalogue_mod.load()):
         # the fullest file is kept; a tie keeps the first name
         order = sorted(group, key=lambda n: (-_known(recs[n]), n))

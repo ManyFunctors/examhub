@@ -35,6 +35,10 @@ UNINFORMATIVE = re.compile(
     re.I,
 )
 
+#: A title that names a document or one section of it, never an exam.
+DOCUMENT_HEADING = re.compile(
+    r"^\s*(information\s+(brochure|bulletin)|(services\s+of\s+(a\s+)?)?scribe)\s*$|\bpress\s+release\b", re.I)
+
 #: Navigation and boilerplate. Applied only when a feed sets no `include`.
 NAV = re.compile(
     r"^\s*(home|about( us)?|contact( us)?|sitemap|site map|faq s?|help|login|log in|"
