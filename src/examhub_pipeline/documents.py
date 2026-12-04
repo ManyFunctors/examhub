@@ -34,7 +34,7 @@ from . import languages, reservation
 from .config import Settings
 from .extract import _pymupdf, pdf_pages
 
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 
 #: Table detection is the slow part (~0.2 s a page). A brochure's tables that
 #: matter are in its first pages; a 200-page list has nothing to structure.
@@ -612,7 +612,12 @@ def links_in(text: str, uris: Iterable[str] = ()) -> dict[str, list[str]]:
 _AGE_RANGE = re.compile(
     r"(?:between|from)?\s*(\d{2})\s*(?:years?\s*)?(?:and|to|-|–)\s*(\d{2})\s*years?", re.I
 )
-_AGE_MIN = re.compile(r"(?:minimum\s+age|not\s+(?:be\s+)?less\s+than|at\s+least)\D{0,40}?(\d{2})\s*years?", re.I)
+_AGE_MIN = re.compile(
+    r"(?:minimum\s+age|not\s+(?:be\s+)?(?:less\s+than|below|under)|at\s+least)\D{0,40}?(\d{2})\s*years?|"
+    r"(?:attained|completed)\s+(?:the\s+age\s+of\s+)?(\d{2})\s*years?\s+of\s+age", re.I
+)
+#: the "and above 32 years" that finishes "must not be below 20 years"
+_AGE_AND_ABOVE = re.compile(r"\band\s+above\s+(\d{2})\s*years?", re.I)
 _AGE_MAX = re.compile(
     r"(?:maximum\s+age|upper\s+age\s+limit|not\s+(?:be\s+)?(?:more\s+than|exceed\w*|above)|"
     r"below|under)\D{0,40}?(\d{2})\s*years?", re.I
@@ -622,7 +627,9 @@ _AGE_CLAUSE = re.compile(r"\bage\b", re.I)
 #: cumulative relaxation, and the ages of a candidate's dependants.
 _AGE_NOISE = re.compile(
     r"relax|concession|cumulative|children|spouse|\bsons?\b|daughters?|\bward\b|dependent|"
-    r"widow|retire|superannuation|service\s+of|served", re.I
+    r"widow|retire|superannuation|service\s+of|served|"
+    # ex-servicemen's own ceiling, physical tests, medical standards
+    r"demobili[sz]ed|ex-?servicem|defence\s+forces|minutes|vision|deaf|axial", re.I
 )
 
 
@@ -645,8 +652,10 @@ def age_limits(pages: Sequence[tuple[int, str]]) -> list[dict[str, Any]]:
                 low, high = int(m.group(1)), int(m.group(2))
             else:
                 a = _AGE_MIN.search(clause)
-                b = _AGE_MAX.search(clause)
-                low = int(a.group(1)) if a else None
+                # cut the minimum out first: "not below 21" also reads as "below 21"
+                rest = _AGE_MIN.sub(" ", clause)
+                b = _AGE_MAX.search(rest) or (a and _AGE_AND_ABOVE.search(rest))
+                low = int(a.group(1) or a.group(2)) if a else None
                 high = int(b.group(1)) if b else None
             if low is not None and not 14 <= low <= 60:
                 low = None
