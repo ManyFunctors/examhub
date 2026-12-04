@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "exam": "tn-tnpsc-group-1",
+ "name": "TNPSC Combined Civil Services Examination - I (Group I)",
+ "body": "tn-tnpsc",
+ "purpose": "recruitment",
+ "cycle": "2013",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "vacancies": {
+   "value": {
+    "total": 79,
+    "by_category": {
+     "Unreserved": 18,
+     "SC": 8,
+     "ST": 2,
+     "tn:BC": 17,
+     "tn:MBC/DNC": 13,
+     "tn:SC(A)": 3
+    },
+    "rows": [
+     {
+      "label": "DeputyCollector / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "tn:BC": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "Deputy Superintendentof Police (Category-I) / -",
+      "total": 33,
+      "by_category": {
+       "Unreserved": 7,
+       "tn:BC": 8,
+       "tn:MBC/DNC": 5,
+       "SC": 4,
+       "tn:SC(A)": 1,
+       "ST": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "3 . / Assistant Commissioner (CT) . . / -",
+      "total": 33,
+      "by_category": {
+       "Unreserved": 7,
+       "tn:BC": 7,
+       "tn:MBC/DNC": 6,
+       "SC": 4,
+       "tn:SC(A)": 1,
+       "ST": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "AssistantDirector ofRural Development Department / -",
+      "total": 10,
+      "by_category": {
+       "Unreserved": 2,
+       "tn:BC": 1,
+       "tn:MBC/DNC": 2,
+       "tn:SC(A)": 1
+      },
+      "page": 1
+     }
+    ],
+    "from": "table"
+   },
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  },
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 125,
+     "raw": "a For Preliminary Examination Rs .125/ - (Examination Fee Rs .75 / - + Cost of Application Rs .50/ -) (Rupees One hundred and twenty five only)",
+     "page": 8
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 75,
+     "raw": "a For Preliminary Examination Rs .125/ - (Examination Fee Rs .75 / - + Cost of Application Rs .50/ -) (Rupees One hundred and twenty five only)",
+     "page": 8
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 50,
+     "raw": "a For Preliminary Examination Rs .125/ - (Examination Fee Rs .75 / - + Cost of Application Rs .50/ -) (Rupees One hundred and twenty five only)",
+     "page": 8
+    }
+   ],
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement",
+    "page": 8
+   }
+  },
+  "dates": {
+   "age_as_on": {
+    "date": "2013-07-01",
+    "source": {
+     "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+     "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+     "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+     "kind": "advertisement",
+     "page": 2
+    }
+   }
+  },
+  "advertisement_no": {
+   "value": "17/2013",
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  },
+  "apply_links": {
+   "value": [
+    "https://www.tnpscexams.net",
+    "https://www.tnpscexamns.net"
+   ],
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  },
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Postgraduate",
+     "Graduate",
+     "Class 12",
+     "Class 10"
+    ],
+    "clauses": [
+     {
+      "text": "(B) EDUCATIONAL QUALIFICATION:-",
+      "page": 2
+     },
+     {
+      "text": "Candidates should possess the following or its equivalent qualification:-",
+      "page": 2
+     },
+     {
+      "text": "Candidates should possess a Degree of any of the Universities incorporated by an Act of the Central or State Legislature in India or any other Educational Institutions established by an Act of Parliament or declared to be deemed as a University under Section 3 of the University Grants Commission…",
+      "page": 2
+     },
+     {
+      "text": "(i) “The qualification prescribed for these posts should have been obtained by passing the required qualification in the order of studies 10th + HSC (or its equivalent)+ U.G. degree",
+      "page": 2
+     },
+     {
+      "text": "(ii) The candidates, who have written the final year degree examination, may also apply for the Preliminary Examination for direct recruitment to the posts included in Group-I Services, subject to the condition that they should produce proof of having passed the degree examination when admitted to…",
+      "page": 2
+     },
+     {
+      "text": "Name of the Post Minimum Age (should have completed) Maximum Age (should not have completed) SC’s, SC(A)’s, ST’s, MBC’s/DC’s, BC’s, BCM’s and DW’s of all castes “Others” i.e., candidates not belonging to SC’s, SC(A)’s, ST’s, MBC’s/DC’s, BC’s and BCM’s",
+      "page": 2
+     },
+     {
+      "text": "Assistant Director of Rural Development Department i) Post Graduate Degree in Rural Service of the Gandhigram Rural Institute, Madurai District",
+      "page": 3
+     },
+     {
+      "text": "[Candidates to be admitted to the Main Written Examination should upload evidence relating to preferential qualifications, if any, possessed by them, when called for.] (C) PHYSICAL QUALIFICATION:-",
+      "page": 3
+     },
+     {
+      "text": "Candidates applying for the post of Deputy Superintendent of Police (Category-I) must possess the following Physical qualifications:-",
+      "page": 3
+     },
+     {
+      "text": "For Men: Must be not less than 165 cms in Height and not less than 86 cms round the chest on full inspiration and must have a chest expansion of not less than 5 cms on full inspiration",
+      "page": 3
+     },
+     {
+      "text": "Candidates should possess adequate knowledge of Tamil on the date of this Notification",
+      "page": 5
+     },
+     {
+      "text": " Before applying, the candidates should have scanned image of their photograph and signature in CD/DVD/Pen drive as per their convenience",
+      "page": 8
+     },
+     {
+      "text": "Candidates are not required to submit along with their application any certificates in support of their claims regarding age, educational qualifications, experience, community certificates and certificates regarding their physical disability, etc., which should be submitted when called for by the…",
+      "page": 11
+     }
+    ]
+   },
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  },
+  "selection": {
+   "value": [
+    "Preliminary examination",
+    "Main examination",
+    "Written examination",
+    "Interview"
+   ],
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  },
+  "exam_pattern": {
+   "value": [
+    {
+     "paper": "SCs SC(A)s , , STs MBCs/ , DCs BCs and , BCMs",
+     "page": 6
+    },
+    {
+     "paper": "Single paper in General Studies-200 items Degree Standard Objective Type – General Studies 150 items – Aptitude & Mental Ability Test (SSLC Standard) 50 items",
+     "page": 6,
+     "marks": 300,
+     "duration": "3 Hours"
+    }
+   ],
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  },
+  "pay": {
+   "value": [
+    {
+     "low": 15600,
+     "high": 39100,
+     "text": "₹15,600–39,100",
+     "evidence": "No Name of the Post and Post Code Name of the Service and Code No.(001) No. of vacancies Scale of pay 1 Deputy Collector (Post Code: 1001) Tamil Nadu Civil Service 3 Rs.15,600-39,100/- (PB3) + 5400/-G.P",
+     "page": 1
+    }
+   ],
+   "source": {
+    "notice": "18af63be528eb3f04b89b8389e2ebc115e756ddb2b3631167491f24a488ce168",
+    "url": "https://tnpsc.gov.in/Document/english/17_2013_not_eng_grp1_2013.pdf",
+    "title": "POSTS INCLUDED (GROUP-I SERVICES)",
+    "kind": "advertisement"
+   }
+  }
+ },
+ "gaps": [
+  "apply",
+  "exam_date",
+  "age"
+ ],
+ "older_documents": 0
+}

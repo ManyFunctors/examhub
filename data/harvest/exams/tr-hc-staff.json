@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "exam": "tr-hc-staff",
+ "name": "Tripura HC Staff Recruitment (Clerk, Stenographer, Typist, Peon, and district courts)",
+ "body": "tr-hc",
+ "purpose": "recruitment",
+ "cycle": "2025",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2026-12-13",
+    "source": {
+     "notice": "4550377062426f40ae308b306f0fcdd0ab10021a317d746846cbcb8fec32c91a",
+     "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
+     "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D (Peon/Orderly/Guard etc.) for the establishments of the District & Subordinate Judiciary of Tripura.",
+     "kind": "advertisement",
+     "page": 1
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2026-12-13",
+   "source": {
+    "notice": "4550377062426f40ae308b306f0fcdd0ab10021a317d746846cbcb8fec32c91a",
+    "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
+    "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D (Peon/Orderly/Guard etc.) for the establishments of the District & Subordinate Judiciary of Tripura.",
+    "kind": "advertisement",
+    "page": 1
+   }
+  },
+  "advertisement_no": {
+   "value": "DC",
+   "source": {
+    "notice": "4550377062426f40ae308b306f0fcdd0ab10021a317d746846cbcb8fec32c91a",
+    "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
+    "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D (Peon/Orderly/Guard etc.) for the establishments of the District & Subordinate Judiciary of Tripura.",
+    "kind": "advertisement"
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "apply",
+  "fee",
+  "age",
+  "pay",
+  "eligibility",
+  "selection"
+ ],
+ "older_documents": 0
+}

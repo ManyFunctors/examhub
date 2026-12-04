@@ -5,8 +5,8 @@
  "body": "mz-mbse",
  "purpose": "school_board",
  "cycle": "2027",
- "documents": 2,
- "documents_in_cycle": 1,
+ "documents": 4,
+ "documents_in_cycle": 3,
  "fields": {
   "fee": {
    "value": [
@@ -91,6 +91,28 @@
     "page": 2
    }
   },
+  "dates": {
+   "exam_date": {
+    "date": "2027-02-10",
+    "source": {
+     "notice": "3a4c603e75d52b41d74dc3cdf5ccf4f7647fb8b0487c18cb3760f965e3cbbe85",
+     "url": "https://www.mbse.edu.in/wp-content/uploads/2026/11/HSLC-2027-Exam-Routine.pdf",
+     "title": "2027 HSLC Examination Routine",
+     "kind": "schedule",
+     "page": 1
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2027-02-10",
+   "source": {
+    "notice": "3a4c603e75d52b41d74dc3cdf5ccf4f7647fb8b0487c18cb3760f965e3cbbe85",
+    "url": "https://www.mbse.edu.in/wp-content/uploads/2026/11/HSLC-2027-Exam-Routine.pdf",
+    "title": "2027 HSLC Examination Routine",
+    "kind": "schedule",
+    "page": 1
+   }
+  },
   "apply_links": {
    "value": [
     "https://www.mbseonline.com",
@@ -120,8 +142,6 @@
    }
   }
  },
- "gaps": [
-  "exam_date"
- ],
+ "gaps": [],
  "older_documents": 1
 }

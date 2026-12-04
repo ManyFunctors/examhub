@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "exam": "in-hudco-recruitment",
+ "name": "HUDCO Direct Recruitment (non-GATE posts)",
+ "body": "in-hudco",
+ "purpose": "recruitment",
+ "cycle": "2026",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "advertisement_no": {
+   "value": "119/2026",
+   "source": {
+    "notice": "a98e80e31f44e788201ee675470eb123a92059bb0a4420d80d9a130805a1cd92",
+    "url": "https://www.hudco.org.in/writereaddata/Adv-dcp-191126.pdf",
+    "title": "Advertisement for the Post of Director (Corporate Planning), HUDCO",
+    "kind": "advertisement"
+   }
+  },
+  "eligibility": {
+   "value": {
+    "clauses": [
+     {
+      "text": "The applicant should possess cumulative experience of at least 5 years during the last 1 O Years in infrastructure financing or resolution of stressed assets or Business Development in infrastructure or Corporate Planning or Asset Monetization or HR and Legal framework at senior level of…",
+      "page": 2
+     }
+    ]
+   },
+   "source": {
+    "notice": "a98e80e31f44e788201ee675470eb123a92059bb0a4420d80d9a130805a1cd92",
+    "url": "https://www.hudco.org.in/writereaddata/Adv-dcp-191126.pdf",
+    "title": "Advertisement for the Post of Director (Corporate Planning), HUDCO",
+    "kind": "advertisement"
+   }
+  },
+  "pay": {
+   "value": [
+    {
+     "levels": [
+      14
+     ],
+     "low": 144200,
+     "high": 218200,
+     "text": "Pay Level 14, ₹144,200–218,200",
+     "evidence": "(viii) Rs. 144200-218200 (Level 14) (CDA) Post 01/01/2016 (a) Central Public Sector Enterprises- Eligible Scale of Pay Missions/Programs of Govt. of India or Infrastructure Financing will be given preference",
+     "page": 3
+    }
+   ],
+   "source": {
+    "notice": "a98e80e31f44e788201ee675470eb123a92059bb0a4420d80d9a130805a1cd92",
+    "url": "https://www.hudco.org.in/writereaddata/Adv-dcp-191126.pdf",
+    "title": "Advertisement for the Post of Director (Corporate Planning), HUDCO",
+    "kind": "advertisement"
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "apply",
+  "exam_date",
+  "fee",
+  "age",
+  "selection"
+ ],
+ "older_documents": 0
+}

@@ -5,9 +5,44 @@
  "body": "in-sail",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 3,
- "documents_in_cycle": 3,
+ "documents": 4,
+ "documents_in_cycle": 4,
  "fields": {
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 260,
+     "raw": "20daysormore Rs .260/ - per working day",
+     "page": 1
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 130,
+     "raw": "15 -19days Rs .130/ - per working day",
+     "page": 1
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 0,
+     "raw": "Lessthan15days Nil",
+     "page": 1
+    }
+   ],
+   "source": {
+    "notice": "f7c740a6be6d38810dd940cb66fd716a4c789223428443e46961664a9e1d743c",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
+    "title": "Proficiency Training of Dresser Cum Compounder in M&HS, CFP",
+    "kind": "notice",
+    "page": 1
+   }
+  },
   "age": {
    "value": {
     "limits": [
@@ -24,7 +59,8 @@
     "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
     "kind": "advertisement",
     "page": 1
-   }
+   },
+   "alternatives": 1
   },
   "dates": {
    "age_as_on": {
@@ -38,14 +74,15 @@
     }
    },
    "exam_date": {
-    "date": "2026-11-10",
+    "date": "2026-11-26",
     "source": {
-     "notice": "c3f073236c56ba3a0a44c53c887fa1f73c9dd57d358e2e146c0a2612ab42a866",
-     "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_27102026_152820.pdf",
-     "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
-     "kind": "advertisement",
-     "page": 2
-    }
+     "notice": "f7c740a6be6d38810dd940cb66fd716a4c789223428443e46961664a9e1d743c",
+     "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
+     "title": "Proficiency Training of Dresser Cum Compounder in M&HS, CFP",
+     "kind": "notice",
+     "page": 3
+    },
+    "alternatives": 1
    },
    "registration_deadline": {
     "date": "2026-10-20",
@@ -82,13 +119,13 @@
    }
   },
   "exam_date": {
-   "value": "2026-11-10",
+   "value": "2026-11-26",
    "source": {
-    "notice": "c3f073236c56ba3a0a44c53c887fa1f73c9dd57d358e2e146c0a2612ab42a866",
-    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_27102026_152820.pdf",
-    "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
-    "kind": "advertisement",
-    "page": 2
+    "notice": "f7c740a6be6d38810dd940cb66fd716a4c789223428443e46961664a9e1d743c",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
+    "title": "Proficiency Training of Dresser Cum Compounder in M&HS, CFP",
+    "kind": "notice",
+    "page": 3
    }
   },
   "advertisement_no": {
@@ -128,7 +165,7 @@
     "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
     "kind": "advertisement"
    },
-   "alternatives": 2
+   "alternatives": 3
   },
   "selection": {
    "value": [
@@ -140,12 +177,11 @@
     "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
     "kind": "advertisement"
    },
-   "alternatives": 1
+   "alternatives": 2
   }
  },
  "gaps": [
   "vacancies",
-  "fee",
   "pay"
  ],
  "older_documents": 0

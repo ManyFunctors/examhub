@@ -5,9 +5,60 @@
  "body": "pb-pspcl",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 2,
- "documents_in_cycle": 1,
- "fields": {},
+ "documents": 3,
+ "documents_in_cycle": 2,
+ "fields": {
+  "advertisement_no": {
+   "value": "01/Apprenticelineman/2026-27",
+   "source": {
+    "notice": "143e7f93e3ef784f8f5282cb3e74ae9071c9ed9d72600df63ad2d91cc7e8e229",
+    "url": "https://home.pspcl.in/LatestNewsDoc/syllabusforapprenticeshipinlinemantradesession2026-27-04_12_2026_03_45_05.pdf",
+    "title": "Syllabus and Examination Pattern for Selection of Apprenticeship in Lineman Trade 2026-2027",
+    "kind": "syllabus"
+   }
+  },
+  "selection": {
+   "value": [
+    "Computer-based test"
+   ],
+   "source": {
+    "notice": "143e7f93e3ef784f8f5282cb3e74ae9071c9ed9d72600df63ad2d91cc7e8e229",
+    "url": "https://home.pspcl.in/LatestNewsDoc/syllabusforapprenticeshipinlinemantradesession2026-27-04_12_2026_03_45_05.pdf",
+    "title": "Syllabus and Examination Pattern for Selection of Apprenticeship in Lineman Trade 2026-2027",
+    "kind": "syllabus"
+   }
+  },
+  "exam_pattern": {
+   "value": [
+    {
+     "paper": "1 .",
+     "page": 1
+    },
+    {
+     "paper": "2 .",
+     "page": 1
+    },
+    {
+     "paper": "3 .",
+     "page": 1
+    },
+    {
+     "paper": "4 .",
+     "page": 1
+    },
+    {
+     "paper": "Total",
+     "page": 1
+    }
+   ],
+   "source": {
+    "notice": "143e7f93e3ef784f8f5282cb3e74ae9071c9ed9d72600df63ad2d91cc7e8e229",
+    "url": "https://home.pspcl.in/LatestNewsDoc/syllabusforapprenticeshipinlinemantradesession2026-27-04_12_2026_03_45_05.pdf",
+    "title": "Syllabus and Examination Pattern for Selection of Apprenticeship in Lineman Trade 2026-2027",
+    "kind": "syllabus"
+   }
+  }
+ },
  "gaps": [
   "vacancies",
   "apply",
@@ -15,8 +66,7 @@
   "fee",
   "age",
   "pay",
-  "eligibility",
-  "selection"
+  "eligibility"
  ],
  "older_documents": 1
 }
