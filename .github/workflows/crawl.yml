@@ -66,6 +66,7 @@ jobs:
           mode: restore
 
       - name: Crawl every feed
+        id: feeds
         timeout-minutes: 80
         continue-on-error: true
         env:
@@ -79,10 +80,11 @@ jobs:
           if [ -n "${{ inputs.jurisdiction }}" ]; then
             args+=(-a "jurisdiction=${{ inputs.jurisdiction }}")
           fi
-          uv run scrapy crawl feeds "${args[@]}" -s LOG_LEVEL=INFO -s LOG_FILE=work/crawl.log || true
+          uv run scrapy crawl feeds "${args[@]}" -s LOG_LEVEL=INFO -s LOG_FILE=work/crawl.log
           tail -n 40 work/crawl.log
 
       - name: Read notification PDFs
+        id: documents
         # Nightly runs hit the 180-minute job limit here and lost every step
         # after it; a cap lets the rest of the crawl finish if a PDF hangs.
         timeout-minutes: 45
@@ -92,28 +94,32 @@ jobs:
         # bodies print in; `documents build` OCRs only pages with no text.
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-hin tesseract-ocr-mar tesseract-ocr-ben tesseract-ocr-guj tesseract-ocr-kan tesseract-ocr-mal tesseract-ocr-ori tesseract-ocr-pan tesseract-ocr-tam tesseract-ocr-tel tesseract-ocr-asm tesseract-ocr-urd >/dev/null
-          uv run scrapy crawl documents -a limit=150 -s LOG_LEVEL=INFO -s LOG_FILE=work/documents.log || true
+          uv run scrapy crawl documents -a limit=150 -s LOG_LEVEL=INFO -s LOG_FILE=work/documents.log
           uv run python -m examhub_pipeline documents build
 
       - name: Check the records' links
+        id: links
         timeout-minutes: 30
         continue-on-error: true
         # What each official page, apply link and document really is (file, portal,
         # page), read by the links step in the nightly recheck. Polite, like every crawl.
         env:
           MOZ_HEADLESS: "1"
-        run: uv run scrapy crawl links -s LOG_LEVEL=INFO -s LOG_FILE=work/links.log || true
+        run: uv run scrapy crawl links -s LOG_LEVEL=INFO -s LOG_FILE=work/links.log
 
       - name: Archive the PDFs read
+        id: archive
         timeout-minutes: 20
         # A Wayback Machine copy of each document, since notices get moved or deleted.
         # Free, no key. Gap-driven and rate-limited; a failure never fails the crawl.
-        run: uv run python -m examhub_pipeline archive --limit 40 || echo "::warning::archive step failed; see the log"
+        continue-on-error: true
+        run: uv run python -m examhub_pipeline archive --limit 40 || [ $? = 2 ]  # 2 = nothing to archive
 
       - name: List new notices
         run: uv run python -m examhub_pipeline.crawl.notify
 
       - name: Check catalogue URLs
+        id: verify
         timeout-minutes: 30
         continue-on-error: true
         run: |
@@ -121,18 +127,20 @@ jobs:
           if [ -n "${{ inputs.jurisdiction }}" ]; then
             args+=(-a "jurisdiction=${{ inputs.jurisdiction }}")
           fi
-          uv run scrapy crawl verify "${args[@]}" -s LOG_LEVEL=INFO -s LOG_FILE=work/verify.log || true
+          uv run scrapy crawl verify "${args[@]}" -s LOG_LEVEL=INFO -s LOG_FILE=work/verify.log
 
       - name: Discover new sources
+        id: discover
         timeout-minutes: 30
         continue-on-error: true
         if: inputs.discover || github.event_name == 'schedule'
         env:
           CERTSPOTTER_API_KEY: ${{ secrets.CERTSPOTTER_API_KEY }}
         # daily, about 27 minutes
-        run: uv run scrapy crawl discover -s LOG_LEVEL=INFO -s LOG_FILE=work/discover.log || true
+        run: uv run scrapy crawl discover -s LOG_LEVEL=INFO -s LOG_FILE=work/discover.log
 
       - name: Propose exams and sources
+        id: propose
         timeout-minutes: 10
         continue-on-error: true
         # Offline: reads the harvest, writes exam-/match-/source-proposals.jsonl.
@@ -158,6 +166,16 @@ jobs:
             uv run python -m examhub_pipeline catalogue coverage 2>&1 | tail -n 30
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+
+      # a swallowed failure still has to fail the run, so report.yml sees it
+      - name: Fail if any step failed
+        if: >-
+          always() && contains(toJSON(steps), '"outcome": "failure"')
+        env:
+          STEPS: ${{ toJSON(steps) }}
+        run: |
+          echo "$STEPS"
+          exit 1
 
       - name: Upload logs
         if: always()
