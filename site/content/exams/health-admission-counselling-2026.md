@@ -293,7 +293,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://meghealth.gov.in/'
-link_apply         = 'https://megedistrict.gov.in/directApply.do?serviceId=1560'
+link_apply         = 'unknown'
 
   [[links.documents]]
   document_type      = 'notification'
