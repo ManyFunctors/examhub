@@ -296,7 +296,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://www.nspcl.co.in/page/10'
-link_apply         = 'https://www.nspcl.co.in/page/10'
+link_apply         = 'https://nspclregistration.ibtexamination.com/App02NSpcL2026/index.php'
 documents          = []
 
 # ═══ provenance (never shown) ════════════════════════════════════════

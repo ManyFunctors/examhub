@@ -331,7 +331,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://www.upsc.gov.in/examinations/exam-calendar'
+link_official_page = 'https://www.upsc.gov.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
@@ -341,6 +341,14 @@ link_apply         = 'unknown'
   document_url       = 'https://www.upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526.pdf'
   document_archive   = 'not_archived'
   document_title     = 'Annual Calendar 2027'
+
+  [[links.documents]]
+  document_type      = 'calendar'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://www.upsc.gov.in/examinations/exam-calendar'
+  document_archive   = 'not_archived'
+  document_title     = 'Calendar'
 
   [[links.documents]]
   document_type      = 'other'
@@ -353,7 +361,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-04T06:28:46+05:30
+provenance_last_checked = 2026-12-04T16:05:54+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'fee.rows'

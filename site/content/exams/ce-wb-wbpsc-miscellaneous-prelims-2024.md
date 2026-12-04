@@ -318,7 +318,7 @@ link_apply         = 'https://psc.wb.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://wbpsc.ucanapply.com/'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261204033153/https://wbpsc.ucanapply.com/secure?app_id=UElZMDAwMDAwMQ=='
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

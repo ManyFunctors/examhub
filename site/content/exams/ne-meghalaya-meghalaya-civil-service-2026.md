@@ -325,7 +325,7 @@ link_apply         = 'https://mpsc.meghalaya.gov.in/'
   document_published = 2026-07-29
   document_title     = 'TENTATIVE PROGRAMME FOR THE MONTH OF SEPTEMBER 2026. MEGHALAYA CIVIL SERVICE (MCS) [OCTOBER 2025]'
   document_url       = 'https://mpsc.meghalaya.gov.in/programme/Notice29July2026a.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261105033846/https://mpsc.meghalaya.gov.in/programme/Notice29July2026a.pdf'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

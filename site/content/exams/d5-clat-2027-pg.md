@@ -12,7 +12,7 @@ slug                   = 'd5-clat-2027-pg'
 title_official         = 'Common Law Admission Test (CLAT) 2027 — Postgraduate Programme'
 title_series           = 'CLAT PG'
 title_aliases          = ['CLAT PG', 'Common Law Admission Test, 2027']
-aliases                = ['/exams/mgt-clat-2027/']
+aliases                = ['/exams/mgt-clat-2027/', '/exams/consortium-of-national-law-universities-clat-2027-press-release-click-to-read-the-official-press-release/']
 
 # ═══ who runs it, what it is ═════════════════════════════════════════
 purpose                = 'admission'

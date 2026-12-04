@@ -369,7 +369,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://admissions.nid.edu/'
-link_apply         = 'https://admissions.nid.edu/NIDA2027/Login.aspx'
+link_apply         = 'https://admissions.nid.edu/NIDA2027PDF/LoginPdf.aspx'
 
   [[links.documents]]
   document_type      = 'other'
@@ -385,6 +385,13 @@ link_apply         = 'https://admissions.nid.edu/NIDA2027/Login.aspx'
   document_published = 'unknown'
   document_url       = 'https://admissions.nid.edu/NIDA2027/Default.aspx'
   document_archive   = 'http://web.archive.org/web/20261003030114/https://admissions.nid.edu./NIDA2027/Default.aspx'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://admissions.nid.edu/NIDA2027/Login.aspx'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

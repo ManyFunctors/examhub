@@ -299,29 +299,21 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://psc.ap.gov.in/'
-link_apply         = 'unknown'
-
-  [[links.documents]]
-  document_type      = 'notification'
-  document_stage     = 'all'
-  document_published = 'unknown'
-  document_url       = 'https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications'
-  document_archive   = 'not_archived'
-
-  [[links.documents]]
-  document_type      = 'other'
-  document_stage     = 'all'
-  document_published = 'unknown'
-  document_url       = 'https://applications-psc.ap.gov.in/'
-  document_archive   = 'not_archived'
-  document_title     = '(Published on 30/10/2025)'
+link_official_page = 'https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications'
+link_apply         = 'https://applications-psc.ap.gov.in/'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://portal-psc.ap.gov.in/LoginApplication'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://psc.ap.gov.in/'
   document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

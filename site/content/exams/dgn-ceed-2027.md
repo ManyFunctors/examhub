@@ -19,6 +19,7 @@ streams                = ['design']
 recruitment_engagement = 'none'
 recruitment_drive      = 'none'
 recruitment_drive_for  = 'none'
+aliases                = ['/exams/indian-institute-of-technology-bombay-information-brochure/', '/exams/indian-institute-of-technology-bombay-services-of-a-scribe/']
 
 # ═══ who runs it ═════════════════════════════════════════════════════
 
