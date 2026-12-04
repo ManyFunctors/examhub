@@ -130,7 +130,8 @@ def fill_record(rec: dict, profile: dict, *, same_cycle_records: int) -> list[st
     day = _day((got or {}).get("date"))
     if got and plausible(day):
         held = _exam_window(rec)
-        if held and not _is_date(held[0].get("from")):
+        opens = ((rec.get("dates") or {}).get("application") or {}).get("from")
+        if held and not _is_date(held[0].get("from")) and not (_is_date(opens) and day < opens):
             win, path = held
             win["from"] = day
             win.setdefault("to", "unknown")

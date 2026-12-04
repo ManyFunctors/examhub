@@ -152,8 +152,36 @@ def _window_for(rec: dict, where: str) -> tuple[dict, str] | tuple[None, str]:
     return stage.setdefault(key, _window()), f"dates.stages[{n}].{key}"
 
 
+def date_conflicts(rec: dict) -> set[str]:
+    """Dates that cannot both be true: a window ending before it starts, or an exam
+    held before applications open."""
+    found: set[str] = set()
+    dates = rec.get("dates") or {}
+    opens = (dates.get("application") or {}).get("from")
+    windows = [(k, v) for k, v in dates.items() if isinstance(v, dict)]
+    for n, stage in enumerate(dates.get("stages") or []):
+        windows += [(f"stages[{n}].{k}", v) for k, v in stage.items() if isinstance(v, dict)]
+        exam = (stage.get("exam") or {}).get("from")
+        if isinstance(exam, dt.date) and isinstance(opens, dt.date) and exam < opens:
+            found.add(f"stages[{n}].exam before application")
+    for name, win in windows:
+        start, end = win.get("from"), win.get("to")
+        if isinstance(start, dt.date) and isinstance(end, dt.date) and end < start:
+            found.add(f"{name} reversed")
+    return found
+
+
 def set_date(rec: dict, field: str, day: dt.date, *, provisional: bool) -> str | None:
-    """Put one verified date in place. Returns the record path, or None."""
+    """Put one verified date in place. Returns the record path, or None. A date that
+    contradicts one already there is not written."""
+    trial = copy.deepcopy(rec)
+    if _set_date(trial, field, day, provisional=provisional) and date_conflicts(trial) - date_conflicts(rec):
+        log.warning("%s %s contradicts the record's other dates; not written", field, day)
+        return None
+    return _set_date(rec, field, day, provisional=provisional)
+
+
+def _set_date(rec: dict, field: str, day: dt.date, *, provisional: bool) -> str | None:
     if field not in DATE_FIELDS:
         return None
     where, end = DATE_FIELDS[field]
