@@ -13,6 +13,7 @@ added line, a notice that vanished from its feed is one changed `last_seen`.
 
 from __future__ import annotations
 
+import hashlib
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -80,15 +81,18 @@ def _load_canonical(path: Path) -> dict[str, dict]:
     out: dict[str, dict] = {}
     for r in read_jsonl(path):
         url = canonical_url(r["url"])
-        if url != r["url"]:
-            titled = r["id"] == notice_id(r["url"], r["title"])
-            r = {**r, "url": url, "id": notice_id(url, r["title"] if titled else None)}
+        # compared with the raw URL: the rules that made the stored id may be older
+        titled = r["id"] == hashlib.sha256(f"{r['url']}\n{r['title']}".encode()).hexdigest()
+        r = {**r, "url": url, "id": notice_id(url, r["title"] if titled else None)}
         prev = out.get(r["id"])
         if prev:
             if prev["first_seen"] < r["first_seen"]:
                 r["first_seen"] = prev["first_seen"]
             if "gone_since" not in prev or "gone_since" not in r:
                 r.pop("gone_since", None)
+                # the live copy's link is the one that still downloads
+                if "gone_since" not in prev:
+                    r["url"] = prev["url"]
         out[r["id"]] = r
     return out
 
