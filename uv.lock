@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -781,6 +781,7 @@ crawl = [
     { name = "psycopg", extra = ["binary"] },
     { name = "scrapy" },
     { name = "selenium" },
+    { name = "w3lib" },
     { name = "zstandard" },
 ]
 dev = [
@@ -808,10 +809,11 @@ requires-dist = [
     { name = "pymupdf-layout", specifier = ">=1.28" },
     { name = "pytesseract", marker = "extra == 'ocr'", specifier = ">=0.3.10" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
-    { name = "scrapy", marker = "extra == 'crawl'", specifier = ">=2.13" },
-    { name = "selectolax", specifier = ">=0.3.21" },
+    { name = "scrapy", marker = "extra == 'crawl'", specifier = ">=2.13,<2.20" },
+    { name = "selectolax", specifier = ">=0.3.21,<1" },
     { name = "selenium", marker = "extra == 'crawl'", specifier = ">=4.20" },
     { name = "tomli-w", marker = "extra == 'dev'", specifier = ">=1.0" },
+    { name = "w3lib", marker = "extra == 'crawl'", specifier = "<2.5" },
     { name = "zstandard", marker = "extra == 'crawl'", specifier = ">=0.22" },
 ]
 provides-extras = ["ocr", "model", "crawl", "dev"]
