@@ -34,7 +34,7 @@ from . import languages, reservation
 from .config import Settings
 from .extract import _pymupdf, pdf_pages
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 #: Table detection is the slow part (~0.2 s a page). A brochure's tables that
 #: matter are in its first pages; a 200-page list has nothing to structure.
@@ -682,6 +682,20 @@ def relaxation_prose(pages: Sequence[tuple[int, str]]) -> list[dict[str, Any]]:
     return _dedupe(out, ("categories", "years"))[:12]
 
 
+#: money a notice asks for that is not the fee to apply
+_NOT_APPLICATION_FEE = re.compile(
+    r"tuition|per\s+(?:semester|annum)|\bp\.a\.|with\s+(?:a\s+)?(?:late\s+)?(?:fine|fee)\b|\bfine\s+of|late\s+fee|"
+    r"stamp\s+paper|re-?check|answer\s*(?:sheet|script|book)|cent(?:re|er)\s+fee|rebate|"
+    r"correction\s+(?:in\s+particulars|window|charge|fee)", re.I)
+
+
+def application_fees(fees: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Drop fines, tuition and other charges. An amount of 1 to 9 is a broken
+    "1 000", and one above 25,000 is not an application fee; nil stays."""
+    return [f for f in fees if (f["amount"] == 0 or 10 <= f["amount"] <= 25000)
+            and not _NOT_APPLICATION_FEE.search(f.get("raw") or "")]
+
+
 def fees_prose(pages: Sequence[tuple[int, str]]) -> list[dict[str, Any]]:
     """Fee amounts in sentences, each tied to the categories beside it.
 
@@ -991,7 +1005,8 @@ def _structure(content: bytes, notice: dict[str, Any], settings: Settings, fetch
 
     # -- fees
     fees = [f for t in by_kind.get("fee", []) for f in parse_fee_table(t)]
-    record["fees"] = _dedupe(fees, ("categories", "except", "amount", "for")) or fees_prose(prose)
+    record["fees"] = (application_fees(_dedupe(fees, ("categories", "except", "amount", "for")))
+                      or application_fees(fees_prose(prose)))
 
     # -- age
     relax = [r for t in by_kind.get("relaxation", []) for r in parse_relaxation(t)]
