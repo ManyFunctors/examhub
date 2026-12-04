@@ -112,6 +112,7 @@ jobs:
           uv run python -m examhub_pipeline run \
             "${SOURCE_ARGS[@]}" \
             --run-limit 6 \
+            --review-limit 40 \
             --max-requests "${{ inputs.max_requests || 60 }}" \
             --host-delay 5
           code=$?

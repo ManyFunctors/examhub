@@ -58,6 +58,8 @@ class FieldChange:
         return self.kind != "unchanged"
 
 
+_CHECKED = re.compile(r"^[ \t]*provenance_last_checked\s*=.*$", re.M)
+
 #: Paths that move on every run and say nothing about the exam.
 BOOKKEEPING = ("provenance.", "links.documents")
 
@@ -158,6 +160,18 @@ class RecordChange:
     ocr: bool = False
     #: True when there is no committed record at this path yet.
     is_new: bool = False
+    #: Its notice was fetched and read, and nothing disputes the record.
+    confirmed: bool = False
+
+    @property
+    def only_checked(self) -> bool:
+        """Read again and unchanged: only the last-checked date moves."""
+        return self.confirmed and not self.is_new and self.is_noop and self.date_only() != self.before
+
+    def date_only(self) -> str:
+        """The record as it was, with this run's last-checked date."""
+        new = _CHECKED.search(self.after)
+        return _CHECKED.sub(lambda _: new[0], self.before, count=1) if new else self.before
 
     @property
     def material(self) -> list[FieldChange]:
@@ -246,13 +260,18 @@ class ReviewBundle:
         (root / "propose.patch").write_text(patch, encoding="utf-8")
         return root
 
+    @property
+    def rechecked(self) -> list[RecordChange]:
+        return [c for c in self.changes if c.only_checked]
+
     def unified_patch(self) -> str:
         chunks: list[str] = []
-        for change in self.material:
+        for change in [*self.material, *self.rechecked]:
             # a new record is a new file, so git apply creates it
+            after = change.date_only() if change.only_checked else change.after
             diff = difflib.unified_diff(
                 [] if change.is_new else change.before.splitlines(keepends=True),
-                change.after.splitlines(keepends=True),
+                after.splitlines(keepends=True),
                 fromfile="/dev/null" if change.is_new else f"a/{change.path}",
                 tofile=f"b/{change.path}",
                 n=3,
@@ -317,6 +336,8 @@ class ReviewBundle:
             f"absent(omitted) {counts['absent']}"
         )
         lines.append(header)
+        if self.rechecked:
+            lines.append(f"{len(self.rechecked)} record(s) read again and unchanged: last-checked date moves")
         if self.meta.get("model_available") is False:
             lines.append(
                 "! Laya was NOT available. Nothing below is model-verified; every "
@@ -443,6 +464,7 @@ def build_bundle(
             provenance_source=extra.get("source_url", ""),
             ocr=bool(extra.get("ocr", False)),
             is_new=bool(extra.get("is_new", False)),
+            confirmed=bool(extra.get("confirmed", False)),
         ))
     return bundle
 
