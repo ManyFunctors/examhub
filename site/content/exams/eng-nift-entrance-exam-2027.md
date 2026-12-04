@@ -356,6 +356,14 @@ link_apply         = 'https://exams.nta.nic.in/niftee/'
   document_title     = 'Inviting Online Applications for the National Institute of Fashion Technology Entrance Examination…'
 
   [[links.documents]]
+  document_type      = 'press_release'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = 'Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination…'
+  document_url       = 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -365,7 +373,7 @@ link_apply         = 'https://exams.nta.nic.in/niftee/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:24:15+05:30
+provenance_last_checked = 2026-12-04T06:28:40+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].exam'

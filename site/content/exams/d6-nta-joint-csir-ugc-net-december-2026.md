@@ -129,7 +129,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2026-12-19
+    to           = 'unknown'
+    status       = 'confirmed'
     change       = 'none'
     changed_from = 'none'
 
@@ -299,6 +301,14 @@ link_official_page = 'https://csirnet.nta.nic.in/'
 link_apply         = 'https://csirnet.nta.nic.in/'
 
   [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf'
+  document_archive   = 'not_archived'
+  document_title     = 'Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET…'
+
+  [[links.documents]]
   document_type      = 'calendar'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -309,12 +319,19 @@ link_apply         = 'https://csirnet.nta.nic.in/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:22+05:30
+provenance_last_checked = 2026-12-04T06:28:39+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'none'
   evidence_document = 'https://nta.ac.in/Download/Notice/Examcalendar.pdf'
   evidence_page     = 0
   evidence_words    = 'nothing extracted'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam.from'
+  evidence_document = 'https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf'
+  evidence_page     = 1
+  evidence_words    = 'exam date 2026-12-19'
   evidence_method   = 'rule'
 +++
