@@ -352,6 +352,22 @@ link_official_page = 'https://aiimsexams.ac.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = 'Information Brochure online seat allocation INICET January 2027 session'
+  document_url       = 'https://rrpdocuments.aiimsexams.ac.in/1796279382624-404805177.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'schedule'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = 'Schedule online seat allocation INICET January 2027 session'
+  document_url       = 'https://rrpdocuments.aiimsexams.ac.in/1796279429551-900017826.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -361,7 +377,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-09-27T19:36:16+05:30
+provenance_last_checked = 2026-12-04T06:28:41+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

@@ -7,7 +7,7 @@ cycle                  = 'unknown'
 cycle_status           = 'active'
 
 # ═══ titles (readers) ════════════════════════════════════════════════
-title                  = 'Advertisement for (1) B.Pharm (2) D.Pharm (3) BMLT/BMLS (4) B.Optom (5) BMRIT (6) BPT (7) BASLP AND (8) BND, against State Quota Seats'
+title                  = 'Advertisement'
 slug                   = 'health-and-family-welfare-department-meghalaya-mmsrb-advertisement-for-1-b-pharm-2-d-pharm-3-bmlt-bmls-4-b-optom-5-bmrit-6-bpt-7-basl'
 title_official         = 'Advertisement for (1) B.Pharm (2) D.Pharm (3) BMLT/BMLS (4) B.Optom (5) BMRIT (6) BPT (7) BASLP AND (8) BND, against State Quota Seats'
 title_series           = 'unknown'
@@ -299,11 +299,12 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_url       = 'https://meghealth.gov.in/news/2026-08-31-DHSMER-Estt-Para-Med-29-2026-27-5252-Advertisement%20Form%202026-27.pdf'
   document_archive   = 'not_archived'
+  document_title     = '2026 08 31 DHSMER Estt Para Med 29 2026 27 5252 Advertisement Form 2026 27'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-11-06T20:29:04+05:30
-provenance_last_checked = 2026-11-06T20:29:04+05:30
+provenance_last_checked = 2026-12-04T06:28:41+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'eligibility.age.age_as_of'
