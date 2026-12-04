@@ -34,7 +34,7 @@ from . import languages, reservation
 from .config import Settings
 from .extract import _pymupdf, pdf_pages
 
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 
 #: Table detection is the slow part (~0.2 s a page). A brochure's tables that
 #: matter are in its first pages; a 200-page list has nothing to structure.
@@ -797,6 +797,15 @@ _QUAL = re.compile(
 )
 
 
+#: instructions about proving eligibility, which say nothing about what it is
+_QUAL_NOISE = re.compile(
+    r"scribe|photocopy|in\s+original|original\s+(?:certificate|document)|upload|mark\s*sheets|called\s+for|"
+    r"shall\s+be\s+personally|fulfil\w*\s+(?:all\s+)?(?:the\s+)?(?:\w+\s+)?eligibility|photo\s*id|undertaking|"
+    r"retired|prospectus|information\s+bulletin", re.I)
+#: what a clause needs besides a level to say something: marks, experience, subjects, a course
+_QUAL_SAYS = re.compile(r"\d{2}\s*%|per\s*cent|experience|\bsubjects?\b|\bcourse\b|\bstandard\b|\bb\.\s?e\b", re.I)
+
+
 def qualifications(pages: Sequence[tuple[int, str]]) -> tuple[list[dict[str, Any]], list[str]]:
     """Qualification clauses, and the education levels they name."""
     clauses_out: list[dict[str, Any]] = []
@@ -806,6 +815,9 @@ def qualifications(pages: Sequence[tuple[int, str]]) -> tuple[list[dict[str, Any
             if not _QUAL.search(clause) or len(clause) < 25:
                 continue
             if re.search(r"date\s+of\s+birth|proof\s+of\s+age|for\s+age", clause, re.I):
+                continue
+            if _QUAL_NOISE.search(clause) or not (
+                    _QUAL_SAYS.search(clause) or any(re.search(p, clause, re.I) for p, _ in _EDU_LEVELS)):
                 continue
             clauses_out.append({"text": cand._clean_sentence(clause, 300), "page": page})
             for pattern, level in _EDU_LEVELS:
