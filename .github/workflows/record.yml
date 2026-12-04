@@ -190,7 +190,7 @@ jobs:
       - name: Gate the change before it is published
         # A pull request made with GITHUB_TOKEN triggers no checks of its own,
         # so the checks run here, on the tree the pull request will carry:
-        # tests, catalogue lint, the site build and the browse-page check.
+        # tests, catalogue and record lint, the site build and the browse-page check.
         # Failing the gate still opens the pull request, but it is not merged.
         id: gate
         run: |
@@ -198,6 +198,7 @@ jobs:
           ok=true
           uv run pytest -q -m "not model" || ok=false
           uv run python -m examhub_pipeline catalogue lint || ok=false
+          uv run python -m examhub_pipeline lint --repo "$GITHUB_WORKSPACE/site" || ok=false
           (cd site && TZ=Asia/Kolkata hugo --gc --minify --baseURL "/" && node tools/check-home.mjs public) || ok=false
           rm -rf site/public site/resources
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
