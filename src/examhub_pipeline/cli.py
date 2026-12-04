@@ -460,10 +460,10 @@ def _collect_pairs(
         ocr = any(doc.doc.is_ocr for doc, _ in per_doc)
         if ocr:
             ocr_documents += 1
-        # the record's own notice was read with the model and nothing in it is in doubt
+        # the record's own notice was read with the model and nothing in it disputes the record
         confirmed = model_available and any(
             doc.doc.text.strip() for doc, _ in primaries) and not any(
-            r.verdict in ("disputed", "undecided") for _, results in primaries for r in results.values())
+            r.verdict == "disputed" for _, results in primaries for r in results.values())
         pairs.append((path, baseline, after, merged_results,
                       {"confirmed": confirmed, "ocr": ocr, "is_new": is_new, "body": page, "source_url": winner.url}))
 
