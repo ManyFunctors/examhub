@@ -34,7 +34,7 @@ from . import languages, reservation
 from .config import Settings
 from .extract import _pymupdf, pdf_pages
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 #: Table detection is the slow part (~0.2 s a page). A brochure's tables that
 #: matter are in its first pages; a 200-page list has nothing to structure.
