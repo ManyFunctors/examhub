@@ -10,6 +10,8 @@ review bundle appears on disk.
 from __future__ import annotations
 
 import json
+import re
+import shutil
 from pathlib import Path
 
 import pytest
@@ -377,3 +379,35 @@ class TestRun:
         code, out = cli("run", "--source", "ugcnet", "--no-model", "--run-limit", "0")
         assert "total" in out
         assert "offline" in out
+
+
+# a notice read again with nothing new still moves the last-checked date
+def publish(settings, out_root):
+    for page in (out_root / "after").glob("*.md"):
+        target = settings.content_rel("content/exams/" + page.name)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(page.read_text(), encoding="utf-8")
+        yield target
+
+
+def test_only_the_date_moves(settings, cli, verifying):
+    seed_document(settings)
+    assert cli("review")[0] == EXIT_OK
+    root = sorted(settings.reviews_dir.iterdir())[-1]
+    [target] = publish(settings, root)
+    old = target.read_text()
+    target.write_text(re.sub(r"(provenance_last_checked\s*=\s*)\d{4}", r"\g<1>2020", old))
+    for done in settings.reviews_dir.iterdir():
+        shutil.rmtree(done)
+    code, out = cli("review")
+    assert code == EXIT_OK and "read again and unchanged" in out
+    patch = (sorted(settings.reviews_dir.iterdir())[-1] / "propose.patch").read_text()
+    changed = [line for line in patch.splitlines() if line[:1] in "+-" and line[:3] not in ("+++", "---")]
+    assert len(changed) == 2 and all("provenance_last_checked" in line for line in changed)
+
+
+def test_without_the_model_nothing_is_confirmed(settings, cli, verifying):
+    seed_document(settings)
+    cli("review")
+    list(publish(settings, sorted(settings.reviews_dir.iterdir())[-1]))
+    assert cli("review", "--no-model")[0] == EXIT_NO_CHANGE

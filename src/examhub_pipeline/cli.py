@@ -29,6 +29,7 @@ Exit codes matter for the scheduled job:
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
 import logging
 import re
@@ -459,8 +460,12 @@ def _collect_pairs(
         ocr = any(doc.doc.is_ocr for doc, _ in per_doc)
         if ocr:
             ocr_documents += 1
+        # the record's own notice was read with the model and nothing in it is in doubt
+        confirmed = model_available and any(
+            doc.doc.text.strip() for doc, _ in primaries) and not any(
+            r.verdict in ("disputed", "undecided") for _, results in primaries for r in results.values())
         pairs.append((path, baseline, after, merged_results,
-                      {"ocr": ocr, "is_new": is_new, "body": page, "source_url": winner.url}))
+                      {"confirmed": confirmed, "ocr": ocr, "is_new": is_new, "body": page, "source_url": winner.url}))
 
     meta = {
         "model_available": model_available,
@@ -616,6 +621,19 @@ def _apply(rec: dict, field: str, result: ValidationResult, doc: FetchedDoc) -> 
 
 
 
+def _by_turns(docs: Sequence[FetchedDoc]) -> list[FetchedDoc]:
+    """One document from each source in turn, so a limit does not drop whole sources."""
+    groups: dict[str, list[FetchedDoc]] = {}
+    for doc in docs:
+        groups.setdefault(doc.source_url, []).append(doc)
+    rounds = itertools.zip_longest(*groups.values())
+    return [doc for turn in rounds for doc in turn if doc is not None]
+
+
+#: Documents one `run` reviews unless told otherwise: about 70 s each on a runner.
+RUN_REVIEW_DOCS = 8
+
+
 def cmd_review(args: argparse.Namespace) -> int:
     settings = _settings(args)
     validator = LayaValidator(settings)
@@ -624,7 +642,7 @@ def cmd_review(args: argparse.Namespace) -> int:
         if args.url:
             docs = [d for d in docs if any(u in d.url for u in args.url)]
         if args.limit:
-            docs = docs[: args.limit]
+            docs = _by_turns(docs)[: args.limit]
         try:
             model_available = validator.available
         except ModelUnavailable as exc:
@@ -639,8 +657,8 @@ def cmd_review(args: argparse.Namespace) -> int:
         root = bundle.write(settings)
         _echo(bundle.render_summary())
         _echo(f"bundle: {root}")
-        material = bundle.material
-    if not material:
+        changed = bundle.material or bundle.rechecked
+    if not changed:
         return EXIT_NO_CHANGE
     return EXIT_OK
 
@@ -705,6 +723,8 @@ def cmd_run(args: argparse.Namespace) -> int:
     fetch_args.repo = settings.repo_dir
     fetch_args.work_dir = settings.work_dir
     fetch_args.cache_dir = settings.cache_dir
+    # --run-limit is per source; it must not cap the whole review
+    fetch_args.limit = args.review_limit
     review_rc = cmd_review(fetch_args)
     _echo("")
     _echo(f"total {time.perf_counter() - started:.1f}s")
@@ -964,6 +984,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("run", help="fetch, extract, validate and review in one go")
     p.add_argument("--source", action="append")
     p.add_argument("--run-limit", type=int, default=4, help="documents per source")
+    p.add_argument("--review-limit", type=int, default=RUN_REVIEW_DOCS, help="documents reviewed in all")
     p.add_argument("--direct-url", action="append")
     p.add_argument("--force", action="store_true")
     p.add_argument("--url", action="append")
