@@ -1,0 +1,134 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "ed2459f238331d98f80b690b082a9fafbaa9627be6f4352e6e8079cde7c65206",
+  "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News & Jobs_05122026_100054.pdf",
+  "title": "Information Handout (ENGLISH) for CBT to be held on 20.12.2026 for the Engagement of Young Professionals at Bokaro Steel Plant against AD No. BSL/R-YP/2026-01.",
+  "body": "in-sail",
+  "exam": "in-sail-recruitment",
+  "feed": "in-sail/careers",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "906335a608a0a0d62ddc282ae866714ddafc842f1144b1f0b2021e5a0c867302",
+  "bytes": 471860,
+  "pages": 6,
+  "chars": 19885,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-06T00:05:22+05:30"
+ },
+ "kind": "admit_card",
+ "selection": [
+  "Computer-based test"
+ ],
+ "exam_pattern": [
+  {
+   "paper": "EnglishLanguage",
+   "page": 1,
+   "questions": 30,
+   "marks": 30,
+   "duration": "20Minutes"
+  },
+  {
+   "paper": "LogicalReasoning",
+   "page": 1,
+   "questions": 35,
+   "marks": 35,
+   "duration": "20Minutes"
+  },
+  {
+   "paper": "QuantitativeAptitude",
+   "page": 1,
+   "questions": 35,
+   "marks": 35,
+   "duration": "20Minutes"
+  },
+  {
+   "paper": "Total",
+   "page": 1,
+   "questions": 100,
+   "marks": 100,
+   "duration": "60Minutes"
+  },
+  {
+   "paper": "Q1 . .",
+   "page": 3
+  },
+  {
+   "paper": "(2) 49",
+   "page": 3
+  },
+  {
+   "paper": "Q2 . .",
+   "page": 3
+  },
+  {
+   "paper": "(2) above70",
+   "page": 3
+  },
+  {
+   "paper": "(5) Otherthanthosegivenasoptions",
+   "page": 3
+  },
+  {
+   "paper": "Q3 . .",
+   "page": 3
+  },
+  {
+   "paper": "(2) 110&below",
+   "page": 3
+  },
+  {
+   "paper": "(5) Otherthanthosegivenasoptions",
+   "page": 3
+  },
+  {
+   "paper": "Q4 . .",
+   "page": 3
+  },
+  {
+   "paper": "(3) 48402",
+   "page": 3
+  },
+  {
+   "paper": "Q5 . .",
+   "page": 3
+  },
+  {
+   "paper": "Rs .5/ -",
+   "page": 3
+  },
+  {
+   "paper": "Q6 . .",
+   "page": 3
+  },
+  {
+   "paper": "(3) 108",
+   "page": 3
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  },
+  "negative_marking": {
+   "value": "One-fourth of the marks assigned for each wrong answer",
+   "page": 1
+  },
+  "duration": {
+   "value": "60 Minutes The time for the exam is 60 minutes",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "http://www.sail.co.in/",
+   "https://www.sail.co.in"
+  ]
+ },
+ "summary": {
+  "selection": "Computer-based test"
+ }
+}

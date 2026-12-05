@@ -5,8 +5,8 @@
  "body": "br-bceceb",
  "purpose": "admission",
  "cycle": "2026",
- "documents": 37,
- "documents_in_cycle": 37,
+ "documents": 39,
+ "documents_in_cycle": 39,
  "fields": {
   "vacancies": {
    "value": {
@@ -701,50 +701,50 @@
     }
    },
    "payment_deadline": {
-    "date": "2026-11-01",
+    "date": "2026-12-09",
     "source": {
-     "notice": "59073e57f23dd306b7bf197510a2d0c67796d82f77bbe565ca1d46f0b5be5af5",
-     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_06.pdf",
-     "title": "Details for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Round-3(Adv. No. BCECEB[UGMAC(Ayush)]-2026/06 Dated 24.10.2026)",
-     "kind": "notice",
-     "page": 6
-    },
-    "alternatives": 1
-   },
-   "registration_deadline": {
-    "date": "2026-11-11",
-    "source": {
-     "notice": "1defdfebdeab497a1832216ca99ddc73aa354c941d085cf9cd4b71e347971090",
-     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_05.pdf",
-     "title": "Details of Registration-cum-Choice Filling for Post Graduate Degree for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (Unani) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/05 Dated 05.11.2026)",
-     "kind": "advertisement",
-     "page": 5
-    },
-    "alternatives": 7
-   },
-   "registration_open": {
-    "date": "2026-10-28",
-    "source": {
-     "notice": "59073e57f23dd306b7bf197510a2d0c67796d82f77bbe565ca1d46f0b5be5af5",
-     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_06.pdf",
-     "title": "Details for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Round-3(Adv. No. BCECEB[UGMAC(Ayush)]-2026/06 Dated 24.10.2026)",
-     "kind": "notice",
+     "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
+     "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+     "kind": "schedule",
      "page": 6
     },
     "alternatives": 2
+   },
+   "registration_deadline": {
+    "date": "2026-12-09",
+    "source": {
+     "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
+     "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+     "kind": "schedule",
+     "page": 6
+    },
+    "alternatives": 8
+   },
+   "registration_open": {
+    "date": "2026-12-07",
+    "source": {
+     "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
+     "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+     "kind": "schedule",
+     "page": 6
+    },
+    "alternatives": 3
    }
   },
   "apply": {
    "value": {
-    "from": "2026-10-28",
-    "until": "2026-11-11"
+    "from": "2026-12-07",
+    "until": "2026-12-09"
    },
    "source": {
-    "notice": "1defdfebdeab497a1832216ca99ddc73aa354c941d085cf9cd4b71e347971090",
-    "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_05.pdf",
-    "title": "Details of Registration-cum-Choice Filling for Post Graduate Degree for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (Unani) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/05 Dated 05.11.2026)",
-    "kind": "advertisement",
-    "page": 5
+    "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
+    "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
+    "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+    "kind": "schedule",
+    "page": 6
    }
   },
   "exam_date": {
@@ -765,7 +765,7 @@
     "title": "Details of Registration-cum-Choice Filling for Post Graduate Degree for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (Unani) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/05 Dated 05.11.2026)",
     "kind": "advertisement"
    },
-   "alternatives": 11
+   "alternatives": 13
   },
   "eligibility": {
    "value": {

@@ -1,0 +1,102 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "e608eb37d3db622337cba98f0724a91981140dcdada917dfaa5314746e181236",
+  "url": "https://www.iob.bank.in/documents/d/guest/tuticorin-advertisement",
+  "title": "Advertisement - (View)",
+  "body": "in-iob",
+  "exam": "in-iob-recruitment",
+  "feed": "in-iob/careers",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "e4ca7546722a54659a19e16ce25bef012047dffd2732ba9aeba15ceaed8164ef",
+  "bytes": 452384,
+  "pages": 8,
+  "chars": 16499,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-06T00:05:24+05:30"
+ },
+ "kind": "advertisement",
+ "vacancies": {
+  "total": 2,
+  "rows": [
+   {
+    "label": "OfficeAssistant",
+    "total": 1,
+    "page": 1
+   },
+   {
+    "label": "Watchmen/Gardener",
+    "total": 1,
+    "page": 1
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 200,
+   "raw": "Application fee of Rs.200/- for the post of Faculty towards the expenditure related to selection process which includes written test and interview has to be credited/sent to the following account S.no District Account number Account name…",
+   "page": 2
+  }
+ ],
+ "age": {
+  "limits": [
+   {
+    "min": 22,
+    "max": 40,
+    "evidence": "Desirable age for all positions is 22-40 years",
+    "page": 1
+   }
+  ]
+ },
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "Watchmen/Gardener  Should have passed 7th Standard",
+    "page": 1
+   },
+   {
+    "text": " Should have experience preferably in agriculture/gardening horticulture",
+    "page": 1
+   },
+   {
+    "text": "Only those candidates who meet the minimum eligibility criteria as outlined above will be considered",
+    "page": 1
+   }
+  ]
+ },
+ "selection": [
+  "Written examination",
+  "Interview",
+  "Medical examination"
+ ],
+ "links": {
+  "other": [
+   "https://www.iob.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 2,
+  "fee": {
+   "min": 200,
+   "max": 200
+  },
+  "age": {
+   "min": 22,
+   "max": 40
+  },
+  "education": [
+   "Graduate"
+  ],
+  "selection": "Written examination → Interview → Medical examination"
+ }
+}

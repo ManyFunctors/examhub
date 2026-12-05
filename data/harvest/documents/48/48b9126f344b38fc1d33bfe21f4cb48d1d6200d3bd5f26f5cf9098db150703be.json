@@ -1,0 +1,50 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
+  "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/notice-board",
+  "published": "2026-12-05",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "ea92c6f4c88a12dceba23d820ba3e7c7598c22eb23ba8e41255ecbff49d2559b",
+  "bytes": 194246,
+  "pages": 6,
+  "chars": 34088,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-06T00:05:27+05:30"
+ },
+ "kind": "schedule",
+ "advertisement_no": "BCECEB",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-12-09",
+   "evidence": "Last date of online Registration .......................................................................... : 09.12.2026 (10.00 pm) v",
+   "page": 6,
+   "from": "text"
+  },
+  "registration_open": {
+   "date": "2026-12-07",
+   "evidence": "Consent for Round-3 with Payment (if any) from such candidates who have alreadyduly submitted the Application Form earlier............................................ : 07.12.2026 to 09.12.2026 (11.59 pm) vii",
+   "page": 6,
+   "from": "text"
+  },
+  "payment_deadline": {
+   "date": "2026-12-09",
+   "evidence": "Consent for Round-3 with Payment (if any) from such candidates who have alreadyduly submitted the Application Form earlier............................................ : 07.12.2026 to 09.12.2026 (11.59 pm) vii",
+   "page": 6,
+   "from": "text"
+  }
+ },
+ "summary": {
+  "apply": {
+   "from": "2026-12-07",
+   "until": "2026-12-09"
+  }
+ }
+}
