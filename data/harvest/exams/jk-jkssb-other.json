@@ -5,53 +5,185 @@
  "body": "jk-jkssb",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 3,
- "documents_in_cycle": 3,
+ "documents": 4,
+ "documents_in_cycle": 4,
  "fields": {
+  "vacancies": {
+   "value": {
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "OBC": 0,
+     "SC": 1,
+     "EWS": 0,
+     "jk:RBA": 0,
+     "jk:ALC/IB": 0
+    },
+    "rows": [
+     {
+      "label": "Agriculture Production Department / Director Animal , Husbandry Department , Jammu / Level -2 (19900 - 63200) / Driver / Div . Jammu / Minimum Matric & maximum 10+2 having valid HGV/PSV driving Licence / The selection for the post shall be made on the basis of merit obtained in the written/OMR examination only . The candidate(s) shall have to qualify Driving Test to be eligible to appear for written examination .",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 1,
+       "OBC": 0,
+       "jk:ALC/IB": 0,
+       "jk:RBA": 0,
+       "EWS": 0
+      },
+      "page": 15
+     },
+     {
+      "label": "Agriculture Production Department / Director Animal , Husbandry Department , Jammu / Level -2 (19900 - 63200) / Driver / Poonch / Minimum Matric & maximum 10+2 having valid HGV/PSV driving Licence / The selection for the post shall be made on the basis of merit obtained in the written/OMR examination only . The candidate(s) shall have to qualify Driving Test to be eligible to appear for written examination .",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 0,
+       "OBC": 0,
+       "jk:ALC/IB": 0,
+       "jk:RBA": 0,
+       "EWS": 0
+      },
+      "page": 15
+     }
+    ],
+    "from": "table"
+   },
+   "source": {
+    "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+    "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "title": "12 of 2026 -- (02/12/2026)",
+    "kind": "advertisement"
+   }
+  },
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 600,
+     "raw": "FEE PAYABLE: RS .600/ (RUPEES SIX HUNDRED ONLY) IN CASE OF -",
+     "page": 13
+    },
+    {
+     "categories": [
+      "SC",
+      "ST",
+      "PwBD",
+      "EWS"
+     ],
+     "amount": 500,
+     "raw": "CANDIDATES BELONGING TO SC ST 1 ST 2 PWBD & EWS CATEGORIES THE , - , - , , FEE PAYABLE SHALL BE RS 500/ (RUPEES FIVE HUNDRED ONLY) . -",
+     "page": 13
+    }
+   ],
+   "source": {
+    "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+    "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "title": "12 of 2026 -- (02/12/2026)",
+    "kind": "advertisement",
+    "page": 13
+   }
+  },
   "dates": {
    "registration_deadline": {
-    "date": "2026-12-29",
+    "date": "2027-02-17",
     "source": {
-     "notice": "a5e4db5a7ccb00122d11eeff6e24962be92d3c2ead83fb208e6ca40763558ef4",
-     "url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
-     "title": "11 of 2026 -- (27/10/2026)",
-     "kind": "result",
-     "page": 2
+     "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+     "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+     "title": "12 of 2026 -- (02/12/2026)",
+     "kind": "advertisement",
+     "page": 3
     },
-    "alternatives": 2
+    "alternatives": 3
    }
   },
   "apply": {
    "value": {
     "from": null,
-    "until": "2026-12-29"
+    "until": "2027-02-17"
    },
    "source": {
-    "notice": "a5e4db5a7ccb00122d11eeff6e24962be92d3c2ead83fb208e6ca40763558ef4",
-    "url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
-    "title": "11 of 2026 -- (27/10/2026)",
-    "kind": "result",
-    "page": 2
+    "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+    "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "title": "12 of 2026 -- (02/12/2026)",
+    "kind": "advertisement",
+    "page": 3
    }
   },
   "advertisement_no": {
    "value": "tification",
    "source": {
-    "notice": "a5e4db5a7ccb00122d11eeff6e24962be92d3c2ead83fb208e6ca40763558ef4",
-    "url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
-    "title": "11 of 2026 -- (27/10/2026)",
-    "kind": "result"
+    "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+    "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "title": "12 of 2026 -- (02/12/2026)",
+    "kind": "advertisement"
    },
-   "alternatives": 2
+   "alternatives": 3
+  },
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Graduate",
+     "Diploma / ITI"
+    ],
+    "clauses": [
+     {
+      "text": "d) In case of candidates claiming possession of equivalent educational qualification (where it is applicable/required), it shall be mandatory to produce relevant Equivalence Certificate or seek equivalence from the concerned competent authorities as and when required by the Board",
+      "page": 4
+     },
+     {
+      "text": "282 Geology & Mining Director, Geology and Mining Level-4 (25500- 81100) Assistant Draftsman UT 1 1 0 0 0 0 0 0 2 The Candidate should possess 02 years Diploma in Draftsmanship in Civil Engineering from a recognized Institute",
+      "page": 21
+     }
+    ]
+   },
+   "source": {
+    "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+    "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "title": "12 of 2026 -- (02/12/2026)",
+    "kind": "advertisement"
+   }
+  },
+  "pay": {
+   "value": [
+    {
+     "levels": [
+      2
+     ],
+     "text": "Pay Level 2",
+     "evidence": "Pay Scale of the Post Name of the post Cadre of the post OM SC ST1 ST2 OBC ALC /IB RBA EWS Total Qualification prescribed Criteria for Selection 268 Agriculture Production Department Director, Animal Husbandry Department, Jammu Level-2 (19900- 63200) Driver Div",
+     "page": 15
+    },
+    {
+     "levels": [
+      4
+     ],
+     "text": "Pay Level 4",
+     "evidence": "272 Agriculture Production Department Director Agriculture Kashmir Level -4 (25500- 81100) Draftsman Grade-II Kashmir Division 1 1 0 0 0 0 0 0 2 02 Years Draftsman Training Course from a recognised Institute The selection for the post shall be made on the basis of merit obtained in the written/OMR…",
+     "page": 16
+    },
+    {
+     "levels": [
+      6
+     ],
+     "text": "Pay Level 6",
+     "evidence": "314 Law, Justice and Parliamentary Affairs (Advocate General’s Organisation) Law, Justice and Parliamentary Affairs Level-6 (35400- 112400) Library Assistant UT 1 0 0 0 0 0 0 0 1 Graduation in Library Sciences from a recognized University",
+     "page": 34
+    }
+   ],
+   "source": {
+    "notice": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+    "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "title": "12 of 2026 -- (02/12/2026)",
+    "kind": "advertisement"
+   }
   }
  },
  "gaps": [
-  "vacancies",
   "exam_date",
-  "fee",
   "age",
-  "pay",
-  "eligibility",
   "selection"
  ],
  "older_documents": 0

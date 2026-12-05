@@ -5,8 +5,8 @@
  "body": "br-bceceb",
  "purpose": "admission",
  "cycle": "2026",
- "documents": 35,
- "documents_in_cycle": 35,
+ "documents": 37,
+ "documents_in_cycle": 37,
  "fields": {
   "vacancies": {
    "value": {
@@ -689,6 +689,17 @@
    }
   },
   "dates": {
+   "exam_date": {
+    "date": "2026-12-02",
+    "until": "2026-12-03",
+    "source": {
+     "notice": "3d1a0e1d4eaa4ce02f65450a6c0eaeee5d5db0ddeb1666359a8a6289759369f6",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf",
+     "title": "Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11 Dated 09.12.2026)",
+     "kind": "schedule",
+     "page": 1
+    }
+   },
    "payment_deadline": {
     "date": "2026-11-01",
     "source": {
@@ -736,6 +747,16 @@
     "page": 5
    }
   },
+  "exam_date": {
+   "value": "2026-12-02",
+   "source": {
+    "notice": "3d1a0e1d4eaa4ce02f65450a6c0eaeee5d5db0ddeb1666359a8a6289759369f6",
+    "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf",
+    "title": "Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11 Dated 09.12.2026)",
+    "kind": "schedule",
+    "page": 1
+   }
+  },
   "advertisement_no": {
    "value": "BCECEB",
    "source": {
@@ -744,7 +765,7 @@
     "title": "Details of Registration-cum-Choice Filling for Post Graduate Degree for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (Unani) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/05 Dated 05.11.2026)",
     "kind": "advertisement"
    },
-   "alternatives": 9
+   "alternatives": 11
   },
   "eligibility": {
    "value": {
@@ -773,7 +794,6 @@
   }
  },
  "gaps": [
-  "exam_date",
   "exam_pattern"
  ],
  "older_documents": 0

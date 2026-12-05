@@ -5,8 +5,8 @@
  "body": "jk-hc",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 4,
- "documents_in_cycle": 1,
+ "documents": 5,
+ "documents_in_cycle": 2,
  "fields": {
   "age": {
    "value": {
@@ -26,21 +26,64 @@
     "page": 1
    }
   },
+  "dates": {
+   "age_as_on": {
+    "date": "2026-12-20",
+    "source": {
+     "notice": "307d9598649357c848dac9216badb3cd8931fb62f6629a7bd37ae3c55b6f2248",
+     "url": "https://jkhighcourt.nic.in/upload/recruitment/noti1_01122026.pdf",
+     "title": "Selection for the post of Judicial Members in Central Administrative Tribunal (CAT)-reg.",
+     "kind": "advertisement",
+     "page": 3
+    }
+   },
+   "registration_deadline": {
+    "date": "2026-12-20",
+    "source": {
+     "notice": "307d9598649357c848dac9216badb3cd8931fb62f6629a7bd37ae3c55b6f2248",
+     "url": "https://jkhighcourt.nic.in/upload/recruitment/noti1_01122026.pdf",
+     "title": "Selection for the post of Judicial Members in Central Administrative Tribunal (CAT)-reg.",
+     "kind": "advertisement",
+     "page": 3
+    }
+   }
+  },
+  "apply": {
+   "value": {
+    "from": null,
+    "until": "2026-12-20"
+   },
+   "source": {
+    "notice": "307d9598649357c848dac9216badb3cd8931fb62f6629a7bd37ae3c55b6f2248",
+    "url": "https://jkhighcourt.nic.in/upload/recruitment/noti1_01122026.pdf",
+    "title": "Selection for the post of Judicial Members in Central Administrative Tribunal (CAT)-reg.",
+    "kind": "advertisement",
+    "page": 3
+   }
+  },
   "eligibility": {
    "value": {
+    "education_levels": [
+     "Graduate"
+    ],
     "clauses": [
      {
-      "text": "Educational qualifications",
-      "page": 3
+      "text": "Qualification:- The qualifications, eligibility, salary and other terms and conditions of the appointment of a candidate will be governed by the provisions of the National Tribunals Commission and Qualification, Selection, and Conditions of Service of Chairperson and Members of Tribunals…",
+      "page": 1
+     },
+     {
+      "text": "Certified that the particular furnished by Shri/Smt/Kum--------------------------------------------- -----are correct and he/she possesses educational qualifications and experience mentioned in Annexure-",
+      "page": 8
      }
     ]
    },
    "source": {
-    "notice": "66eae216219494e8692670cc9da21e214e7a9551505b557341fd26ebe657f72d",
-    "url": "https://jkhighcourt.nic.in/upload/recruitment/UPLOAD 105-RR-RC.pdf",
-    "title": "Advertisement for Selection of suitable candidates for the post of Court Master (Shorthand), on deputation basis, in Hon'ble Supreme Court of India.",
+    "notice": "307d9598649357c848dac9216badb3cd8931fb62f6629a7bd37ae3c55b6f2248",
+    "url": "https://jkhighcourt.nic.in/upload/recruitment/noti1_01122026.pdf",
+    "title": "Selection for the post of Judicial Members in Central Administrative Tribunal (CAT)-reg.",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "selection": {
    "value": [
@@ -56,28 +99,23 @@
   "pay": {
    "value": [
     {
-     "levels": [
-      11
-     ],
-     "low": 67700,
-     "high": 208700,
-     "initial": 67700,
-     "text": "Pay Level 11, ₹67,700–208,700, initial basic ₹67,700",
-     "evidence": "The post of Court Master (Shorthand) is placed in Level 11 of Pay Matrix, i.e., Rs.67,700 — Rs.2,08,700/- with initial basic pay of Rs.67,700/- plus allowances, as admissible under the Rules",
-     "page": 1
+     "grade": "1",
+     "text": "Grade 1",
+     "evidence": "No. in above, which is equivalent to Indian Legal Service in Grade-1/District Judge/Additional District Judge/ (as applicable under the qualification) or above, along with a copy of self attested latest pay slip",
+     "page": 5
     }
    ],
    "source": {
-    "notice": "66eae216219494e8692670cc9da21e214e7a9551505b557341fd26ebe657f72d",
-    "url": "https://jkhighcourt.nic.in/upload/recruitment/UPLOAD 105-RR-RC.pdf",
-    "title": "Advertisement for Selection of suitable candidates for the post of Court Master (Shorthand), on deputation basis, in Hon'ble Supreme Court of India.",
+    "notice": "307d9598649357c848dac9216badb3cd8931fb62f6629a7bd37ae3c55b6f2248",
+    "url": "https://jkhighcourt.nic.in/upload/recruitment/noti1_01122026.pdf",
+    "title": "Selection for the post of Judicial Members in Central Administrative Tribunal (CAT)-reg.",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   }
  },
  "gaps": [
   "vacancies",
-  "apply",
   "exam_date",
   "fee"
  ],

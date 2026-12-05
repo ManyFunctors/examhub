@@ -4,63 +4,30 @@
  "name": "Joint Entrance Examination (Advanced)",
  "body": "in-iits",
  "purpose": "admission",
- "cycle": "2026",
- "documents": 4,
- "documents_in_cycle": 3,
+ "cycle": "2027",
+ "documents": 5,
+ "documents_in_cycle": 1,
  "fields": {
   "dates": {
    "exam_date": {
-    "date": "2026-05-17",
+    "date": "2027-05-23",
     "source": {
-     "notice": "22dd98435fec9c8a5075a567eedda4c6918112fe5c950f71c5d5180897c4c414",
-     "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf",
-     "title": "Link The Information Brochure of JEE (Advanced) 2026 is released.",
-     "kind": "brochure",
-     "page": 21
+     "notice": "b1fdbe2ad9825e0e720f3c9b0c855e0665ad4662b4e313a7ec3379552bd1a4be",
+     "url": "https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf",
+     "title": "JEE (Advanced) 2027 Press Release",
+     "kind": "notice",
+     "page": 1
     }
-   },
-   "registration_deadline": {
-    "date": "2026-06-02",
-    "source": {
-     "notice": "22dd98435fec9c8a5075a567eedda4c6918112fe5c950f71c5d5180897c4c414",
-     "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf",
-     "title": "Link The Information Brochure of JEE (Advanced) 2026 is released.",
-     "kind": "brochure",
-     "page": 52
-    }
-   },
-   "registration_open": {
-    "date": "2026-06-01",
-    "source": {
-     "notice": "22dd98435fec9c8a5075a567eedda4c6918112fe5c950f71c5d5180897c4c414",
-     "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf",
-     "title": "Link The Information Brochure of JEE (Advanced) 2026 is released.",
-     "kind": "brochure",
-     "page": 52
-    }
-   }
-  },
-  "apply": {
-   "value": {
-    "from": "2026-06-01",
-    "until": "2026-06-02"
-   },
-   "source": {
-    "notice": "22dd98435fec9c8a5075a567eedda4c6918112fe5c950f71c5d5180897c4c414",
-    "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf",
-    "title": "Link The Information Brochure of JEE (Advanced) 2026 is released.",
-    "kind": "brochure",
-    "page": 52
    }
   },
   "exam_date": {
-   "value": "2026-05-17",
+   "value": "2027-05-23",
    "source": {
-    "notice": "22dd98435fec9c8a5075a567eedda4c6918112fe5c950f71c5d5180897c4c414",
-    "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf",
-    "title": "Link The Information Brochure of JEE (Advanced) 2026 is released.",
-    "kind": "brochure",
-    "page": 21
+    "notice": "b1fdbe2ad9825e0e720f3c9b0c855e0665ad4662b4e313a7ec3379552bd1a4be",
+    "url": "https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf",
+    "title": "JEE (Advanced) 2027 Press Release",
+    "kind": "notice",
+    "page": 1
    }
   },
   "eligibility": {
@@ -161,12 +128,14 @@
     "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf",
     "title": "Link The Information Brochure of JEE (Advanced) 2026 is released.",
     "kind": "brochure"
-   }
+   },
+   "carried_from": "2026"
   }
  },
  "gaps": [
+  "apply",
   "fee",
   "exam_pattern"
  ],
- "older_documents": 1
+ "older_documents": 4
 }

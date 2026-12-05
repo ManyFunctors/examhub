@@ -1,0 +1,41 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "8cb185788fae36a28fc767fad5324c409a9df3952912b369c1876c11fbe39f88",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+  "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More",
+  "body": "in-nta",
+  "exam": "in-nta-swayam",
+  "feed": "in-nta/home",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "1dbd6dc5b448413a08e2d5c9750c9c32d1b24c5ed8759e77384052547b9063ac",
+  "bytes": 343144,
+  "pages": 1,
+  "chars": 1092,
+  "ocr": false,
+  "indic_share": 0.08,
+  "fetched": "2026-12-05T15:21:51+05:30"
+ },
+ "kind": "admit_card",
+ "dates": {
+  "exam_date": {
+   "date": "2027-01-07",
+   "evidence": "In continuation to Public Notice dated 20 November 2026, it is informed that the Examination for Course Code IMB26_MG250 will be conducted on 7, 8 and 9 January 2027",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "links": {
+  "apply": [
+   "https://exams.nta.nic.in/swayam/"
+  ],
+  "other": [
+   "https://www.nta.ac.in"
+  ]
+ },
+ "summary": {
+  "exam_date": "2027-01-07"
+ }
+}

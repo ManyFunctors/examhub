@@ -1,0 +1,44 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "3d1a0e1d4eaa4ce02f65450a6c0eaeee5d5db0ddeb1666359a8a6289759369f6",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf",
+  "title": "Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11 Dated 09.12.2026)",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/notice-board",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "50d733140467e9cf259ee68595f5ef3f96d7546c44e637cd623c1b79845346a4",
+  "bytes": 57600,
+  "pages": 1,
+  "chars": 2692,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-05T15:21:53+05:30"
+ },
+ "kind": "schedule",
+ "advertisement_no": "BCECEB",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-02",
+   "until": "2026-12-03",
+   "evidence": "/ Private Homeopathy Colleges of Bihar state based on the Merit-list / Rank-List of PGMAC (Ayush)-2026 for MD (Homeo) prepared on the basis of Merit-list of AIA",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "/ Private Homeopathy Colleges of Bihar state based on the Merit-list / Rank-List of PGMAC (Ayush)-2026 for MD (Homeo) prepared on the basis of Merit-list of AIA",
+   "key": "exam_date",
+   "date": "2026-12-02",
+   "page": 1,
+   "until": "2026-12-03"
+  }
+ ],
+ "summary": {
+  "exam_date": "2026-12-02"
+ }
+}

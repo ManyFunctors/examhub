@@ -5,8 +5,8 @@
  "body": "in-nta",
  "purpose": "certification",
  "cycle": "2026-07",
- "documents": 31,
- "documents_in_cycle": 4,
+ "documents": 32,
+ "documents_in_cycle": 5,
  "fields": {
   "dates": {
    "correction_window": {
@@ -21,14 +21,15 @@
     }
    },
    "exam_date": {
-    "date": "2026-12-08",
+    "date": "2027-01-07",
     "source": {
-     "notice": "78d4a1a32418c6dc566a26b7102a278859a4efd5d0aac22d98a8135a3472eba4",
-     "url": "https://nta.ac.in/Download/Notice/Notice_20261009123259.pdf",
-     "title": "Inviting Online Application Form for Study Webs of Active Learning for Young Aspiring Minds [SWAYAM-2026 (July Semester)] -reg. Read More",
+     "notice": "8cb185788fae36a28fc767fad5324c409a9df3952912b369c1876c11fbe39f88",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+     "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More",
      "kind": "admit_card",
      "page": 1
-    }
+    },
+    "alternatives": 1
    },
    "registration_deadline": {
     "date": "2026-10-31",
@@ -65,26 +66,26 @@
    }
   },
   "exam_date": {
-   "value": "2026-12-08",
+   "value": "2027-01-07",
    "source": {
-    "notice": "78d4a1a32418c6dc566a26b7102a278859a4efd5d0aac22d98a8135a3472eba4",
-    "url": "https://nta.ac.in/Download/Notice/Notice_20261009123259.pdf",
-    "title": "Inviting Online Application Form for Study Webs of Active Learning for Young Aspiring Minds [SWAYAM-2026 (July Semester)] -reg. Read More",
+    "notice": "8cb185788fae36a28fc767fad5324c409a9df3952912b369c1876c11fbe39f88",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+    "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More",
     "kind": "admit_card",
     "page": 1
    }
   },
   "apply_links": {
    "value": [
-    "https://exams.nta.nic.in/",
     "https://exams.nta.nic.in/swayam/"
    ],
    "source": {
-    "notice": "78d4a1a32418c6dc566a26b7102a278859a4efd5d0aac22d98a8135a3472eba4",
-    "url": "https://nta.ac.in/Download/Notice/Notice_20261009123259.pdf",
-    "title": "Inviting Online Application Form for Study Webs of Active Learning for Young Aspiring Minds [SWAYAM-2026 (July Semester)] -reg. Read More",
+    "notice": "8cb185788fae36a28fc767fad5324c409a9df3952912b369c1876c11fbe39f88",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+    "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More",
     "kind": "admit_card"
-   }
+   },
+   "alternatives": 1
   }
  },
  "gaps": [
