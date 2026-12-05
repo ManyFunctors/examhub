@@ -348,7 +348,7 @@ link_apply         = 'https://nationallawuniversitydelhi.in/'
   document_published = 2026-11-23
   document_title     = 'AILET 2027'
   document_url       = 'https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261112075710/https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf'
 
   [[links.documents]]
   document_type      = 'other'

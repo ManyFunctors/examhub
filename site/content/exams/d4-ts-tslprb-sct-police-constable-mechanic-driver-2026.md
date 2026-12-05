@@ -133,7 +133,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2026-11-29
+    to           = 'unknown'
+    status       = 'tentative'
     change       = 'none'
     changed_from = 'none'
 
@@ -306,6 +308,14 @@ link_apply         = 'https://www.tgprb.in/applive/login'
   document_type      = 'notification'
   document_stage     = 'all'
   document_published = 'unknown'
+  document_url       = 'https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2017-09-2026.pdf'
+  document_archive   = 'not_archived'
+  document_title     = '17 Sep 2026 Police Recruitment — Press Release'
+
+  [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
   document_url       = 'https://www.tgprb.in/SI_PC_2026/PC%20Driver%20&%20Mechanic%20Notification%202026%20dated%2029-07-2026.pdf'
   document_archive   = 'https://web.archive.org/web/20261001003206/https://www.tgprb.in/SI_PC_2026/PC%20Driver%20&%20Mechanic%20Notification%202026%20dated%2029-07-2026.pdf'
   document_title     = 'PC Driver & Mechanic Notification 2026 dated 29 07 2026'
@@ -313,7 +323,7 @@ link_apply         = 'https://www.tgprb.in/applive/login'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:22+05:30
+provenance_last_checked = 2026-12-05T08:35:52+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'
@@ -328,4 +338,11 @@ provenance_last_checked = 2026-10-22T14:28:22+05:30
   evidence_page     = 0
   evidence_words    = 'ExamHub record: pay {’system’: ’scale’, ’low’: 24280, ’high’: 72850}'
   evidence_method   = 'manual'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam.from'
+  evidence_document = 'https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2017-09-2026.pdf'
+  evidence_page     = 4
+  evidence_words    = 'exam date 2026-11-29'
+  evidence_method   = 'rule'
 +++

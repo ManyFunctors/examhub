@@ -305,7 +305,7 @@ link_apply         = 'https://csirnet.nta.nic.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261204131023/https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf'
   document_title     = 'Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET…'
 
   [[links.documents]]

@@ -345,7 +345,7 @@ link_apply         = 'https://hpbose.org/AffiliationLogin.aspx'
   document_published = 2026-04-30
   document_title     = 'Notification Regarding TET June 2026'
   document_url       = 'https://hpbose.org/Admin/Upload/NOTITETJUNE2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260814030535/https://hpbose.org/Admin/Upload/NOTITETJUNE2026.pdf'
 
   [[links.documents]]
   document_type      = 'notification'

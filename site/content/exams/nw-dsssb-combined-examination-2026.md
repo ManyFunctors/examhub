@@ -352,7 +352,7 @@ link_apply         = 'https://dsssb.delhi.gov.in/user/login'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_01-2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261105035311/https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_01-2026.pdf'
   document_title     = 'II (GNCTDSS) / ASSISTANT SECTION OFFICER Date: 20-02-2026 | Download'
 
   [[links.documents]]

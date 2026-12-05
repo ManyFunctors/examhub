@@ -307,7 +307,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-31082026'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261028032652/https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-31082026'
   document_title     = 'EXTRA ORDINARY GAZETTE DATE 31/08/2026'
 
   [[links.documents]]
@@ -315,7 +315,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-08/noti-137-26.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261028032736/https://keralapsc.gov.in/sites/default/files/2026-08/noti-137-26.pdf'
   document_title     = 'noti 137 26'
 
   [[links.documents]]
@@ -324,7 +324,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-09-23
   document_title     = 'Featured Latest, Statewide, 2026 ASSISTANT PROFESSOR IN LAW (Special Recruitment for SCHEDULED TRIBES ONLY)…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-09/0332025_00_0_0.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261002052020/https://www.keralapsc.gov.in/sites/default/files/2026-09/0332025_00_0_0.pdf'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
