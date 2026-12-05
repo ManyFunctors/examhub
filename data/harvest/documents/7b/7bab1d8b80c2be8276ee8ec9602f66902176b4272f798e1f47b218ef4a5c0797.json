@@ -1,0 +1,174 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "7bab1d8b80c2be8276ee8ec9602f66902176b4272f798e1f47b218ef4a5c0797",
+  "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+  "title": "12 of 2026 -- (02/12/2026)",
+  "body": "jk-jkssb",
+  "exam": "jk-jkssb-other",
+  "feed": "jk-jkssb/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "e81774fb54ce9015126ca725cf317e274dda398ebcef45fce35dd7cb5d35f38a",
+  "bytes": 1368619,
+  "pages": 39,
+  "chars": 57051,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-05T09:45:56+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "tification",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-02-17",
+   "evidence": "last date of submission of online application forms, which, unless otherwise extended, shall be 17.02.2027",
+   "page": 3,
+   "from": "text"
+  }
+ },
+ "unmapped_classes": [
+  {
+   "label": "ST1",
+   "page": 15
+  },
+  {
+   "label": "ST2",
+   "page": 15
+  }
+ ],
+ "vacancies": {
+  "total": 3,
+  "by_category": {
+   "Unreserved": 2,
+   "OBC": 0,
+   "SC": 1,
+   "EWS": 0,
+   "jk:RBA": 0,
+   "jk:ALC/IB": 0
+  },
+  "rows": [
+   {
+    "label": "Agriculture Production Department / Director Animal , Husbandry Department , Jammu / Level -2 (19900 - 63200) / Driver / Div . Jammu / Minimum Matric & maximum 10+2 having valid HGV/PSV driving Licence / The selection for the post shall be made on the basis of merit obtained in the written/OMR examination only . The candidate(s) shall have to qualify Driving Test to be eligible to appear for written examination .",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 1,
+     "OBC": 0,
+     "jk:ALC/IB": 0,
+     "jk:RBA": 0,
+     "EWS": 0
+    },
+    "page": 15
+   },
+   {
+    "label": "Agriculture Production Department / Director Animal , Husbandry Department , Jammu / Level -2 (19900 - 63200) / Driver / Poonch / Minimum Matric & maximum 10+2 having valid HGV/PSV driving Licence / The selection for the post shall be made on the basis of merit obtained in the written/OMR examination only . The candidate(s) shall have to qualify Driving Test to be eligible to appear for written examination .",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 0,
+     "OBC": 0,
+     "jk:ALC/IB": 0,
+     "jk:RBA": 0,
+     "EWS": 0
+    },
+    "page": 15
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 600,
+   "raw": "FEE PAYABLE: RS .600/ (RUPEES SIX HUNDRED ONLY) IN CASE OF -",
+   "page": 13
+  },
+  {
+   "categories": [
+    "SC",
+    "ST",
+    "PwBD",
+    "EWS"
+   ],
+   "amount": 500,
+   "raw": "CANDIDATES BELONGING TO SC ST 1 ST 2 PWBD & EWS CATEGORIES THE , - , - , , FEE PAYABLE SHALL BE RS 500/ (RUPEES FIVE HUNDRED ONLY) . -",
+   "page": 13
+  }
+ ],
+ "pay": [
+  {
+   "levels": [
+    2
+   ],
+   "text": "Pay Level 2",
+   "evidence": "Pay Scale of the Post Name of the post Cadre of the post OM SC ST1 ST2 OBC ALC /IB RBA EWS Total Qualification prescribed Criteria for Selection 268 Agriculture Production Department Director, Animal Husbandry Department, Jammu Level-2 (19900- 63200) Driver Div",
+   "page": 15
+  },
+  {
+   "levels": [
+    4
+   ],
+   "text": "Pay Level 4",
+   "evidence": "272 Agriculture Production Department Director Agriculture Kashmir Level -4 (25500- 81100) Draftsman Grade-II Kashmir Division 1 1 0 0 0 0 0 0 2 02 Years Draftsman Training Course from a recognised Institute The selection for the post shall be made on the basis of merit obtained in the written/OMR…",
+   "page": 16
+  },
+  {
+   "levels": [
+    6
+   ],
+   "text": "Pay Level 6",
+   "evidence": "314 Law, Justice and Parliamentary Affairs (Advocate General’s Organisation) Law, Justice and Parliamentary Affairs Level-6 (35400- 112400) Library Assistant UT 1 0 0 0 0 0 0 0 1 Graduation in Library Sciences from a recognized University",
+   "page": 34
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate",
+   "Diploma / ITI"
+  ],
+  "clauses": [
+   {
+    "text": "d) In case of candidates claiming possession of equivalent educational qualification (where it is applicable/required), it shall be mandatory to produce relevant Equivalence Certificate or seek equivalence from the concerned competent authorities as and when required by the Board",
+    "page": 4
+   },
+   {
+    "text": "282 Geology & Mining Director, Geology and Mining Level-4 (25500- 81100) Assistant Draftsman UT 1 1 0 0 0 0 0 0 2 The Candidate should possess 02 years Diploma in Draftsmanship in Civil Engineering from a recognized Institute",
+    "page": 21
+   }
+  ]
+ },
+ "exam": {
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  },
+  "duration": {
+   "value": "Medical Imaging Technology\" The minimum duration of the course/diploma shall be 02 years",
+   "page": 23
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.jkssb.nic.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 3,
+  "apply": {
+   "until": "2027-02-17"
+  },
+  "fee": {
+   "min": 500,
+   "max": 600
+  },
+  "pay": "Pay Level 2",
+  "education": [
+   "Graduate",
+   "Diploma / ITI"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "b1fdbe2ad9825e0e720f3c9b0c855e0665ad4662b4e313a7ec3379552bd1a4be",
+  "url": "https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf",
+  "title": "JEE (Advanced) 2027 Press Release",
+  "body": "in-iits",
+  "exam": "in-jee-advanced",
+  "feed": "in-iits/jeeadv",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "7531a9d6affd4af5dbdb52d01e0f61844caa9a3131bfdae50d2e4a580e4bf51a",
+  "bytes": 196034,
+  "pages": 1,
+  "chars": 1422,
+  "ocr": false,
+  "indic_share": 0.29,
+  "fetched": "2026-12-05T09:45:50+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2027-05-23",
+   "evidence": "JEE (Advanced) 2027 New Delhi: The JEE (Advanced) 2027 will be held on May 23, 2027 (Sunday)",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "links": {
+  "other": [
+   "https://jeeadv.ac.in/"
+  ]
+ },
+ "summary": {
+  "exam_date": "2027-05-23"
+ }
+}

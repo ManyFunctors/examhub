@@ -60,7 +60,7 @@
 {"final_url": "https://chseodisha.nic.in/", "id": "https://chseodisha.nic.in/", "refs": ["body:od-chse"], "since": "2026-10-17T11:35:48+05:30", "state": "ok", "status": 200, "title": "Council of Higher Secondary EducationCouncil of Higher Secondary Education, Odisha"}
 {"final_url": "https://cisce.org/", "id": "https://cisce.org/", "refs": ["body:in-cisce"], "since": "2026-10-17T11:35:48+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://cisfrectt.cisf.gov.in/", "refs": ["body:in-cisf"], "since": "2026-10-17T11:54:39+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://citizenportal.hppolice.gov.in/", "refs": ["body:hp-police"], "since": "2026-12-04T22:52:41+05:30", "state": "error"}
+{"final_url": "https://citizenportal.hppolice.gov.in/", "id": "https://citizenportal.hppolice.gov.in/", "refs": ["body:hp-police"], "since": "2026-12-05T11:05:43+05:30", "state": "not_found", "status": 404, "title": "HP Police"}
 {"final_url": "https://cochinshipyard.in/", "id": "https://cochinshipyard.in/", "refs": ["body:in-csl"], "since": "2026-10-17T11:35:54+05:30", "state": "ok", "status": 200, "title": "Welcome to Cochin Shipyard : ISO 9001 Certified - The biggest greenfield Shipyard of the Millenium"}
 {"final_url": "https://cohsem.nic.in/", "id": "https://cohsem.nic.in/", "refs": ["body:mn-cohsem"], "since": "2026-10-17T11:35:54+05:30", "state": "ok", "status": 200, "title": "Welcome to Council of Higher Secondary Education, Manipur"}
 {"final_url": "https://www.concorindia.co.in/", "id": "https://concorindia.co.in/", "refs": ["body:in-concor"], "since": "2026-10-17T11:54:19+05:30", "state": "ok", "status": 200, "title": "CONCOR"}
@@ -116,10 +116,10 @@
 {"final_url": "https://highcourt.cg.gov.in/", "id": "https://highcourt.cg.gov.in/", "refs": ["body:cg-hc"], "since": "2026-10-17T11:38:05+05:30", "state": "ok", "status": 200, "title": "High Court of Chhattisgarh"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://highcourtchd.gov.in/", "refs": ["body:ch-phhc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
 {"final_url": "https://highcourtofuttarakhand.gov.in/", "id": "https://highcourtofuttarakhand.gov.in/", "refs": ["body:uk-hc"], "since": "2026-10-17T11:38:10+05:30", "state": "ok", "status": 200, "title": "Homepage | High Court of Uttarakhand | at Nainital | India"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hpbose.org/", "refs": ["body:hp-hpbose"], "since": "2026-12-04T22:53:11+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hphighcourt.nic.in/", "refs": ["body:hp-hc"], "since": "2026-12-04T22:53:13+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hppsc.hp.gov.in/", "refs": ["body:hp-hppsc"], "since": "2026-12-04T22:53:16+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hprca.hp.gov.in/", "refs": ["body:hp-hprca"], "since": "2026-12-04T22:53:16+05:30", "state": "error"}
+{"final_url": "https://hpbose.org/", "id": "https://hpbose.org/", "refs": ["body:hp-hpbose"], "since": "2026-12-05T11:07:47+05:30", "state": "ok", "status": 200, "title": "Welcome to HP Board of School Education"}
+{"final_url": "https://hphighcourt.nic.in/", "id": "https://hphighcourt.nic.in/", "refs": ["body:hp-hc"], "since": "2026-12-05T11:07:47+05:30", "state": "ok", "status": 200, "title": "High Court of Himachal Pradesh"}
+{"final_url": "https://hppsc.hp.gov.in/", "id": "https://hppsc.hp.gov.in/", "refs": ["body:hp-hppsc"], "since": "2026-12-05T11:07:51+05:30", "state": "ok", "status": 200, "title": "HP Public Service Commission: Home"}
+{"final_url": "https://hprca.hp.gov.in/", "id": "https://hprca.hp.gov.in/", "refs": ["body:hp-hprca"], "since": "2026-12-05T11:07:52+05:30", "state": "ok", "status": 200, "title": "HPRCA"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hpsc.gov.in/", "refs": ["body:hr-hpsc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
 {"final_url": "https://hssc.gov.in/", "id": "https://hssc.gov.in/", "refs": ["body:hr-hssc"], "since": "2026-10-17T11:38:20+05:30", "state": "ok", "status": 200, "title": "Haryana Staff Selection Commission"}
 {"final_url": "https://hudco.org.in/Home", "id": "https://hudco.org.in/", "refs": ["body:in-hudco"], "since": "2026-10-17T11:38:19+05:30", "state": "ok", "status": 200, "title": ""}
@@ -241,7 +241,7 @@
 {"final_url": "https://portal.mcgm.gov.in:443/irj/portal/anonymous", "id": "https://portal.mcgm.gov.in/", "refs": ["body:mh-mcgm"], "since": "2026-10-17T11:58:12+05:30", "state": "ok", "status": 200, "title": "MyBMC - Welcome to BMC's Website"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://ppsc.gov.in/", "refs": ["body:pb-ppsc"], "since": "2026-10-17T11:56:07+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://prb.wb.gov.in/", "refs": ["body:wb-wbprb"], "since": "2026-10-17T11:56:07+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://psc.ap.gov.in/", "refs": ["body:ap-appsc"], "since": "2026-10-17T11:43:16+05:30", "state": "error"}
+{"error": "DownloadTimeoutError: Getting https://psc.ap.gov.in/ took longer than 30.0 seconds.", "id": "https://psc.ap.gov.in/", "refs": ["body:ap-appsc"], "since": "2026-10-17T11:43:16+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://psc.cg.gov.in/", "refs": ["body:cg-cgpsc"], "since": "2026-10-17T11:56:07+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://psc.uk.gov.in/", "refs": ["body:uk-ukpsc"], "since": "2026-10-17T11:56:07+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://psc.wb.gov.in/", "refs": ["body:wb-wbpsc"], "since": "2026-10-17T11:56:07+05:30", "state": "error"}

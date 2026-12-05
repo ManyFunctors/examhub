@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "00ead6bca69932f2108aabcd14afc3ec0e3ce87fde400d0881bbb9a371887ce7",
   "url": "https://home.pspcl.in/LatestNewsDoc/Public_Notice_JE_electrical__CRA_316-26_exam_date-09_07_2026_02_30_42.pdf",
@@ -13,14 +13,20 @@
   "sha256": "bec1e1bfff75fb280a78401b3cdda5e281f2bdbfa3af62b5d5b7db0148d9e9d7",
   "bytes": 689228,
   "pages": 2,
-  "chars": 2,
+  "chars": 922,
   "ocr": true,
-  "indic_share": 0.0,
-  "fetched": "2026-10-17T13:12:36+05:30"
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.4,
+  "fetched": "2026-12-05T09:45:50+05:30"
  },
  "kind": "schedule",
+ "links": {
+  "other": [
+   "https://www.pspcl.in"
+  ]
+ },
  "warnings": [
-  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "page 1: OCR failed (no result after 300s)",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }

@@ -1,0 +1,84 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "307d9598649357c848dac9216badb3cd8931fb62f6629a7bd37ae3c55b6f2248",
+  "url": "https://jkhighcourt.nic.in/upload/recruitment/noti1_01122026.pdf",
+  "title": "Selection for the post of Judicial Members in Central Administrative Tribunal (CAT)-reg.",
+  "body": "jk-hc",
+  "exam": "jk-hc-staff",
+  "feed": "jk-hc/notifications",
+  "published": "2026-12-01",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "0bb4e0c6b0e08f052e0e70be266956d2835e7c265dc65474dac624573d237ff3",
+  "bytes": 185009,
+  "pages": 10,
+  "chars": 14687,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-05T09:45:53+05:30"
+ },
+ "kind": "advertisement",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-12-20",
+   "evidence": "(vi) Statement giving details of major or minor penalties, if any, imposed on the officer during the last ten years, Duly filled-in (neatly typed) original applications in the prescribed format should reach the Secretary, Department of Pers",
+   "page": 3,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2026-12-20",
+   "evidence": "Crucial Date :- The last date | (vi) Statement giving details of major or minor penalties, if any, imposed on the officer during the last ten years, Duly filled-in (neatly typed) original applications in the prescribed format should reach t",
+   "page": 3,
+   "from": "text"
+  }
+ },
+ "age": {
+  "as_on": "2026-12-20"
+ },
+ "pay": [
+  {
+   "grade": "1",
+   "text": "Grade 1",
+   "evidence": "No. in above, which is equivalent to Indian Legal Service in Grade-1/District Judge/Additional District Judge/ (as applicable under the qualification) or above, along with a copy of self attested latest pay slip",
+   "page": 5
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "Qualification:- The qualifications, eligibility, salary and other terms and conditions of the appointment of a candidate will be governed by the provisions of the National Tribunals Commission and Qualification, Selection, and Conditions of Service of Chairperson and Members of Tribunals…",
+    "page": 1
+   },
+   {
+    "text": "Certified that the particular furnished by Shri/Smt/Kum--------------------------------------------- -----are correct and he/she possesses educational qualifications and experience mentioned in Annexure-",
+    "page": 8
+   }
+  ]
+ },
+ "exam": {
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://dopt.gov.in",
+   "https://cgat.gov.in"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2026-12-20"
+  },
+  "pay": "Grade 1",
+  "education": [
+   "Graduate"
+  ]
+ }
+}
