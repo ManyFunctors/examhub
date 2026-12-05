@@ -304,14 +304,14 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_title     = 'JEE (Advanced) 2027 Press Release'
   document_url       = 'https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261204131122/https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://jeeadv.ac.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261120084707/https://jeeadv.ac.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

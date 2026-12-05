@@ -309,7 +309,7 @@ link_apply         = 'unknown'
   document_published = 2026-10-02
   document_title     = 'Corrigendum for UGMAC-2026 Round-3 (Adv. No. BCECEB(UGMAC)-2026/11 Dated 02.10.2026)'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_11.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261105035842/https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_11.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'
@@ -317,7 +317,7 @@ link_apply         = 'unknown'
   document_published = 2026-11-30
   document_title     = 'Revised Document Verification Schedule for PGMAC-2026 Round-2 (Adv. No. BCECEB(PGMAC)-2026/06 Dated…'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_06.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261204132510/https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_06.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'
@@ -325,7 +325,7 @@ link_apply         = 'unknown'
   document_published = 2026-11-02
   document_title     = 'Revised Document Verification Schedule of PGMAC-2026 (Adv. No. BCECEB(PGMAC)-2026/03 Dated 02.11.2026)'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_03.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261204132549/https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_03.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'

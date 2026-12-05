@@ -354,7 +354,7 @@ link_apply         = 'https://dsssb.delhi.gov.in/user/login'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/docs_0001.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261106042339/https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/docs_0001.pdf'
   document_title     = '19 NOTICE NO: 205 POST: TRANSLATOR (HINDI) POST CODE- 07/24 LEGISLATIVE ASSEMBLY SECRETARIAT Download'
 
   [[links.documents]]
@@ -362,7 +362,7 @@ link_apply         = 'https://dsssb.delhi.gov.in/user/login'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_02-2026_1.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261106042410/https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_02-2026_1.pdf'
   document_title     = '28/03/2026 Date: 25-02-2026 | Download'
 
   [[links.documents]]

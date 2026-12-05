@@ -330,7 +330,7 @@ link_apply         = 'https://onlineapp.bseodisha.ac.in/osstetI2026'
   document_published = 'unknown'
   document_title     = '2026-11-09 NOTIFICATION REGARDING NON-RECEIPT & CORRECTION OF CERTIFCATES OF SOTET-2025, OTET-2025…'
   document_url       = 'https://bseodisha.ac.in/certificates.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261204130943/https://bseodisha.ac.in/certificates.pdf'
 
   [[links.documents]]
   document_type      = 'other'

@@ -361,7 +361,7 @@ link_apply         = 'https://exams.nta.nic.in/niftee/'
   document_published = 'unknown'
   document_title     = 'Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination…'
   document_url       = 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261116070702/https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf'
 
   [[links.documents]]
   document_type      = 'other'
