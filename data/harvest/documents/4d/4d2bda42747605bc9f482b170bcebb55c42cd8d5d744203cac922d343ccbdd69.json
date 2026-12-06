@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "4d2bda42747605bc9f482b170bcebb55c42cd8d5d744203cac922d343ccbdd69",
   "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261202480596620.pdf",
@@ -17,7 +17,7 @@
   "ocr": true,
   "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-12-04T07:45:12+05:30"
+  "fetched": "2026-12-06T09:12:03+05:30"
  },
  "kind": "corrigendum",
  "warnings": [
