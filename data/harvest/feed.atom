@@ -2,7 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-06T00:04:36+05:30</updated>
+  <updated>2026-12-06T06:00:02+05:30</updated>
+  <entry>
+    <id>urn:sha256:92ce32aaadb1623fd61c7eea1155b9b8e5d933a116d8d40fb435ae0443fc0547</id>
+    <title>Notification for Ph.D. Admission (Exempted Category &amp; Executive) 2026-27</title>
+    <link href="https://jmicoe.in/uploads/Notifications/20261205103011669_b13a3068_PhD_Admission_2026_27_for_exempted_category_and_executive.pdf"/>
+    <updated>2026-12-06T06:00:02+05:30</updated>
+    <category term="dl-jmi-entrance"/>
+    <summary>dl-jmi-entrance · notification · dl-jmi-entrance/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:6877e793b71dae5cb534da215b990118431a11a50e43f895ccbeff8eadf94cf7</id>
+    <title>06/12/2026 IOCL Visiting Consultant Doctor – 1 Posts MBBS, MS/MD – 21-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/iocl-visiting-consultant-doctor-recruitment-2026-3088154"/>
+    <updated>2026-12-06T06:00:02+05:30</updated>
+    <category term="in-iocl-recruitment"/>
+    <summary>in-iocl-recruitment · notification · in-iocl-recruitment/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ff2509fbb2cba18c08d5ef1ceff8150c576a49a405b24bda6bd09047519cdd88</id>
     <title>Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Assistant Section Officer/ Assistant Grade Limited Departmental Competitive Examination, 2022, 2023 and 2024 held on 15.06.2025</title>
@@ -2386,21 +2402,5 @@
     <updated>2026-12-06T00:04:36+05:30</updated>
     <category term="in-ssc-ldce"/>
     <summary>in-ssc-ldce · result · in-ssc-ldce/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:44fe65f63cfbd2175a7f028f1f7213f1ac720bf737b5ad1d24660ea5e70d011a</id>
-    <title>Important Notice: Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, Rifleman (GD) in Assam Rifles, and Sepoy in Narcotics Control Bureau Examination, 2025</title>
-    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_Application Form_CTGD_202581024.pdf"/>
-    <updated>2026-12-06T00:04:36+05:30</updated>
-    <category term="in-ssc-gd"/>
-    <summary>in-ssc-gd · other · in-ssc-gd/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:449b66af1ed7c6c0e1d1ca0ddc69d930f1013848302361c979070d675f576599</id>
-    <title>Option-cum-Preference Form for Junior Hindi Translator, Junior Translator and Senior Hindi Translator Examination, 2023</title>
-    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Option_cum_Preference_Form_JHT_Examinaion_2023_22022024 1.pdf"/>
-    <updated>2026-12-06T00:04:36+05:30</updated>
-    <category term="in-ssc-jht"/>
-    <summary>in-ssc-jht · other · in-ssc-jht/2023</summary>
   </entry>
 </feed>
