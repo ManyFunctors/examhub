@@ -313,7 +313,7 @@ link_apply         = 'https://dsssb.delhi.gov.in/user/login'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://dsssbonline.nic.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261123113909/https://dsssbonline.nic.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

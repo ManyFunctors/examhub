@@ -362,7 +362,7 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261031041707/https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf'
   document_title     = 'Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination – reg'
 
   [[links.documents]]
@@ -387,14 +387,14 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
   document_published = 'unknown'
   document_title     = 'Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg.'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261119125453.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261119114802/http://www.nta.ac.in/Download/Notice/Notice_20261119125453.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20260606142500.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261013102428/https://nta.ac.in/Download/Notice/Notice_20260606142500.pdf'
   document_title     = 'Public Notice regarding Subject-wise Scheduled of UGC-NET June 2026 Examination'
 
   [[links.documents]]
@@ -403,7 +403,7 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
   document_published = 'unknown'
   document_title     = 'Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg.'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261104163423/https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf'
 
   [[links.documents]]
   document_type      = 'press_release'
@@ -411,20 +411,20 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
   document_published = 'unknown'
   document_title     = 'Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination…'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261108032304/https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf'
 
   [[links.documents]]
   document_type      = 'press_release'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20260507122133.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260713091849/https://www.nta.ac.in/Download/Notice/Notice_20260507122133.pdf'
   document_title     = 'Public Notice for Advisory for completion of application process of UGC-NET June 2026 examination'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-05T08:35:54+05:30
+provenance_last_checked = 2026-12-06T07:41:03+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'fee.rows'

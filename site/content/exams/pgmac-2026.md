@@ -107,7 +107,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2026-12-02
+    to           = 'unknown'
+    status       = 'confirmed'
     change       = 'none'
     changed_from = 'none'
 
@@ -299,6 +301,14 @@ link_apply         = 'unknown'
   document_type      = 'notification'
   document_stage     = 'all'
   document_published = 'unknown'
+  document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf'
+  document_archive   = 'not_archived'
+  document_title     = 'Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11…'
+
+  [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Pros/PROS_PGMAC26.pdf'
   document_archive   = 'https://web.archive.org/web/20261029033135/https://bceceboard.bihar.gov.in/pdf_Pros/PROS_PGMAC26.pdf'
   document_title     = 'PGMAC'
@@ -338,7 +348,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-10-22T14:56:20+05:30
-provenance_last_checked = 2026-12-04T16:05:53+05:30
+provenance_last_checked = 2026-12-06T07:41:01+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'
@@ -352,5 +362,12 @@ provenance_last_checked = 2026-12-04T16:05:53+05:30
   evidence_document = 'https://bceceboard.bihar.gov.in/pdf_Pros/PROS_PGMAC26.pdf'
   evidence_page     = 2
   evidence_words    = 'registration deadline 2026-10-28'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam.from'
+  evidence_document = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf'
+  evidence_page     = 1
+  evidence_words    = 'exam date 2026-12-02'
   evidence_method   = 'rule'
 +++

@@ -303,7 +303,7 @@ link_apply         = 'https://tpsc.tripura.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://tpsc.tripura.gov.in/advertisement'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20250811072505/https://tpsc.tripura.gov.in/advertisement'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

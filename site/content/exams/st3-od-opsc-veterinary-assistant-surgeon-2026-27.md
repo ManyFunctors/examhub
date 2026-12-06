@@ -316,7 +316,7 @@ link_apply         = 'https://opsc.gov.in/Public/Pages/View_Content.aspx?id=KzBC
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://opscechayan.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20240111080835/http://opscechayan.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

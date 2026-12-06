@@ -305,7 +305,7 @@ link_apply         = 'https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://jkssb.nic.in/Pdf/Advt_06OF2026_06072026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205052911/https://jkssb.nic.in/Pdf/Advt_06OF2026_06072026.pdf'
   document_title     = 'Advt 06OF2026 06072026'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

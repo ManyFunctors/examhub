@@ -303,14 +303,14 @@ link_apply         = 'https://rpsc.rajasthan.gov.in/scribereg'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/4524809EA5E7488987F1D0FA9327F539.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260612145817/https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/4524809EA5E7488987F1D0FA9327F539.pdf'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://rpsc.rajasthan.gov.in/applyonline'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260808221624/https://rpsc.rajasthan.gov.in/applyonline/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

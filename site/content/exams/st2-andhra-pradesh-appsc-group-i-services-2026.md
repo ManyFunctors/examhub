@@ -307,14 +307,14 @@ link_apply         = 'https://applications-psc.ap.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://portal-psc.ap.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261004110951/https://portal-psc.ap.gov.in/'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://portal-psc.ap.gov.in/LoginApplication'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260815121515/https://portal-psc.ap.gov.in/LoginApplication'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

@@ -307,7 +307,7 @@ link_apply         = 'https://onetimeregn.haryana.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://hssc.gov.in/file/ac1f23cd-9d9c-1328-819e-da8c1fe70055/advertisements'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260711170233/https://hssc.gov.in/file/ac1f23cd-9d9c-1328-819e-da8c1fe70055/advertisements'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

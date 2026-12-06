@@ -105,7 +105,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2026-12-06
+    to           = 2026-12-06
+    status       = 'tentative'
     change       = 'none'
     changed_from = 'none'
 
@@ -304,12 +306,19 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-10-19T02:42:53+05:30
-provenance_last_checked = 2026-10-22T14:28:25+05:30
+provenance_last_checked = 2026-12-06T07:41:00+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'posts.vacancies_total'
   evidence_document = 'https://nta.ac.in/Download/Notice/Examcalendar.pdf'
   evidence_page     = 0
   evidence_words    = 'Name of Examination Proposed Date(s) 13 CUET (PG) - Common University Entrance Test (Post- 01-05, 08, 12 - 20, 24-25 March 17 Days Graduate) 2027 (buffer: 30 - 31 March 2027) 14 NITTT (Part 2)'
+  evidence_method   = 'model'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam'
+  evidence_document = 'https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf'
+  evidence_page     = 0
+  evidence_words    = 'Name of Examination Proposed Date(s) Duration December 2026 1 Rashtriya Indian Military College 06 Dec 2026  [document-level hedge: Note: Dates are tentative]'
   evidence_method   = 'model'
 +++
