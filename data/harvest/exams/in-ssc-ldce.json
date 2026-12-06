@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "exam": "in-ssc-ldce",
+ "name": "SSC Limited Departmental Competitive Examinations (JSA/LDC, SSA/UDC, Steno)",
+ "body": "in-ssc",
+ "purpose": "departmental",
+ "cycle": "2026",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2026-12-04",
+    "source": {
+     "notice": "ea829189a90c07df126e7b7ad807829c74ec806a4d43466e360f79c2c74c603d",
+     "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+     "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+     "kind": "corrigendum",
+     "page": 1
+    }
+   },
+   "registration_deadline": {
+    "date": "2026-12-22",
+    "source": {
+     "notice": "ea829189a90c07df126e7b7ad807829c74ec806a4d43466e360f79c2c74c603d",
+     "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+     "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+     "kind": "corrigendum",
+     "page": 1
+    }
+   }
+  },
+  "apply": {
+   "value": {
+    "from": null,
+    "until": "2026-12-22"
+   },
+   "source": {
+    "notice": "ea829189a90c07df126e7b7ad807829c74ec806a4d43466e360f79c2c74c603d",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+    "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+    "kind": "corrigendum",
+    "page": 1
+   }
+  },
+  "exam_date": {
+   "value": "2026-12-04",
+   "source": {
+    "notice": "ea829189a90c07df126e7b7ad807829c74ec806a4d43466e360f79c2c74c603d",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+    "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+    "kind": "corrigendum",
+    "page": 1
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "eligibility"
+ ],
+ "older_documents": 0
+}

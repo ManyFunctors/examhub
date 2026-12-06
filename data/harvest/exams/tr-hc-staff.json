@@ -4,50 +4,66 @@
  "name": "Tripura HC Staff Recruitment (Clerk, Stenographer, Typist, Peon, and district courts)",
  "body": "tr-hc",
  "purpose": "recruitment",
- "cycle": "2025",
- "documents": 1,
+ "cycle": "2026",
+ "documents": 2,
  "documents_in_cycle": 1,
  "fields": {
   "dates": {
-   "exam_date": {
-    "date": "2026-12-13",
+   "registration_deadline": {
+    "date": "2026-11-25",
     "source": {
-     "notice": "4550377062426f40ae308b306f0fcdd0ab10021a317d746846cbcb8fec32c91a",
-     "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
-     "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D (Peon/Orderly/Guard etc.) for the establishments of the District & Subordinate Judiciary of Tripura.",
+     "notice": "3614313cdd6a9d88843f5d31b9dbefe753433c6fa1b561afc7b1c026c740afa2",
+     "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26832",
+     "title": "ADVERTISEMENT Dated 10-11-2026: Applications are invited for filling up the 08 (eight) posts of Law Clerks-cum-Legal Research Assistant.",
      "kind": "advertisement",
      "page": 1
     }
    }
   },
-  "exam_date": {
-   "value": "2026-12-13",
+  "apply": {
+   "value": {
+    "from": null,
+    "until": "2026-11-25"
+   },
    "source": {
-    "notice": "4550377062426f40ae308b306f0fcdd0ab10021a317d746846cbcb8fec32c91a",
-    "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
-    "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D (Peon/Orderly/Guard etc.) for the establishments of the District & Subordinate Judiciary of Tripura.",
+    "notice": "3614313cdd6a9d88843f5d31b9dbefe753433c6fa1b561afc7b1c026c740afa2",
+    "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26832",
+    "title": "ADVERTISEMENT Dated 10-11-2026: Applications are invited for filling up the 08 (eight) posts of Law Clerks-cum-Legal Research Assistant.",
     "kind": "advertisement",
     "page": 1
    }
   },
-  "advertisement_no": {
-   "value": "DC",
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Graduate"
+    ],
+    "clauses": [
+     {
+      "text": "A candidate must be a citizen of India as defined in Articles 5 & 6 of the Constitution of India and must be a holder of degree in Law from a recognized University established by Law in India",
+      "page": 1
+     },
+     {
+      "text": "i) Copy of Certificates relating to Educational Qualifications along with experience certificates, if any",
+      "page": 6
+     }
+    ]
+   },
    "source": {
-    "notice": "4550377062426f40ae308b306f0fcdd0ab10021a317d746846cbcb8fec32c91a",
-    "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
-    "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D (Peon/Orderly/Guard etc.) for the establishments of the District & Subordinate Judiciary of Tripura.",
+    "notice": "3614313cdd6a9d88843f5d31b9dbefe753433c6fa1b561afc7b1c026c740afa2",
+    "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26832",
+    "title": "ADVERTISEMENT Dated 10-11-2026: Applications are invited for filling up the 08 (eight) posts of Law Clerks-cum-Legal Research Assistant.",
     "kind": "advertisement"
    }
   }
  },
  "gaps": [
   "vacancies",
-  "apply",
+  "exam_date",
   "fee",
   "age",
   "pay",
-  "eligibility",
   "selection"
  ],
- "older_documents": 0
+ "older_documents": 1
 }
