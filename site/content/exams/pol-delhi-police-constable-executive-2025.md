@@ -381,6 +381,14 @@ link_apply         = 'https://cctns.delhipolice.gov.in/citizenservices/missingpe
   document_title     = '79001 Postponement Notice DP website'
 
   [[links.documents]]
+  document_type      = 'press_release'
+  document_stage     = 'all'
+  document_published = 2025-10-21
+  document_title     = 'Extension of Last Date of Constable (Executive) Male and Female in Delhi Police Examination, 2025'
+  document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Extension_Notice_CTDP_2025_21.10.2025.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -391,7 +399,7 @@ link_apply         = 'https://cctns.delhipolice.gov.in/citizenservices/missingpe
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-25T02:43:25+05:30
+provenance_last_checked = 2026-12-06T07:41:01+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

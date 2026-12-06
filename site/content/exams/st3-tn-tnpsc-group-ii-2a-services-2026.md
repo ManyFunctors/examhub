@@ -336,7 +336,7 @@ link_apply         = 'https://apply.tnpscexams.in/registration?app_id=UElZMDAwMD
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://tnpsc.gov.in/document/english/07_2026%20Dated_11.08.2026%20English%20version.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205053238/https://tnpsc.gov.in/document/english/07_2026%20Dated_11.08.2026%20English%20version.pdf'
   document_title     = '07 2026 Dated 11.08.2026 English version'
 
   [[links.documents]]
@@ -344,7 +344,7 @@ link_apply         = 'https://apply.tnpscexams.in/registration?app_id=UElZMDAwMD
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://apply.tnpscexams.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205053151/https://apply.tnpscexams.in/secure?app_id=UElZMDAwMDAwMQ=='
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

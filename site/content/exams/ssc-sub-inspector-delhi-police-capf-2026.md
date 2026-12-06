@@ -357,6 +357,14 @@ link_apply         = 'unknown'
   document_title     = 'Important Notice - Revised dates for Junior Engineer Examination, 2026 and Sub-Inspector in Delhi Police and…'
 
   [[links.documents]]
+  document_type      = 'corrigendum'
+  document_stage     = 'all'
+  document_published = 2026-11-16
+  document_title     = 'Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on…'
+  document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -367,7 +375,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-11-02T05:39:07+05:30
+provenance_last_checked = 2026-12-06T07:41:02+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

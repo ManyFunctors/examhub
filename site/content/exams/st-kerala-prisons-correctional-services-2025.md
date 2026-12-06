@@ -320,7 +320,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-09-24
   document_title     = 'Featured Latest, 2026, Kannur LP SCHOOL TEACHER (MALAYALAM MEDIUM)RECRUITMENT BY TRANSFER (Cat.No. 114/2025)…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-09/1142025_13_0_0.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261002052441/https://www.keralapsc.gov.in/sites/default/files/2026-09/1142025_13_0_0.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -328,7 +328,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-02-02
   document_title     = 'Civil Excise Officer Driver (Part II - Recruitment by Transfer) in Kerala Excise and Prohibition Department…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-09/nil_notification_387.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261002060921/https://www.keralapsc.gov.in/sites/default/files/2026-09/nil_notification_387.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -336,7 +336,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2025-07-02
   document_title     = 'Part II By Transfer Recruitment (Cat No 387/2025) in Kerala Excise and Prohibition Department in Kollam…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-11/ceo_driver_by_transfer_nil_notification_.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205052628/https://keralapsc.gov.in/sites/default/files/2026-11/ceo_driver_by_transfer_nil_notification_.pdf'
 
   [[links.documents]]
   document_type      = 'corrigendum'
@@ -344,7 +344,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-10-12
   document_title     = 'Featured Latest, 2026, Idukki CIVIL EXCISE OFFICER DRIVER (Part -I Direct Recruitment) (Category No.…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-10/RankList386202506_20261023.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205052712/https://keralapsc.gov.in/sites/default/files/2026-10/RankList386202506_20261023.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'
@@ -352,7 +352,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-11-03
   document_title     = 'Featured Latest, 2026, Eranakulam PHARMACIST GRADE II (HOMOEO) (Category No.084/2025) (IV NCA for : SCHEDULED…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-11/0842025_07_0_0.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205052740/https://keralapsc.gov.in/sites/default/files/2026-11/0842025_07_0_0.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'
@@ -360,7 +360,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-11-02
   document_title     = 'Featured Latest, 2026, Kasaragod FULL TIME JUNIOR LANGUAGE TEACHER (ARABIC) UPS (FOURTH NCA-SCHEDULED CASTE )…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-11/5202025_14_0_0.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205052808/https://keralapsc.gov.in/sites/default/files/2026-11/5202025_14_0_0.pdf'
 
   [[links.documents]]
   document_type      = 'schedule'
@@ -368,7 +368,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-11-02
   document_title     = 'Featured Latest, 2026, Malappuram FULL TIME JUNIOR LANGUAGE TEACHER (ARABIC) UPS(FIRST NCA-SCHEDULED CASTE…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-11/5162025_10_0_0.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205052835/https://keralapsc.gov.in/sites/default/files/2026-11/5162025_10_0_0.pdf'
 
   [[links.documents]]
   document_type      = 'other'

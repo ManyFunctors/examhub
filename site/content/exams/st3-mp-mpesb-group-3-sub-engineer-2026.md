@@ -352,7 +352,7 @@ link_apply         = 'https://www.mponline.gov.in/Portal/services/firmsandsociet
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.mponline.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260401004301/https://www.mponline.gov.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

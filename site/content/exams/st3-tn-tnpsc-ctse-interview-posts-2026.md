@@ -307,14 +307,14 @@ link_apply         = 'https://apply.tnpscexams.in/registration?app_id=UElZMDAwMD
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://apply.tnpscexams.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205053151/https://apply.tnpscexams.in/secure?app_id=UElZMDAwMDAwMQ=='
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://tnpsc.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261203004015/https://www.tnpsc.gov.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

@@ -301,14 +301,14 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_title     = 'TGEDCET- CATEGORY-B ADMISSIONS GUIDELINES & RULES FOR THE ACADEMIC YEAR 2025-2026'
   document_url       = 'https://tgche.ac.in/wp-content/uploads/2025/08/TGEDCET_2025_Cat-B-_Notification_-Guidelines-and-rules-2025.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205053311/https://tgche.ac.in/wp-content/uploads/2025/08/TGEDCET_2025_Cat-B-_Notification_-Guidelines-and-rules-2025.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://tgche.ac.in/wp-content/uploads/2026/08/TGEdCET-2026_Cat-B-_Managment-quota-Notification_-Guidelines-and-rules.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261205053351/https://tgche.ac.in/wp-content/uploads/2026/08/TGEdCET-2026_Cat-B-_Managment-quota-Notification_-Guidelines-and-rules.pdf'
   document_title     = 'TGEdCET-2026 Cat ‘B’ Management Quota Notification Guidelines and Rules'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

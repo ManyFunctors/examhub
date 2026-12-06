@@ -300,7 +300,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://tgche.ac.in/wp-content/uploads/2026/09/TGLAWCET-Extn-Notice.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261004174804/https://tgche.ac.in/wp-content/uploads/2026/09/TGLAWCET-Extn-Notice.pdf'
   document_title     = 'Extension of Last Date to Upload & Submission of Hard Copies of Admitted Lists of Law Courses (LLB and LLM…'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

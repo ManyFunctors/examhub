@@ -129,7 +129,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2027-05-23
+    to           = 'unknown'
+    status       = 'confirmed'
     change       = 'none'
     changed_from = 'none'
 
@@ -316,12 +318,19 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-04T16:05:52+05:30
+provenance_last_checked = 2026-12-06T07:40:59+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'none'
   evidence_document = 'https://jeemain.nta.nic.in/information-bulletin/'
   evidence_page     = 0
   evidence_words    = 'nothing extracted'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam.from'
+  evidence_document = 'https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf'
+  evidence_page     = 1
+  evidence_words    = 'exam date 2027-05-23'
   evidence_method   = 'rule'
 +++

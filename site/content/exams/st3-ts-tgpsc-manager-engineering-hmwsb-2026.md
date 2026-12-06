@@ -307,7 +307,7 @@ link_apply         = 'https://otr.tgpsc.gov.in/login?type=new'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://websitenew.tgpsc.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260715040834/https://websitenew.tgpsc.gov.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

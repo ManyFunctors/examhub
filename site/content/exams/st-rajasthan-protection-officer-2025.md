@@ -305,7 +305,7 @@ link_apply         = 'https://rpsc.rajasthan.gov.in/scribereg'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/D749D009176A4B9D93D5C6491C33EA24.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260115083232/https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/D749D009176A4B9D93D5C6491C33EA24.pdf'
   document_title     = '24 18/12/2025 PROTECTION OFFICER 2025 Advt. No. 13/2025-26 For Protection Officer Exam 2025'
 
   [[links.documents]]
@@ -313,7 +313,7 @@ link_apply         = 'https://rpsc.rajasthan.gov.in/scribereg'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://rpsc.rajasthan.gov.in/applyonline'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260808221624/https://rpsc.rajasthan.gov.in/applyonline/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
