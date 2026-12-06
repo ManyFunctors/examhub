@@ -2,20 +2,12 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-06T13:31:46+05:30</updated>
+  <updated>2026-12-06T22:24:51+05:30</updated>
   <entry>
-    <id>urn:sha256:6101dd5686258affe8df27da2def550fcbd3bfa4a1c162dd463a0d866dddf8b5</id>
-    <title>LAST GRADE SERVANTS (EX-SERVICEMEN ONLY) (Ist NCA for : SCCC SCHEDULED CASTE CONVERTS TO CHRISTIANITY) (Category No. 411/2025) in NCC / Sainik Welfare Departments in THRISSUR District</title>
-    <link href="https://keralapsc.gov.in/index.php/last-grade-servants-ex-servicemen-only-ist-nca-sccc-scheduled-caste-converts-christianity-category"/>
-    <updated>2026-12-06T13:31:46+05:30</updated>
-    <category term="kl-kpsc-other"/>
-    <summary>kl-kpsc-other · schedule · kl-kpsc-other/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:60657240c3c621f1deeec295a37612bb0970d352df694682aa13acbb1df18e53</id>
+    <id>urn:sha256:ebd3216b042d562d92c064f51a752d57ff34ea66ffd610167335519d8f09dcef</id>
     <title>Press release: Do’s and Don’ts for candidates for CTET Dec., 2026</title>
-    <link href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/202612061723758349.pdf"/>
-    <updated>2026-12-06T13:31:46+05:30</updated>
+    <link href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf"/>
+    <updated>2026-12-06T22:24:51+05:30</updated>
     <category term="in-ctet"/>
     <summary>in-ctet · press_release · in-ctet/2026-dec</summary>
   </entry>
@@ -2402,5 +2394,13 @@
     <updated>2026-12-06T00:04:36+05:30</updated>
     <category term="in-ssc-delhi-police-hc"/>
     <summary>in-ssc-delhi-police-hc · other · in-ssc-delhi-police-hc/2025</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:4587bf12f74e09c95a443e36a0d504c6af0e2a28e096d3667b5a81c3e930c7e4</id>
+    <title>Junior Engineer (Civil, Mechanical &amp; Electrical) Examination, 2024 (Paper-I) – Declaration of result of Paper-I for short-listing candidates to appear in Paper-II</title>
+    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2024_P1_20.08.2024.pdf"/>
+    <updated>2026-12-06T00:04:36+05:30</updated>
+    <category term="in-ssc-je"/>
+    <summary>in-ssc-je · result · in-ssc-je/2024</summary>
   </entry>
 </feed>

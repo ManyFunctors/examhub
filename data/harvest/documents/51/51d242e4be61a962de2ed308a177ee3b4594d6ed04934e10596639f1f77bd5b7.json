@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 6,
  "notice": {
   "id": "51d242e4be61a962de2ed308a177ee3b4594d6ed04934e10596639f1f77bd5b7",
   "url": "https://xatonline.in/assets/pdf/xat-2027-overview.pdf",
@@ -13,21 +13,14 @@
   "sha256": "63dd22072b57de74e563dde430c863a609fccf0c18a2616552b3fdbc1561bc57",
   "bytes": 446171,
   "pages": 2,
-  "chars": 703,
+  "chars": 2,
   "ocr": true,
-  "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-12-04T17:32:28+05:30"
+  "fetched": "2026-12-06T22:25:33+05:30"
  },
  "kind": "notice",
- "exam": {
-  "negative_marking": {
-   "value": "One-fourth of the marks assigned for each wrong answer",
-   "page": 2
-  }
- },
  "warnings": [
-  "page 1: OCR failed (no result after 300s)",
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }
