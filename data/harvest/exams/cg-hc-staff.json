@@ -4,26 +4,10 @@
  "name": "CG High Court Staff Recruitment (Clerk, Stenographer, Typist, Peon, and district courts)",
  "body": "cg-hc",
  "purpose": "recruitment",
- "cycle": null,
- "documents": 15,
- "documents_in_cycle": 15,
+ "cycle": "2026",
+ "documents": 16,
+ "documents_in_cycle": 1,
  "fields": {
-  "vacancies": {
-   "value": {
-    "total": 2026,
-    "evidence": "According to the material relied upon by them, a considerable number of vacancies 2026:CGHC:44352",
-    "page": 20,
-    "from": "text"
-   },
-   "source": {
-    "notice": "0701bb10a5703df8010d5ce1eb4bf9464b0e821364276de4405c7cc41bcfd196",
-    "url": "https://highcourt.cg.gov.in/Afr/view_file_afr.php?token=MzgxMjh8MTc5Mzk2ODUwMg%3D%3D.9da39dd6933ea7f05085e03c1b0dd25cdd5a4a6c80460f688e56a6268664ad6a",
-    "title": "7. Constitutional validity of reservation — Effect of judicial declaration of invalidity — Executive authorities cannot act upon a reservation framework already held unconstitutional, unless protected by a subsequent order of the Supreme Court — Recruitment/ appointment/promotion may proceed subject to the final outcome of proceedings pending before the Supreme Court, with consequential orders expressly made subject thereto.",
-    "kind": "advertisement",
-    "page": 20
-   },
-   "alternatives": 7
-  },
   "selection": {
    "value": [
     "Written examination"
@@ -34,10 +18,12 @@
     "title": "7. Constitutional validity of reservation — Effect of judicial declaration of invalidity — Executive authorities cannot act upon a reservation framework already held unconstitutional, unless protected by a subsequent order of the Supreme Court — Recruitment/ appointment/promotion may proceed subject to the final outcome of proceedings pending before the Supreme Court, with consequential orders expressly made subject thereto.",
     "kind": "advertisement"
    },
-   "alternatives": 7
+   "alternatives": 7,
+   "carried_from": "0"
   }
  },
  "gaps": [
+  "vacancies",
   "apply",
   "exam_date",
   "fee",
@@ -45,5 +31,5 @@
   "pay",
   "eligibility"
  ],
- "older_documents": 0
+ "older_documents": 15
 }
