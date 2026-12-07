@@ -5,9 +5,102 @@
  "body": "in-sail",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 6,
- "documents_in_cycle": 6,
+ "documents": 7,
+ "documents_in_cycle": 7,
  "fields": {
+  "vacancies": {
+   "value": {
+    "total": 12,
+    "by_category": {
+     "Unreserved": 8,
+     "OBC-NCL": 3,
+     "SC": 1
+    },
+    "rows": [
+     {
+      "label": "MBBS",
+      "total": 4,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1,
+       "OBC-NCL": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "BDS",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegreeinMedicine",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegreein Anaesthesiology / Minimum10 years of post - qualification experiencein relevantfield",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegree/PG DiplomainOphthalmology",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegreein Surgery/GeneralSurgery",
+      "total": 1,
+      "by_category": {
+       "OBC-NCL": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegree/PG DiplomainObstetrics& Gynaecology .",
+      "total": 1,
+      "by_category": {
+       "OBC-NCL": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegree/PG DiplomainRadiology/Radio Diagnosis/MedicalRadioDiagnosis",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 1
+     },
+     {
+      "label": "MBBSwithPGDegreeinENT",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 1
+     }
+    ],
+    "from": "table"
+   },
+   "source": {
+    "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+    "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
+    "kind": "advertisement"
+   }
+  },
   "fee": {
    "value": [
     {
@@ -47,20 +140,25 @@
    "value": {
     "limits": [
      {
-      "max": 65,
-      "evidence": "Age Limit: The upper age limit for engagement under these guidelines will be 65 years",
-      "page": 1
+      "max": 69,
+      "evidence": "Upper Age Limit 69 years as on date of issue of advertisement",
+      "page": 2
+     },
+     {
+      "max": 70,
+      "evidence": "The tenure of engagement shall be subject to the upper age limit of 70 years",
+      "page": 2
      }
     ]
    },
    "source": {
-    "notice": "c3f073236c56ba3a0a44c53c887fa1f73c9dd57d358e2e146c0a2612ab42a866",
-    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_27102026_152820.pdf",
-    "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
+    "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+    "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
     "kind": "advertisement",
-    "page": 1
+    "page": 2
    },
-   "alternatives": 1
+   "alternatives": 2
   },
   "dates": {
    "age_as_on": {
@@ -74,15 +172,16 @@
     }
    },
    "exam_date": {
-    "date": "2026-11-26",
+    "date": "2026-12-22",
+    "until": "2026-12-23",
     "source": {
-     "notice": "f7c740a6be6d38810dd940cb66fd716a4c789223428443e46961664a9e1d743c",
-     "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
-     "title": "Proficiency Training of Dresser Cum Compounder in M&HS, CFP",
-     "kind": "notice",
-     "page": 3
+     "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+     "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+     "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
+     "kind": "advertisement",
+     "page": 5
     },
-    "alternatives": 1
+    "alternatives": 2
    },
    "registration_deadline": {
     "date": "2026-10-20",
@@ -119,69 +218,96 @@
    }
   },
   "exam_date": {
-   "value": "2026-11-26",
+   "value": "2026-12-22",
    "source": {
-    "notice": "f7c740a6be6d38810dd940cb66fd716a4c789223428443e46961664a9e1d743c",
-    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
-    "title": "Proficiency Training of Dresser Cum Compounder in M&HS, CFP",
-    "kind": "notice",
-    "page": 3
+    "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+    "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
+    "kind": "advertisement",
+    "page": 5
    }
   },
   "advertisement_no": {
-   "value": "Advisor-HR-CS/2026-27/1325",
+   "value": "DSP/PERS-NW/RECTT/CONS",
    "source": {
-    "notice": "c3f073236c56ba3a0a44c53c887fa1f73c9dd57d358e2e146c0a2612ab42a866",
-    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_27102026_152820.pdf",
-    "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
+    "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+    "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
     "kind": "advertisement"
    },
-   "alternatives": 1
+   "alternatives": 2
   },
   "eligibility": {
    "value": {
+    "education_levels": [
+     "Graduate",
+     "Diploma / ITI"
+    ],
     "clauses": [
      {
-      "text": " Should possess knowledge related to:",
+      "text": "Post No. of Posts Essential Qualification (as on date of issue of advertisement) Experience (as",
       "page": 1
      },
      {
-      "text": "II) ELIGIBILITY CRITERIA:",
+      "text": "--- MBBS with PG Degree in Medicine",
       "page": 1
      },
      {
-      "text": "Performance: The candidate should have no 'C' grading during last three years of service with SAIL before superannuation",
+      "text": "--- MBBS with PG Degree in Anaesthesiology Minimum 10 years of post- qualification experience in relevant field 5 Specialist (Ophthalmology) 01",
       "page": 1
      },
      {
-      "text": "Effectiveness & Integrity: He/She should have good service record without any ongoing disciplinary/vigilance proceedings at the time of engagement/extension",
+      "text": "--- 01 MBBS with PG Degree in Surgery/General Surgery",
       "page": 1
+     },
+     {
+      "text": "--- MBBS with PG Degree in ENT",
+      "page": 1
+     },
+     {
+      "text": "Qualification Monthly consolidated Remuneration (a) GDMO – BDS Rs 70000/- per month GDMO – MBBS Rs. 90,000/- per month Specialist - MBBS with PG Diploma in the speciality Rs.1,20,000/- per month Specialist - MBBS with PG Degree in the Speciality Rs.1,60,000/- per month (b) The above monthly…",
+      "page": 2
+     },
+     {
+      "text": "MBBS with PG Diploma in a speciality Rs.500/ per month MBBS with PG Degree in a speciality",
+      "page": 3
+     },
+     {
+      "text": "(iv) The essential qualification and work experience, if any, shall be taken into account as",
+      "page": 4
+     },
+     {
+      "text": "(xii) Candidature of an applicant is liable to be rejected at any stage of the selection process or after selection, if any information provided by the candidate is found to be false or is found not to be in conformity with requisite eligibility criteria mentioned in the advertisement",
+      "page": 4
+     },
+     {
+      "text": "Educational Qualification (MBBS onwards):",
+      "page": 6
      }
     ]
    },
    "source": {
-    "notice": "c3f073236c56ba3a0a44c53c887fa1f73c9dd57d358e2e146c0a2612ab42a866",
-    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_27102026_152820.pdf",
-    "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
+    "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+    "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
     "kind": "advertisement"
    },
-   "alternatives": 3
+   "alternatives": 4
   },
   "selection": {
    "value": [
     "Interview"
    ],
    "source": {
-    "notice": "c3f073236c56ba3a0a44c53c887fa1f73c9dd57d358e2e146c0a2612ab42a866",
-    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_27102026_152820.pdf",
-    "title": "Advertisement No. Advisor-HR-CS/2026-27/1325, dtd.27/10/2026 inviting applications for the engagement of Advisor/Consultant for HR -Canteen Services.",
+    "notice": "5e1418b134502958e2323d9caae808a205aceeadd1f559800de53b07636b8a14",
+    "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+    "title": "Durgapur Steel Plant : Walk-in Interview for Engagement of Consultants (GDMO/Specialists) at DSP-2026",
     "kind": "advertisement"
    },
-   "alternatives": 2
+   "alternatives": 3
   }
  },
  "gaps": [
-  "vacancies",
   "pay"
  ],
  "older_documents": 0
