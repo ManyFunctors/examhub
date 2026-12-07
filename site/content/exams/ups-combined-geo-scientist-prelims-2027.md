@@ -353,7 +353,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://upsconline.nic.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260814111538/https://upsconline.nic.in/'
   document_title     = 'Online Recruitment Application (ORA) open_in_new'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

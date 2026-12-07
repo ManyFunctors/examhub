@@ -362,7 +362,7 @@ link_apply         = 'unknown'
   document_published = 2026-11-16
   document_title     = 'Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on…'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261116133424/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf'
 
   [[links.documents]]
   document_type      = 'other'

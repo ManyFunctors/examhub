@@ -303,7 +303,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://admission.isical.ac.in/Documents/IsiAdmission2026/Merit-List/BSTISITest-meritlist-notice.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260712234029/https://admission.isical.ac.in/Documents/IsiAdmission2026/Merit-List/BSTISITest-meritlist-notice.pdf'
   document_title     = 'BSTISITest meritlist notice'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

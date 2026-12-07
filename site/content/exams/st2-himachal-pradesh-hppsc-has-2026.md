@@ -307,7 +307,7 @@ link_apply         = 'https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://hppsc.hp.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261017053309/https://hppsc.hp.gov.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

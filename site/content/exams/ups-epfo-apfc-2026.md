@@ -345,7 +345,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261021105026/https://www.upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf'
   document_title     = 'Advertisement No.52 - 2026 (Special)'
 
   [[links.documents]]
@@ -353,7 +353,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://upsconline.nic.in/ora/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260313050817/https://upsconline.nic.in/ora'
   document_title     = 'Online Recruitment Application (ORA)'
 
   [[links.documents]]

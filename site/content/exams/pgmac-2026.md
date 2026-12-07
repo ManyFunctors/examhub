@@ -302,7 +302,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261206045301/https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf'
   document_title     = 'Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11…'
 
   [[links.documents]]
