@@ -5,13 +5,87 @@
  "body": "in-xlri",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 2,
- "documents_in_cycle": 1,
- "fields": {},
+ "documents": 3,
+ "documents_in_cycle": 2,
+ "fields": {
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 2300,
+     "raw": "XAT Registration Fee: Rs. 2300/- Candidates interested in XLRI programs need to pay an additional fee of Rs",
+     "page": 4
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 2600,
+     "raw": "Indian candidates applying for PGDM (GM) through GMAT/GRE: Rs. 2600/- NRI/Foreign/PIO/OCI Candidates applying for one or more programs through GMAT: Rs. 5000/- Payment of Fees",
+     "page": 4
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 5000,
+     "raw": "Indian candidates applying for PGDM (GM) through GMAT/GRE: Rs. 2600/- NRI/Foreign/PIO/OCI Candidates applying for one or more programs through GMAT: Rs. 5000/- Payment of Fees",
+     "page": 4
+    }
+   ],
+   "source": {
+    "notice": "ecbb75110b770dd0ab09e57513515a41a3b358bb90c8baf8faf0d9cd0d4d91ab",
+    "url": "https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf",
+    "title": "XAT 2027 Bulletin",
+    "kind": "brochure",
+    "page": 4
+   }
+  },
+  "dates": {
+   "exam_date": {
+    "date": "2027-01-03",
+    "source": {
+     "notice": "ecbb75110b770dd0ab09e57513515a41a3b358bb90c8baf8faf0d9cd0d4d91ab",
+     "url": "https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf",
+     "title": "XAT 2027 Bulletin",
+     "kind": "brochure",
+     "page": 2
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2027-01-03",
+   "source": {
+    "notice": "ecbb75110b770dd0ab09e57513515a41a3b358bb90c8baf8faf0d9cd0d4d91ab",
+    "url": "https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf",
+    "title": "XAT 2027 Bulletin",
+    "kind": "brochure",
+    "page": 2
+   }
+  },
+  "apply_links": {
+   "value": [
+    "https://www.xatonline.in",
+    "https://www.xatonline.in/www",
+    "https://www.xatonline.in/www.xlri.ac.in",
+    "https://www.xatonline",
+    "https://www.iibsonline.com",
+    "https://xatonline.in/assets/pdf/XAT-2024.pdf",
+    "https://xatonline.in/assets/images/pdfs/XAT",
+    "https://xatonline.in/assets/images/pdfs/64ad36a335b8d902308211_XAT2022MasterQPPdf.pdf"
+   ],
+   "source": {
+    "notice": "ecbb75110b770dd0ab09e57513515a41a3b358bb90c8baf8faf0d9cd0d4d91ab",
+    "url": "https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf",
+    "title": "XAT 2027 Bulletin",
+    "kind": "brochure"
+   }
+  }
+ },
  "gaps": [
   "apply",
-  "exam_date",
-  "fee",
   "eligibility",
   "exam_pattern"
  ],

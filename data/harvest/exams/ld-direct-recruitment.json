@@ -5,15 +5,33 @@
  "body": "ld-admin",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 1,
- "documents_in_cycle": 1,
- "fields": {},
+ "documents": 2,
+ "documents_in_cycle": 2,
+ "fields": {
+  "age": {
+   "value": {
+    "limits": [
+     {
+      "max": 18,
+      "evidence": "Prohibition of employment.— No licensed vendor shall employ on his licensed premises, persons: (a) Under the age of 18 years, or (b) Suffering from an infectious disease",
+      "page": 14
+     }
+    ]
+   },
+   "source": {
+    "notice": "238249679479a76266701ae9d732353046f4a90b3daa0c64d15038609c6a41f5",
+    "url": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17961268645234.pdf",
+    "title": "PDF Notification regarding the Lakshadweep Excise Rules, 2026 (Gazette Vol. LXII No.73) Download Document Opens downloadable PDF document",
+    "kind": "notice",
+    "page": 14
+   }
+  }
+ },
  "gaps": [
   "vacancies",
   "apply",
   "exam_date",
   "fee",
-  "age",
   "pay",
   "eligibility",
   "selection"
