@@ -303,14 +303,14 @@ link_apply         = 'https://www.amu.ac.in/login'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.amu.ac.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261017065457/https://www.amu.ac.in/'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.amucontrollerexams.com/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261010084347/https://www.amucontrollerexams.com/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

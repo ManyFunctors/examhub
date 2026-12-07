@@ -386,7 +386,7 @@ link_apply         = 'https://cctns.delhipolice.gov.in/citizenservices/missingpe
   document_published = 2025-10-21
   document_title     = 'Extension of Last Date of Constable (Executive) Male and Female in Delhi Police Examination, 2025'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Extension_Notice_CTDP_2025_21.10.2025.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260610064801/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Extension_Notice_CTDP_2025_21.10.2025.pdf'
 
   [[links.documents]]
   document_type      = 'other'

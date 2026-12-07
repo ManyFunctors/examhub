@@ -309,7 +309,7 @@ link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/1258/102146/
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261013005156/https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf'
   document_title     = 'Bilingual Advertisement 27082026'
 
   [[links.documents]]
@@ -317,7 +317,7 @@ link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/1258/102146/
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.isro.gov.in/ICRB_Recruitment13.html'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260827140526/https://www.isro.gov.in/ICRB_Recruitment13.html'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

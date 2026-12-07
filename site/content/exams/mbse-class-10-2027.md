@@ -300,7 +300,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.mbse.edu.in/wp-content/uploads/2026/11/HSLC-2027-Exam-Routine.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261114153442/https://www.mbse.edu.in/wp-content/uploads/2026/11/HSLC-2027-Exam-Routine.pdf'
   document_title     = '2027 HSLC Examination Routine'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

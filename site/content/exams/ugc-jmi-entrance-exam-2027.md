@@ -303,7 +303,7 @@ link_apply         = 'https://admission.jmi.ac.in/CDOE/Admissions?rtextcrs=mTZZQ
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://admission.jmi.ac.in/application/assets/pdfFile/notices/UniversityNotices/2026-27/University_Entrance_Test_Dates_2026_2027.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260606135238/https://admission.jmi.ac.in/application/assets/pdfFile/notices/UniversityNotices/2026-27/University_Entrance_Test_Dates_2026_2027.pdf'
   document_title     = 'University Entrance Test Dates 2026 2027'
 
   [[links.documents]]
@@ -311,7 +311,7 @@ link_apply         = 'https://admission.jmi.ac.in/CDOE/Admissions?rtextcrs=mTZZQ
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://admission.jmi.ac.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261009064455/https://admission.jmi.ac.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
