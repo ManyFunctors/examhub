@@ -1,0 +1,79 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+  "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+  "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+  "body": "in-ongc",
+  "exam": "in-ongc-recruitment",
+  "feed": "in-ongc/careers",
+  "published": "2026-12-07",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "1f58c68771f664de58f90ab9ea6abd6bb08caa71f6830e4b63641a31f2b2a2d9",
+  "bytes": 392744,
+  "pages": 4,
+  "chars": 8903,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-08T09:52:19+05:30"
+ },
+ "kind": "corrigendum",
+ "advertisement_no": "ASSAM/WS/CONSLT-2026-27/Extensio",
+ "dates": {
+  "age_as_on": {
+   "date": "2026-11-12",
+   "evidence": "Age limit: Within 63 years (as on 12.11.2026)",
+   "page": 1,
+   "from": "text"
+  },
+  "registration_deadline": {
+   "date": "2026-12-15",
+   "evidence": "Last date of receipt of application: 15.12.2026 (Tuesday) at 16:30 hrs",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 20,
+  "rows": [
+   {
+    "label": "AssociateConsultant / Experience:RetiredONGCpersonswithatleast10years ofexperienceinWorkOver/Drillingoperations . Agelimit:Within63years(ason12112026) . . . (Incaseofnon-availabilityofsufficientcandidatesofE3 -E5 level retiredONGCEmployeesofE6levelmayalsobe , consideredforengagementwithcappingofremuneration atE5levelbasedontheirexplicitconsent) . / ForAssociateConsultant(E4/E5) &E6(ifrequired): Total remuneration Rs 66 ,000/ . - pm . (all inclusive) + Rs . 2000/ - (Maximum)forCommunication facilities .",
+    "total": 15,
+    "page": 1
+   },
+   {
+    "label": "JuniorConsultant / ForJuniorConsultant(uptoE3): Total remuneration Rs 40 ,000/ . - pm . (all inclusive) + Rs . 2000/ - (Maximum)forCommunication facilities .",
+    "total": 5,
+    "page": 1
+   }
+  ],
+  "from": "table"
+ },
+ "age": {
+  "limits": [
+   {
+    "max": 63,
+    "evidence": "All other terms and conditions, including the upper age limit of 63 years as on 12.11.2026, shall remain unchanged",
+    "page": 2
+   }
+  ],
+  "as_on": "2026-11-12"
+ },
+ "selection": [
+  "Written examination",
+  "Interview",
+  "Medical examination"
+ ],
+ "summary": {
+  "vacancies": 20,
+  "apply": {
+   "until": "2026-12-15"
+  },
+  "age": {
+   "max": 63
+  },
+  "selection": "Written examination → Interview → Medical examination"
+ }
+}

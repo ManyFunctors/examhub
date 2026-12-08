@@ -1,0 +1,40 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "3f061265b4b7a224fb9b4eb2a08361f9f7ef6fdcb6ccd1d8bd41a13df67229b5",
+  "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/results/eligiblity-list-cbt-ii-round-forester.pdf",
+  "title": "Eligiblity list - CBT-II - Round Forester (PDF, opens in the document viewer)",
+  "body": "ga-gssc",
+  "exam": "ga-gssc-recruitment",
+  "feed": "ga-gssc/home",
+  "published": "2026-12-07",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "65b50f981e03fc36d9aaa24250700f4073372591eec281e8dcec6f58fbc33bda",
+  "bytes": 81487,
+  "pages": 3,
+  "chars": 7488,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-08T09:52:18+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-20",
+   "evidence": "3) The CBT-II is scheduled on 20.12.2026",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "summary": {
+  "exam_date": "2026-12-20"
+ }
+}

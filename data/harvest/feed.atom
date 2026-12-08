@@ -2,7 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-07T20:41:43+05:30</updated>
+  <updated>2026-12-08T09:51:32+05:30</updated>
+  <entry>
+    <id>urn:sha256:76c0552440973f145a53b7c988d7c03430b2bc386f0c23aee6a94b0d8775fa68</id>
+    <title>Notification - Declaration of HPSOS Result of 8th, 10th and 12th class ( Re-Appear, Improvement, Additional) Session September 2026</title>
+    <link href="https://hpbose.org/Admin/Upload/Adobe%20Scan%2007%20Dec%202026.pdf"/>
+    <updated>2026-12-08T09:51:32+05:30</updated>
+    <category term="hp-hpsos-board"/>
+    <summary>hp-hpsos-board · result · hp-hpsos-board/2026-sep</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:6bf691692cc37cea45b15d4f75105153309039c0f366af20b1589bf8db06f7ce</id>
+    <title>ATTENTION: Web Note on Detailed Notification to the post of Senior Lecturers in D.I.E.T, Lecturers in S.C.E.R.T and Lecturers in D.I.E.T in A.P School Educational Service (Notification No. 30/2026) -(Published on 07/12/2026)</title>
+    <link href="https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_Webnote_07122026.pdf"/>
+    <updated>2026-12-08T09:51:32+05:30</updated>
+    <category term="ap-appsc-other"/>
+    <summary>ap-appsc-other · notification · ap-appsc-other/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ff488f3fbe81a41c3793fb92bd185dbf7fa9d95a743c41e5ff0902a6f1a16546</id>
     <title>NOTICE-HSSLC 2027 Provisional Rollsheet</title>
@@ -2386,21 +2402,5 @@
     <updated>2026-12-06T00:04:36+05:30</updated>
     <category term="in-ssc-steno"/>
     <summary>in-ssc-steno · result · in-ssc-steno/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:6849448ec12d06db4d65e15c713f5610eaf001b3e31903f15650824f7919c9e0</id>
-    <title>Declaration of Additional Result of Tier-I of Combined Graduate Level Examination, 2024 - Shortlisting additional candidates for appearing in Tier-II – regarding.</title>
-    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_Additional result_17012025.pdf"/>
-    <updated>2026-12-06T00:04:36+05:30</updated>
-    <category term="in-ssc-cgl"/>
-    <summary>in-ssc-cgl · result · in-ssc-cgl/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:65da0fc57d9c0e484204e6095a81ce2ec9d9c34ad26db3dfd409e1e2e32a3c44</id>
-    <title>Sub-Inspector in Delhi Police and CAPFs Examination, 2024 (Paper-II) - Information regarding City of Examination &amp; Admission Certificate</title>
-    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/sipco_ac_27_02_2025.pdf"/>
-    <updated>2026-12-06T00:04:36+05:30</updated>
-    <category term="in-ssc-cpo"/>
-    <summary>in-ssc-cpo · admit_card · in-ssc-cpo/2024</summary>
   </entry>
 </feed>

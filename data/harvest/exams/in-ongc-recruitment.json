@@ -4,167 +4,96 @@
  "name": "ONGC Direct Recruitment (non-GATE posts)",
  "body": "in-ongc",
  "purpose": "recruitment",
- "cycle": "2026",
- "documents": 2,
- "documents_in_cycle": 2,
+ "cycle": "2026-11",
+ "documents": 3,
+ "documents_in_cycle": 1,
  "fields": {
   "vacancies": {
    "value": {
-    "total": 332,
+    "total": 20,
     "rows": [
      {
-      "label": "Dehradun / ComputerOperatorandProgrammingAssistant / NAPS",
-      "total": 20,
-      "page": 1
-     },
-     {
-      "label": "Electrician / NAPS",
-      "total": 9,
-      "page": 1
-     },
-     {
-      "label": "ElectronicsMechanic / NAPS",
-      "total": 5,
-      "page": 1
-     },
-     {
-      "label": "Fitter / NAPS",
-      "total": 8,
-      "page": 1
-     },
-     {
-      "label": "LabChemist/Analyst -PetroleumProducts / NAPS",
-      "total": 21,
-      "page": 1
-     },
-     {
-      "label": "SecretarialOfficeAssistant –Oil&Gas / NAPS",
-      "total": 35,
-      "page": 1
-     },
-     {
-      "label": "AccountsExecutive / NATS",
+      "label": "AssociateConsultant / Experience:RetiredONGCpersonswithatleast10years ofexperienceinWorkOver/Drillingoperations . Agelimit:Within63years(ason12112026) . . . (Incaseofnon-availabilityofsufficientcandidatesofE3 -E5 level retiredONGCEmployeesofE6levelmayalsobe , consideredforengagementwithcappingofremuneration atE5levelbasedontheirexplicitconsent) . / ForAssociateConsultant(E4/E5) &E6(ifrequired): Total remuneration Rs 66 ,000/ . - pm . (all inclusive) + Rs . 2000/ - (Maximum)forCommunication facilities .",
       "total": 15,
       "page": 1
      },
      {
-      "label": "CivilExecutive(Graduate) / NATS",
+      "label": "JuniorConsultant / ForJuniorConsultant(uptoE3): Total remuneration Rs 40 ,000/ . - pm . (all inclusive) + Rs . 2000/ - (Maximum)forCommunication facilities .",
       "total": 5,
-      "page": 1
-     },
-     {
-      "label": "CivilExecutive(Diploma) / NATS",
-      "total": 5,
-      "page": 1
-     },
-     {
-      "label": "PetroleumExecutive / NATS",
-      "total": 15,
-      "page": 1
-     },
-     {
-      "label": "SubTotal",
-      "total": 138,
-      "page": 1
-     },
-     {
-      "label": "Delhi / SecretarialOfficeAssistant –Oil&Gas / NAPS",
-      "total": 18,
-      "page": 1
-     },
-     {
-      "label": "FireSafetyTechnician(Oil&Gas) / NAPS",
-      "total": 2,
-      "page": 1
-     },
-     {
-      "label": "AccountsExecutive / NATS",
-      "total": 4,
-      "page": 1
-     },
-     {
-      "label": "ElectricalExecutive(Oil&Gas) / NAPS",
-      "total": 2,
-      "page": 1
-     },
-     {
-      "label": "CivilExecutive / NATS",
-      "total": 2,
-      "page": 1
-     },
-     {
-      "label": "SubTotal",
-      "total": 28,
       "page": 1
      }
     ],
     "from": "table"
    },
    "source": {
-    "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-    "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-    "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-    "kind": "advertisement"
+    "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+    "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+    "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+    "kind": "corrigendum"
+   }
+  },
+  "age": {
+   "value": {
+    "limits": [
+     {
+      "max": 63,
+      "evidence": "All other terms and conditions, including the upper age limit of 63 years as on 12.11.2026, shall remain unchanged",
+      "page": 2
+     }
+    ],
+    "as_on": "2026-11-12"
    },
-   "alternatives": 1
+   "source": {
+    "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+    "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+    "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+    "kind": "corrigendum",
+    "page": 2
+   }
   },
   "dates": {
    "age_as_on": {
-    "date": "2026-11-29",
+    "date": "2026-11-12",
     "source": {
-     "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-     "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-     "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-     "kind": "advertisement",
-     "page": 17
-    },
-    "alternatives": 1
+     "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+     "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+     "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+     "kind": "corrigendum",
+     "page": 1
+    }
    },
    "registration_deadline": {
-    "date": "2026-11-20",
+    "date": "2026-12-15",
     "source": {
-     "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-     "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-     "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-     "kind": "advertisement",
-     "page": 1
-    },
-    "alternatives": 1
-   },
-   "registration_open": {
-    "date": "2026-10-29",
-    "source": {
-     "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-     "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-     "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-     "kind": "advertisement",
-     "page": 19
-    },
-    "alternatives": 1
+     "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+     "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+     "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+     "kind": "corrigendum",
+     "page": 2
+    }
    }
   },
   "apply": {
    "value": {
-    "from": "2026-10-29",
-    "until": "2026-11-20"
+    "from": null,
+    "until": "2026-12-15"
    },
    "source": {
-    "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-    "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-    "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-    "kind": "advertisement",
-    "page": 1
+    "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+    "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+    "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+    "kind": "corrigendum",
+    "page": 2
    }
   },
   "advertisement_no": {
-   "value": "ONGC/APPR/1/2026",
+   "value": "ASSAM/WS/CONSLT-2026-27/Extensio",
    "source": {
-    "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-    "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-    "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-    "kind": "advertisement"
-   },
-   "alternatives": 1
+    "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+    "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+    "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+    "kind": "corrigendum"
+   }
   },
   "eligibility": {
    "value": {
@@ -230,26 +159,27 @@
     "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
     "kind": "advertisement"
    },
-   "alternatives": 1
+   "alternatives": 1,
+   "carried_from": "2026"
   },
   "selection": {
    "value": [
-    "Document verification"
+    "Written examination",
+    "Interview",
+    "Medical examination"
    ],
    "source": {
-    "notice": "def3c42abb77b08ed033612dd37d5c18e6037932f2a1483853ba26bc1682d831",
-    "url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
-    "title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
-    "kind": "advertisement"
-   },
-   "alternatives": 1
+    "notice": "2e1a6f9873d0855c2bca42c5ad4d4a2cf41b1eeebbac1e6d4916f7395e03c1fd",
+    "url": "https://ongcindia.com/documents/77751/2660534/RevisedAdvetisementFormat_201126.pdf/e02203a1-6b24-2f59-116c-f15e2f397f75",
+    "title": "20 November 2026: Extension of Date: Advertisement for engagement of Associate & Junior Consultants in Well Services, Assam Asset",
+    "kind": "corrigendum"
+   }
   }
  },
  "gaps": [
   "exam_date",
   "fee",
-  "age",
   "pay"
  ],
- "older_documents": 0
+ "older_documents": 2
 }
