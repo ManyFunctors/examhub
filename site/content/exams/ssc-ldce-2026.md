@@ -294,7 +294,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'unknown'
+link_official_page = 'https://ssc.gov.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
@@ -302,13 +302,13 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261207050513/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf'
   document_title     = 'Corrigendum to the Notice of Grade ’C’ Stenographers Limited Departmental Competitive Examination, 2026'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-12-07T07:49:30+05:30
-provenance_last_checked = 2026-12-07T07:49:30+05:30
+provenance_last_checked = 2026-12-08T13:00:23+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.to'
