@@ -356,12 +356,12 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_url       = 'https://upsconline.nic.in/'
   document_archive   = 'http://web.archive.org/web/20260814111538/https://upsconline.nic.in/'
-  document_title     = 'Online Recruitment Application (ORA) open_in_new'
+  document_title     = 'Apply Now open_in_new'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-04T16:05:54+05:30
+provenance_last_checked = 2026-12-09T11:13:36+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'fee.rows'
