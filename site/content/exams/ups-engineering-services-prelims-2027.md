@@ -344,22 +344,22 @@ link_apply         = 'unknown'
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://www.upsc.gov.in/sites/default/files/Notif-ESEP-2027-Engl-160926.pdf'
-  document_archive   = 'http://web.archive.org/web/20261021105021/https://www.upsc.gov.in/sites/default/files/Notif-ESEP-2027-Engl-160926.pdf'
-  document_title     = 'Download Notification Notice'
+  document_url       = 'https://upsconline.nic.in/'
+  document_archive   = 'http://web.archive.org/web/20260814111538/https://upsconline.nic.in/'
+  document_title     = 'Apply Now open_in_new'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://upsconline.nic.in/'
-  document_archive   = 'http://web.archive.org/web/20260814111538/https://upsconline.nic.in/'
-  document_title     = 'Online Recruitment Application (ORA) open_in_new'
+  document_url       = 'https://www.upsc.gov.in/sites/default/files/Notif-ESEP-2027-Engl-160926.pdf'
+  document_archive   = 'http://web.archive.org/web/20261021105021/https://www.upsc.gov.in/sites/default/files/Notif-ESEP-2027-Engl-160926.pdf'
+  document_title     = 'Download Notification Notice'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-04T06:28:46+05:30
+provenance_last_checked = 2026-12-09T11:13:36+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'
