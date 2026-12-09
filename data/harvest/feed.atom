@@ -2,7 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-08T21:16:25+05:30</updated>
+  <updated>2026-12-09T07:02:28+05:30</updated>
+  <entry>
+    <id>urn:sha256:e640ea5725e21fb838cad04ab29cebeec4aa0f10581316ad455e0adb017815ae</id>
+    <title>Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Court Master (Shorthand) held on 07.12.2026</title>
+    <link href="https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120862.pdf"/>
+    <updated>2026-12-09T07:02:28+05:30</updated>
+    <category term="in-sci-court-master-steno"/>
+    <summary>in-sci-court-master-steno · answer_key · in-sci-court-master-steno/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ebb49f7928a04da0338ac909853b959888ede949780278320594da6ae1bb3841</id>
     <title>SCA to SC — Govt. Quota (7.5%) Academic</title>
@@ -2394,13 +2402,5 @@
     <updated>2026-12-06T00:04:36+05:30</updated>
     <category term="in-ssc-ldce"/>
     <summary>in-ssc-ldce · result · in-ssc-ldce/2020</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:92b68603eed1bdc777fd0d2d9a0e3a96331f92656832146499c868ecbb6f4701</id>
-    <title>Stenographer Grade 'C' and 'D' Examination, 2025 - Declaration of Result of Computer Based Examination to call candidates for appearing in Skill Test in Stenography.</title>
-    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_28112025.pdf"/>
-    <updated>2026-12-06T00:04:36+05:30</updated>
-    <category term="in-ssc-steno"/>
-    <summary>in-ssc-steno · result · in-ssc-steno/2025</summary>
   </entry>
 </feed>
