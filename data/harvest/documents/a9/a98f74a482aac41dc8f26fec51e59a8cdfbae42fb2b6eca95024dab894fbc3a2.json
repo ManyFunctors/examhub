@@ -1,0 +1,40 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "a98f74a482aac41dc8f26fec51e59a8cdfbae42fb2b6eca95024dab894fbc3a2",
+  "url": "https://ngel.in/public/career/1/b6c8293702/34bc050c04.pdf",
+  "title": "Advertisement Mock Test Link",
+  "body": "in-ntpc-green",
+  "exam": "in-ntpc-green-recruitment",
+  "feed": "in-ntpc-green/career",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "71940adbfe1269af30fccfb1abd937c693cd0169c44b1d1a385c571cd1c07a9b",
+  "bytes": 60181,
+  "pages": 1,
+  "chars": 558,
+  "ocr": false,
+  "indic_share": 0.38,
+  "fetched": "2026-12-10T16:31:58+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "04/26)",
+ "dates": {
+  "exam_date": {
+   "date": "2026-11-30",
+   "evidence": "No. 04/26), scheduled on 30th November 2026 (Monday)",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "summary": {
+  "exam_date": "2026-11-30"
+ }
+}

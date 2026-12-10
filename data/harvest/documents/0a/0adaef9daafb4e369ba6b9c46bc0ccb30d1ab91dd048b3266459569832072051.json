@@ -1,0 +1,49 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "0adaef9daafb4e369ba6b9c46bc0ccb30d1ab91dd048b3266459569832072051",
+  "url": "https://nationallawuniversitydelhi.in/notification/AILET2027_IMPORTANT_INSTRUCTIONS_TO_CANDIDATES.pdf",
+  "title": "04-12-2026 AILET 2027 - Important Instructions to Candidates",
+  "body": "dl-nlud",
+  "exam": "dl-ailet",
+  "feed": "dl-nlud/home",
+  "published": "2026-12-04",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "9c8163301fa762f5860c468f34423c260dca541af9a73b55d35ef4bf303f4187",
+  "bytes": 93427,
+  "pages": 3,
+  "chars": 6467,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-10T16:31:56+05:30"
+ },
+ "kind": "admit_card",
+ "dates": {
+  "admit_card_from": {
+   "date": "2026-12-13",
+   "evidence": "1. The candidate must download the Admit Card (Hall Ticket) from their login account on the AILET portal and bring a colour printout of the Admit Card to the Te",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "1. The candidate must download the Admit Card (Hall Ticket) from their login account on the AILET portal and bring a colour printout of the Admit Card to the Te",
+   "key": "admit_card_from",
+   "date": "2026-12-13",
+   "page": 1
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 1
+  },
+  "negative_marking": {
+   "value": "One-fourth of the marks assigned for each wrong answer",
+   "page": 2
+  }
+ }
+}
