@@ -1,0 +1,27 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "521363c99341a3b8f6c8be0ec2f345d0b85ceccd03346795342f51511d1f3a2e",
+  "url": "https://hpbose.org/Admin/Upload/Notification%20of%20Provisional%20Date%20sheet%20for%20March%202027.pdf",
+  "title": "Notification - Provisional Datesheet of Matriculation and Plus Two Classes for March 2027 Examinations",
+  "body": "hp-hpbose",
+  "exam": "hp-hpbose-class-12",
+  "feed": "hp-hpbose/notifications",
+  "published": "2026-12-09",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "9f9ce68cadbffd494cfe87f1c1cd77d9fd9cfcbfe24b268fdd3d5c414cef5760",
+  "bytes": 592964,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-10T09:53:04+05:30"
+ },
+ "kind": "schedule",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "32b71840a97fdc2aa9450ac588de887b97898783a1b868591f16449a7ec27913",
+  "url": "https://meghealth.gov.in/news/2026-12-09-DHSMER-.52-USTM-MBBS-2026-8639-Advertisement for Second Stray Round Counselling 2026 for PIMC.pdf",
+  "title": "Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College & Hospital, Baridua, 9th Mile, Ri-Bhoi, Meghalaya",
+  "body": "ml-health",
+  "exam": "ml-health-admission-counselling",
+  "feed": "ml-health/home",
+  "published": "2026-12-09",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "c90cd998545586039c5b4957ece5ddc8587d1155ec9d8ccd7ae94fb0238bf912",
+  "bytes": 408488,
+  "pages": 4,
+  "chars": 8252,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-10T09:53:06+05:30"
+ },
+ "kind": "advertisement",
+ "vacancies": {
+  "total": 27,
+  "rows": [
+   {
+    "label": "Management",
+    "total": 27,
+    "page": 1
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 500,
+   "raw": "ApplicationofFees  ₹500/ - ",
+   "page": 4
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 3000,
+   "raw": "Counselling Fee  ₹3000/ , - ",
+   "page": 4
+  }
+ ],
+ "age": {
+  "limits": [
+   {
+    "min": 17,
+    "evidence": "The age of the candidates shall not be below 17 years on the 31st December of the years in which the admission shall be sought for",
+    "page": 2
+   }
+  ]
+ },
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "For Admission to 1st Year MBBS Eligibility Criteria for Determination of Merit/Rank In Qualifying Examination, candidate should have In NEET Examination Passed the12th standard or an equivalent examination with English as one of the languages and obtained a minimum of 50% of Marks in aggregate in…",
+    "page": 2
+   }
+  ]
+ },
+ "summary": {
+  "vacancies": 27,
+  "fee": {
+   "min": 500,
+   "max": 3000
+  },
+  "age": {
+   "min": 17
+  },
+  "education": [
+   "Graduate"
+  ]
+ }
+}
