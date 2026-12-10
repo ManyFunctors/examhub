@@ -1,0 +1,25 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "0a591baded6123e0a3bf98bb16cd4460818a4ef56d43681c7e73ba95c1f076b3",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32dbf21633f03afcf882eaf10e4b5caca/uploads/2026/12/20261210529789997.pdf",
+  "title": "Inter 2026",
+  "body": "uk-ubse",
+  "exam": "uk-ubse-class-12",
+  "feed": "uk-ubse/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "ae365cd2f0ea8ca2387218c1522b954e3f6213d3942e47ea7ee2014742189529",
+  "bytes": 1847988,
+  "pages": 3,
+  "chars": 5071,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-11T01:25:59+05:30"
+ },
+ "kind": "result",
+ "warnings": [
+  "text layer is Hindi in a legacy font and unreadable: 1 of 3 pages (from page 1); an English edition of the notice is needed to read it"
+ ]
+}

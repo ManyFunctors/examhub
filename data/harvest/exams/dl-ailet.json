@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "exam": "dl-ailet",
+ "name": "All India Law Entrance Test",
+ "body": "dl-nlud",
+ "purpose": "admission",
+ "cycle": "2027",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "admit_card_from": {
+    "date": "2026-12-13",
+    "source": {
+     "notice": "0adaef9daafb4e369ba6b9c46bc0ccb30d1ab91dd048b3266459569832072051",
+     "url": "https://nationallawuniversitydelhi.in/notification/AILET2027_IMPORTANT_INSTRUCTIONS_TO_CANDIDATES.pdf",
+     "title": "04-12-2026 AILET 2027 - Important Instructions to Candidates",
+     "kind": "admit_card",
+     "page": 1
+    }
+   }
+  }
+ },
+ "gaps": [
+  "apply",
+  "exam_date",
+  "fee",
+  "eligibility",
+  "exam_pattern"
+ ],
+ "older_documents": 0
+}

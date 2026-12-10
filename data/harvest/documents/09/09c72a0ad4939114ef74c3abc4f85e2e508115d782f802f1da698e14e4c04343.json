@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "09c72a0ad4939114ef74c3abc4f85e2e508115d782f802f1da698e14e4c04343",
+  "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261210557101553.pdf",
+  "title": "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027",
+  "body": "in-nta",
+  "exam": "in-aissee",
+  "feed": "in-nta/aissee",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "acea90c1513697d68d13e3ba1361dd719d763f4d52839e0806303738748ad468",
+  "bytes": 901718,
+  "pages": 2,
+  "chars": 2,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-11T01:25:55+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
