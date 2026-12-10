@@ -298,13 +298,13 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://nationallawuniversitydelhi.in/notification/AILET2027_IMPORTANT_INSTRUCTIONS_TO_CANDIDATES.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261209082056/https://nationallawuniversitydelhi.in/notification/AILET2027_IMPORTANT_INSTRUCTIONS_TO_CANDIDATES.pdf'
   document_title     = '04-12-2026 AILET 2027 - Important Instructions to Candidates'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-12-08T12:36:27+05:30
-provenance_last_checked = 2026-12-09T10:45:31+05:30
+provenance_last_checked = 2026-12-10T14:42:28+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].stage_mode'

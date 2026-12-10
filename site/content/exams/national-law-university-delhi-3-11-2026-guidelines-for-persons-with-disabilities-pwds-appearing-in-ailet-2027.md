@@ -300,7 +300,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Written_Examination_for_Persons_with_Benchmark_Disabilities_2027.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261209082126/https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Written_Examination_for_Persons_with_Benchmark_Disabilities_2027.pdf'
   document_title     = '3-11-2026 Guidelines for Persons with Disabilities (PwDs) Appearing in AILET 2027'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
