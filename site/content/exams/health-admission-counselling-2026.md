@@ -298,6 +298,14 @@ link_apply         = 'unknown'
   [[links.documents]]
   document_type      = 'notification'
   document_stage     = 'all'
+  document_published = 2026-12-09
+  document_title     = 'Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College &…'
+  document_url       = 'https://meghealth.gov.in/news/2026-12-09-DHSMER-.52-USTM-MBBS-2026-8639-Advertisement for Second Stray Round Counselling 2026 for PIMC.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
   document_published = 2026-11-18
   document_title     = 'Advertisement for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya…'
   document_url       = 'https://meghealth.gov.in/news/2026-11-18-DHSMER-215-USTM-BAMS-2026-8178-Advertisement for Admission to 1st Year BAMS.pdf'
@@ -318,14 +326,6 @@ link_apply         = 'unknown'
   document_title     = 'Advertisement for Admission for 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya…'
   document_url       = 'https://meghealth.gov.in/news/2026-10-08-DHSMER-215-USTM-BAMS-2026-6916-Advertisement for the admission of BAMS.pdf'
   document_archive   = 'http://web.archive.org/web/20261013032933/https://www.meghealth.gov.in/news/2026-10-08-DHSMER-215-USTM-BAMS-2026-6916-Advertisement%20for%20the%20admission%20of%20BAMS.pdf'
-
-  [[links.documents]]
-  document_type      = 'notification'
-  document_stage     = 'all'
-  document_published = 2026-10-01
-  document_title     = 'Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College &…'
-  document_url       = 'https://meghealth.gov.in/news/2026-10-01-DHSMER-152-USTM-MBBS-2026-6689-Advertisement-3rdRound-Counselling-MBBS-PIMC.pdf'
-  document_archive   = 'http://web.archive.org/web/20261013032730/https://www.meghealth.gov.in/news/2026-10-01-DHSMER-152-USTM-MBBS-2026-6689-Advertisement-3rdRound-Counselling-MBBS-PIMC.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -370,7 +370,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-11-05T06:49:12+05:30
-provenance_last_checked = 2026-12-04T16:05:52+05:30
+provenance_last_checked = 2026-12-10T14:51:31+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'
