@@ -301,7 +301,7 @@ link_apply         = 'unknown'
   document_published = 2026-12-09
   document_title     = 'Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College &…'
   document_url       = 'https://meghealth.gov.in/news/2026-12-09-DHSMER-.52-USTM-MBBS-2026-8639-Advertisement for Second Stray Round Counselling 2026 for PIMC.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261210121220/https://meghealth.gov.in/news/2026-12-09-DHSMER-.52-USTM-MBBS-2026-8639-Advertisement%20for%20Second%20Stray%20Round%20Counselling%202026%20for%20PIMC.pdf'
 
   [[links.documents]]
   document_type      = 'notification'

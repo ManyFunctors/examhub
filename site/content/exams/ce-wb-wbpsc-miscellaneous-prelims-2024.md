@@ -312,6 +312,7 @@ link_apply         = 'https://psc.wb.gov.in/'
   document_published = 'unknown'
   document_url       = 'https://psc.wb.gov.in/Download?param1=An_20260903195017_Imp_Announcement_Admitcard_MSRE_2024.pdf&param2=advertisement'
   document_archive   = 'not_archived'
+  document_title     = 'IMPORTANT ANNOUNCEMENT REGARDING DOWNLOAD THE ADMIT CARD FOR THE POST OF MISCELLANEOUS SERVICES RECRUITMENT…'
 
   [[links.documents]]
   document_type      = 'other'
@@ -323,7 +324,7 @@ link_apply         = 'https://psc.wb.gov.in/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:47+05:30
+provenance_last_checked = 2026-12-11T16:42:33+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

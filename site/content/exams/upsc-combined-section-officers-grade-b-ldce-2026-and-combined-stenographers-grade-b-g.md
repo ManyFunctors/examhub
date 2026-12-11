@@ -292,15 +292,9 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'unknown'
+link_official_page = 'https://www.upsc.gov.in/active-examinations/combined-section-officers-grade-b-ldce-2026-and-combined-stenographers-grade-b-grade-i-ldce-2022-2023-and-2024/'
 link_apply         = 'unknown'
-
-  [[links.documents]]
-  document_type      = 'notification'
-  document_stage     = 'all'
-  document_published = 'unknown'
-  document_url       = 'https://www.upsc.gov.in/active-examinations/combined-section-officers-grade-b-ldce-2026-and-combined-stenographers-grade-b-grade-i-ldce-2022-2023-and-2024/'
-  document_archive   = 'not_archived'
+documents          = []
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
