@@ -328,7 +328,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://www.ibps.in/index.php/specialist-officers-xvi/'
+link_official_page = 'https://www.ibps.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
@@ -343,13 +343,14 @@ link_apply         = 'unknown'
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://www.ibps.in/'
-  document_archive   = 'http://web.archive.org/web/20261004100528/https://www.ibps.in/'
+  document_url       = 'https://www.ibps.in/index.php/specialist-officers-xvi/'
+  document_archive   = 'http://web.archive.org/web/20260718082648/https://www.ibps.in/index.php/specialist-officers-xvi/'
+  document_title     = '22 Oct 26 Online Main Exam Call Letter for CRP-SPL-XVI'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-06T07:40:56+05:30
+provenance_last_checked = 2026-12-11T16:42:33+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

@@ -307,7 +307,7 @@ link_apply         = 'https://portal-psc.ap.gov.in/LoginApplication'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://applications-psc.ap.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261010122152/https://applications-psc.ap.gov.in/'
   document_title     = '(Published on 30/10/2025)'
 
   [[links.documents]]

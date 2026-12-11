@@ -303,7 +303,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://cets.apsche.ap.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20240113014849/https://cets.apsche.ap.gov.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
