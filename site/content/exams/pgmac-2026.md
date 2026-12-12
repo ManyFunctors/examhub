@@ -31,8 +31,8 @@ body_role = 'conducts'
 
 # ═══ posts and vacancies ═════════════════════════════════════════════
 [posts]
-vacancies_total            = 'unknown'
-vacancies_status           = 'unknown'
+vacancies_total            = 238
+vacancies_status           = 'confirmed'
 posts_per_candidate        = 'unknown'
 posts_waiting_list_percent = 'unknown'
 posts_join_in_batches      = 'unknown'
@@ -314,6 +314,14 @@ link_apply         = 'unknown'
   document_title     = 'PGMAC'
 
   [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://bceceboard.bihar.gov.in/pdf_Seat/UGAAC26_SM_R6.pdf'
+  document_archive   = 'not_archived'
+  document_title     = 'Seat Matrix of UGMAC[AYUSH]-2026 Stray Vacancy Round-III'
+
+  [[links.documents]]
   document_type      = 'corrigendum'
   document_stage     = 'all'
   document_published = 2026-10-02
@@ -348,7 +356,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-10-22T14:56:20+05:30
-provenance_last_checked = 2026-12-06T07:41:01+05:30
+provenance_last_checked = 2026-12-12T16:53:26+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'
@@ -369,5 +377,12 @@ provenance_last_checked = 2026-12-06T07:41:01+05:30
   evidence_document = 'https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf'
   evidence_page     = 1
   evidence_words    = 'exam date 2026-12-02'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'posts.vacancies_total'
+  evidence_document = 'https://bceceboard.bihar.gov.in/pdf_Seat/UGAAC26_SM_R6.pdf'
+  evidence_page     = 0
+  evidence_words    = ''
   evidence_method   = 'rule'
 +++

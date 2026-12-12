@@ -308,7 +308,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-12-07T07:49:30+05:30
-provenance_last_checked = 2026-12-11T16:42:35+05:30
+provenance_last_checked = 2026-12-12T16:53:26+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.to'
