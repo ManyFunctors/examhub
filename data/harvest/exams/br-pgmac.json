@@ -5,551 +5,460 @@
  "body": "br-bceceb",
  "purpose": "admission",
  "cycle": "2026",
- "documents": 45,
- "documents_in_cycle": 45,
+ "documents": 46,
+ "documents_in_cycle": 46,
  "fields": {
   "vacancies": {
    "value": {
-    "total": 94,
+    "total": 238,
     "by_category": {
-     "Unreserved": 77,
-     "SC": 6,
+     "Unreserved": 237,
+     "SC": 1,
      "ST": 0,
-     "EWS": 2,
-     "br:EBC": 5,
-     "br:BC": 3
+     "EWS": 0,
+     "br:EBC": 0,
+     "br:BC": 0
     },
     "rows": [
      {
-      "label": "PMCPATNA . . . / MBBS . . . .",
+      "label": "GOVT RBTSHOMOEOPATHICMEDICALCOLLEGE MUZAFFARPUR . . . . , / BHMS . . . . / OpenSeats",
       "total": 0,
       "by_category": {
        "Unreserved": 0,
-       "EWS": 0,
        "SC": 0,
        "ST": 0,
        "br:BC": 0,
-       "br:EBC": 0
+       "br:EBC": 0,
+       "EWS": 0
       },
       "page": 1
      },
      {
-      "label": "NMC PATNA . . . / MBBS . . . .",
-      "total": 2,
-      "by_category": {
-       "Unreserved": 1,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 1
-      },
-      "page": 1
-     },
-     {
-      "label": "JLNMC BHAGALPUR . . . . . / MBBS . . . .",
-      "total": 2,
-      "by_category": {
-       "Unreserved": 1,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 1,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "ESICMC&H BIHTA PATNA , , / MBBS . . . .",
-      "total": 1,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 1,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "IGIMS PATNA . .. . . / MBBS . . . .",
+      "label": "GOVT RBTSHOMOEOPATHICMEDICALCOLLEGE MUZAFFARPUR . . . . , / BHMS . . . . / FemaleSeats",
       "total": 0,
       "by_category": {
        "Unreserved": 0,
-       "EWS": 0,
        "SC": 0,
        "ST": 0,
        "br:BC": 0,
-       "br:EBC": 0
+       "br:EBC": 0,
+       "EWS": 0
       },
       "page": 1
      },
      {
-      "label": "JKTMC&H MADHEPURA . . . . . . / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "ANMMC GAYA . . . . . / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "BMIMSPAWAPURI NALANDA . .. . , , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "DMCLAHERIASARAI . . . / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "GMC PURNEA . . . / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "GMC BETTIAH . . ., / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "ShriRamJankiMedicalCollegeandHospital Samastipur , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "SKMC MUZAFFARPUR . . . . / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "GovernmentMedicalCollegeChapra Saran , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "HIMALAYAMEDICALCOLLEGE&HOSPITAL PALIGANJ PATNA , , / MBBS . . . .",
+      "label": "GOVTTIBBICOLLEGE PATNA . , / BUMS . . . . / OpenSeats",
       "total": 1,
       "by_category": {
        "Unreserved": 1,
-       "EWS": 0,
        "SC": 0,
        "ST": 0,
        "br:BC": 0,
-       "br:EBC": 0
+       "br:EBC": 0,
+       "EWS": 0
       },
       "page": 1
      },
      {
-      "label": "MahabodhiMedicalCollegeandHospital Naknupa Sherghati GAYAJI , , , / MBBS . . . .",
-      "total": 13,
-      "by_category": {
-       "Unreserved": 13,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "MAMTAMEDICALCOLLEGEANDHOSPITALCHINTAMANPUR , , DURUNDHA SIWAN , / MBBS . . . .",
-      "total": 13,
-      "by_category": {
-       "Unreserved": 13,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 1
-     },
-     {
-      "label": "VIRAATRAMAYANINSTITUTEOFMEDICALSCIENCESKOYLABELWA PS , , CHAKIA EASTCHAMPARAN , / MBBS . . . .",
-      "total": 24,
-      "by_category": {
-       "Unreserved": 24,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "RDJMMEDICALCOLLEGE&HOSPITAL TURKI MUZAFFARPUR , , / MBBS . . . .",
+      "label": "GOVTTIBBICOLLEGE PATNA . , / BUMS . . . . / FemaleSeats",
       "total": 1,
       "by_category": {
-       "Unreserved": 1,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "BUDDHAHOSPITALANDRESEARCHINSTITUTE GAYA DOBHIROAD NH , - , - 22 KHARANTIMORE GAYA 823004 , , - / MBBS . . . .",
-      "total": 12,
-      "by_category": {
-       "Unreserved": 12,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "SHYAMLALCHANDRASHEKHARMEDICALCOLLEGE KHAGARIA , / MBBS . . . .",
-      "total": 1,
-      "by_category": {
-       "Unreserved": 1,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "KKMEDICALCOLLEGEANDHOSPITAL LODIPUR CHHABILAPUR , , , RAJGIR NALANDA , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
        "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "KMC KATIHAR . . . / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "KURMASANSKRITIMEDICALCOLLEGEANDHOSPITALKURMA JEHANABAD / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "LORDBUDHAKOSHIMEDICALCOLLEGE&HOSPITAL SAHARSA , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "MADHUBANIMEDICALCOLLEGE MADHUBANI , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "MGMMC&LSKHOS KISHANGANJ , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "NMC&H SASARAM . . . , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "NETAJISUBHASMEDICALCOLLEGE&HOSPITAL / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "SHRINARAYANMEDICALINSTITUTE&HOSPITAL SAHARSA , / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "SHRINIVAS(G)EDUCATIONAL&RESEARCHINSTITUTEOFMEDICAL SCIENCES CHAPRA GARKHAHIGHWAY SARAN 841311 , - , - / MBBS . . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "PDC Patna . . , / BDS . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "BUDDHAINST OFDENTALSCIENCE&HOSPITAL . / BDS . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "MITHILAMINORITYDENTALCOLLEGE&HOSPITAL / BDS . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 2
-     },
-     {
-      "label": "SARJUGDENTALCOLLEGE&HOSPITALLAHERIASARAI / BDS . . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 3
-     },
-     {
-      "label": "COLLEGEOFFISHERIES KISHANGANJ , / BFSc . . .",
-      "total": 19,
-      "by_category": {
-       "Unreserved": 9,
-       "EWS": 1,
-       "SC": 5,
-       "ST": 0,
-       "br:BC": 1,
-       "br:EBC": 2
-      },
-      "page": 3
-     },
-     {
-      "label": "COLLEGEOFFISHERIES KISHANGANJ , / BFSc(Self . . . Finance)",
-      "total": 3,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 1,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 2
-      },
-      "page": 3
-     },
-     {
-      "label": "BVC (SELFFINANCE)PATNA . . . / BVSc & . . . AH . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 3
-     },
-     {
-      "label": "BVC PATNA . . . / BVSc & . . . AH . .",
-      "total": 0,
-      "by_category": {
-       "Unreserved": 0,
-       "EWS": 0,
-       "SC": 0,
-       "ST": 0,
-       "br:BC": 0,
-       "br:EBC": 0
-      },
-      "page": 3
-     },
-     {
-      "label": "COVASKISHANGAJ / BVSc & . . . AH . .",
-      "total": 2,
-      "by_category": {
-       "Unreserved": 1,
-       "EWS": 0,
        "SC": 1,
        "ST": 0,
        "br:BC": 0,
-       "br:EBC": 0
+       "br:EBC": 0,
+       "EWS": 0
       },
-      "page": 3
+      "page": 1
+     },
+     {
+      "label": "RAC BEGUSARAI . . . / BAMS . . . . / OpenSeats",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "RAC BEGUSARAI . . . / BAMS . . . . / FemaleSeats",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "RAC PATNA . . . / BAMS . . . . / OpenSeats",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "RAC PATNA . . . / BAMS . . . . / FemaleSeats",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "GOVERNMENTTOTAL",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 1,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "ACHARYADHRUBASHAAYURVEDAMEDICALCOLLEGE HOSPITAL AND , RESEARCHCENTER SITAMARHI , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "DAYANANDAYURVEDICMEDICALCOLLEGEANDHOSPITAL SIWAN , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "HIMALAYAAYURVEDICMEDICALCOLLEGEANDHOSPITAL CHIKSI PALIGANJ , , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "JPINSTITUTEOFAYURVEDAMEDICALSCIENCE SARAIMANER PATNA . . , , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "DR PRAKASHCHANDRAAYURVEDMEDICALCOLLEGE&HOSPITAL BELA . , , NAUBATPUR PATNA , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "NITISHWARAYURVEDMEDICALCOLLEGE&HOSPITAL MUZAFFARPUR , / BAMS . . . . / OpenSeats / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "SRIMOTISINGHJAGESHWARIAYURVEDCOLLEGE&HOSPITAL CHAPRA , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "SWAMIRAGHWENDRACHARYATRIDANDIAYURVEDAMHAVIDYALAYAAND CHIKITSALAYAKARJARASTATION GAYA , , / BAMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "PrivateBAMSTOTAL",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "DR HALIMHOMOEOMEDICALCOLLEGEANDHOSPITALLAHERIASARAI . , DARBHANGA / BHMS . . . . / OpenSeats / -",
+      "total": 14,
+      "by_category": {
+       "Unreserved": 14,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 1
+     },
+     {
+      "label": "DR RB SINGHGAYAHOMOEOPATHICMEDICALCOLLEGEANDHOSPITAL . . . AMWAN GAYA , / BHMS . . . . / OpenSeats / -",
+      "total": 27,
+      "by_category": {
+       "Unreserved": 27,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "DR YADUBIRSINHAHOMOEOPATHICMEDICALCOLLEGEANDHOSPITAL . DARBHANGA / BHMS . . . . / OpenSeats / -",
+      "total": 24,
+      "by_category": {
+       "Unreserved": 24,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "GDMEMORIALHOMOEOPATHICMEDICALCOLLEGE&HOSPITALEAST RAMKRISHNANAGAR NEARNEWBYPASSKANKARBAGH PATNA 800027) , , - / BHMS . . . . / OpenSeats / -",
+      "total": 38,
+      "by_category": {
+       "Unreserved": 38,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "KENTHOMOEOPATHICMEDICALCOLLEGE&HOSPITAL HAJIPUR VAISHALI , , / BHMS . . . . / OpenSeats / -",
+      "total": 31,
+      "by_category": {
+       "Unreserved": 31,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "MAHARSHIMENHIHOMOEOMEDICALCOLLEGEANDHOSPITALKATIHAR / BHMS . . . . / OpenSeats / -",
+      "total": 25,
+      "by_category": {
+       "Unreserved": 25,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "MANGLAKAMLAHOMOEOPATHICMEDICALCOLLEGEANDHOSPITALSRI NAGAR SIWAN , / BHMS . . . . / OpenSeats / -",
+      "total": 29,
+      "by_category": {
+       "Unreserved": 29,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "PATNAHOMOEOPATHICMEDICALCOLLEGE&HOSPITAL PATNA , / BHMS . . . . / OpenSeats / -",
+      "total": 21,
+      "by_category": {
+       "Unreserved": 21,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "RDKEDIAHOMOEOPATHICMEDICALCOLLEGEANDHOSPITAL MOTIHARI . . , / BHMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "PrivateBHMSTOTAL",
+      "total": 209,
+      "by_category": {
+       "Unreserved": 209,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "NEZAMIAUNANIMEDICALCOLLEGE&HOSPITAL GAYA , / BUMS . . . . / OpenSeats / -",
+      "total": 13,
+      "by_category": {
+       "Unreserved": 13,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "ZULFEQUARHAIDERUNANIMEDICALCOLLEGEANDHOSPITAL SIWAN , / BUMS . . . . / OpenSeats / -",
+      "total": 13,
+      "by_category": {
+       "Unreserved": 13,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "SALFIAUNANIMEDICALCOLLEGE&HOSPITALLAHARIYASARAI DARBHANGA , / BUMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "SUFIAUNANIMEDICALCOLLEGEHOSPITALANDRESEARCHCENTRE , BARACHAKIA EASTCHAMPARAN , / BUMS . . . . / OpenSeats / -",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "PrivateBUMSTOTAL",
+      "total": 26,
+      "by_category": {
+       "Unreserved": 26,
+       "SC": 0,
+       "ST": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "EWS": 0
+      },
+      "page": 2
      }
     ],
     "from": "table"
    },
    "source": {
-    "notice": "51fd957b34f8bbcabfa4e15c4b269a4b9d4ea986c0ccdea44f7e06c47a02ed65",
-    "url": "https://bceceboard.bihar.gov.in/pdf_Seat/UGMAC26_SM_R6.pdf",
-    "title": "Seat Matrix of UGMAC-2026 Special Stray Vacancy Round-2",
+    "notice": "054d78020e40489432c6bd68f90b7e1602b7c702d212356c95edc138c5c0ecf4",
+    "url": "https://bceceboard.bihar.gov.in/pdf_Seat/UGAAC26_SM_R6.pdf",
+    "title": "Seat Matrix of UGMAC[AYUSH]-2026 Stray Vacancy Round-III",
     "kind": "advertisement"
    },
-   "alternatives": 10
+   "alternatives": 11
   },
   "fee": {
    "value": [
