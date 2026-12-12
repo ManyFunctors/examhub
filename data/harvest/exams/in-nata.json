@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "exam": "in-nata",
+ "name": "National Aptitude Test in Architecture",
+ "body": "in-coa",
+ "purpose": "admission",
+ "cycle": "2026",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2026-04-04",
+    "source": {
+     "notice": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+     "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+     "title": "Nata Brochure 2026",
+     "kind": "brochure",
+     "page": 6
+    }
+   },
+   "registration_deadline": {
+    "date": "2026-06-13",
+    "source": {
+     "notice": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+     "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+     "title": "Nata Brochure 2026",
+     "kind": "brochure",
+     "page": 13
+    }
+   },
+   "registration_open": {
+    "date": "2026-04-04",
+    "source": {
+     "notice": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+     "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+     "title": "Nata Brochure 2026",
+     "kind": "brochure",
+     "page": 13
+    }
+   }
+  },
+  "apply": {
+   "value": {
+    "from": "2026-04-04",
+    "until": "2026-06-13"
+   },
+   "source": {
+    "notice": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+    "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+    "title": "Nata Brochure 2026",
+    "kind": "brochure",
+    "page": 13
+   }
+  },
+  "exam_date": {
+   "value": "2026-04-04",
+   "source": {
+    "notice": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+    "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+    "title": "Nata Brochure 2026",
+    "kind": "brochure",
+    "page": 6
+   }
+  },
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Diploma / ITI",
+     "Class 12",
+     "Class 10"
+    ],
+    "clauses": [
+     {
+      "text": "Details of education - Class X or equivalent 13 Education Qualification --- Fixed --- Class 10th or equivalent 14 Pass Status --- Fixed --- Passed 15 Course/ Stream name --- Fixed --- High School 16 Board ---Select--- Select from drop down list 23 23",
+      "page": 23
+     },
+     {
+      "text": "Details of education - Post X 24 Education Qualification ---Select---- Class 12th or equivalent 25 Pass Status --- Select --- Passed / Appearing 26 Course/ Stream name --- Select --- 10+2 /10+3 Diploma 27 Board/ University Name ---Select--- Select from drop down list 28 Year of passing…",
+      "page": 24
+     }
+    ]
+   },
+   "source": {
+    "notice": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+    "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+    "title": "Nata Brochure 2026",
+    "kind": "brochure"
+   }
+  }
+ },
+ "gaps": [
+  "fee",
+  "exam_pattern"
+ ],
+ "older_documents": 0
+}

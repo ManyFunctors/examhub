@@ -1,0 +1,87 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "5f33146b7c66afc39bab79579b7ca868b587cedcef28cf1592fe33f4479169b8",
+  "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+  "title": "Nata Brochure 2026",
+  "body": "in-coa",
+  "exam": "in-nata",
+  "feed": "in-coa/nata",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "23a6c7a83793d82c01b6fe82b1b7bdeec1cc8729343e4202763548f92d448c9a",
+  "bytes": 5320128,
+  "pages": 33,
+  "chars": 46286,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-12T23:32:07+05:30"
+ },
+ "kind": "brochure",
+ "dates": {
+  "exam_date": {
+   "date": "2026-04-04",
+   "evidence": "In order to provide opportunities to a large number of aspirants to join Architecture Programme, the Council will be conducting NATA-2026 Aptitude Test for admissions into approved Architectural Institutions for the academic session 2026-20",
+   "page": 6,
+   "from": "text"
+  },
+  "registration_open": {
+   "date": "2026-04-04",
+   "evidence": "APPLICATION PROCEDURE The NATA 2026 shall be held on designated Fridays and Saturdays starting from April 4, 2026 to June 13, 2026 in one session on Fridays (Afternoon) and two sessions on Saturdays, in the notified cities at the allotted C",
+   "page": 13,
+   "from": "text"
+  },
+  "registration_deadline": {
+   "date": "2026-06-13",
+   "evidence": "APPLICATION PROCEDURE The NATA 2026 shall be held on designated Fridays and Saturdays starting from April 4, 2026 to June 13, 2026 in one session on Fridays (Afternoon) and two sessions on Saturdays, in the notified cities at the allotted C",
+   "page": 13,
+   "from": "text"
+  }
+ },
+ "eligibility": {
+  "education_levels": [
+   "Diploma / ITI",
+   "Class 12",
+   "Class 10"
+  ],
+  "clauses": [
+   {
+    "text": "Details of education - Class X or equivalent 13 Education Qualification --- Fixed --- Class 10th or equivalent 14 Pass Status --- Fixed --- Passed 15 Course/ Stream name --- Fixed --- High School 16 Board ---Select--- Select from drop down list 23 23",
+    "page": 23
+   },
+   {
+    "text": "Details of education - Post X 24 Education Qualification ---Select---- Class 12th or equivalent 25 Pass Status --- Select --- Passed / Appearing 26 Course/ Stream name --- Select --- 10+2 /10+3 Diploma 27 Board/ University Name ---Select--- Select from drop down list 28 Year of passing…",
+    "page": 24
+   }
+  ]
+ },
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 19
+  }
+ },
+ "links": {
+  "other": [
+   "https://canva.link/fkuly8zko9lr8xd",
+   "http://www.nata.in/",
+   "https://help.nata-app.org/",
+   "https://www.coa.gov.in",
+   "https://www.nata.in",
+   "https://helpdesk.nata-app.org"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "from": "2026-04-04",
+   "until": "2026-06-13"
+  },
+  "exam_date": "2026-04-04",
+  "education": [
+   "Diploma / ITI",
+   "Class 12",
+   "Class 10"
+  ]
+ }
+}

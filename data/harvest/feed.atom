@@ -2,7 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-12T18:10:51+05:30</updated>
+  <updated>2026-12-12T23:31:08+05:30</updated>
+  <entry>
+    <id>urn:sha256:d97f8cab4c35aae7b6c2ba2e10166ceffe11c0262f09d91509b4714cb05724cd</id>
+    <title>12 Dec 26 Interview Call Letter for CRP-SPL-XVI</title>
+    <link href="http://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50"/>
+    <updated>2026-12-12T23:31:08+05:30</updated>
+    <category term="in-ibps-so"/>
+    <summary>in-ibps-so · admit_card</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:c0f7d74197c2484a3a020a8cf336dcaed8bcb9cec7791e41fe9ba7153695b638</id>
+    <title>Seat Allotment Result of PGMAC[AYUSH]-2026 Round-3</title>
+    <link href="https://bceceboard.bihar.gov.in/pdf_Result/PGAAC26_ALT_R3.pdf"/>
+    <updated>2026-12-12T23:31:08+05:30</updated>
+    <category term="br-pgmac"/>
+    <summary>br-pgmac · counselling · br-pgmac/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:7bece1afb55955bec997a9da8fb887bddd736e1be19f76240422553a51d25e27</id>
+    <title>Notification CSRE 2026 (Answer keys) Dec 12, 2026</title>
+    <link href="https://nssb.nagaland.gov.in/notification-csre-2026-answer-keys/"/>
+    <updated>2026-12-12T23:31:08+05:30</updated>
+    <category term="nl-nssb-recruitment"/>
+    <summary>nl-nssb-recruitment · answer_key · nl-nssb-recruitment/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:77ef71cb74b58dc0b75cfe7893e20e2947ad634c558945ef4c77f35e80b59c44</id>
+    <title>12/12/2026 UPPSC PCS Exam Get Details</title>
+    <link href="https://www.freejobalert.com/articles/uppsc-pcs-prelims-answer-key-2026-3090059"/>
+    <updated>2026-12-12T23:31:08+05:30</updated>
+    <category term="up-uppsc-pcs"/>
+    <summary>up-uppsc-pcs · answer_key · up-uppsc-pcs/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:7252a62b7c6db5bb3c86b2f43ac2eadb946e92e18665d648087b14d625350e5a</id>
+    <title>Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)</title>
+    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer key_09122026.pdf"/>
+    <updated>2026-12-12T23:31:08+05:30</updated>
+    <category term="in-ssc-je"/>
+    <summary>in-ssc-je · answer_key · in-ssc-je/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ffe00c6e9dc7ccd5cce8d731371d9c6ad5d2b65eb463ed25e9f01d8e399acc20</id>
     <title>12/12/2026 AIIMS Kalyani MTS, Laboratory Technician and More – 3 Posts 12TH, B.Sc, M.Sc, DMLT, MLT AIIMSK/MICRO/VRDL/E 1250 20-12-2026 Get Details</title>
@@ -382,7 +422,7 @@
   <entry>
     <id>urn:sha256:8e182eda384b8f4dec57d199d1ce1d4d34714d57cdbd63ae635a26dda30be5dc</id>
     <title>Notice dated 11/12/2026 (Document Verification (UR-Divyang)) PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIyfDE3OTcwNzkyMTI%3D.afd5af00b408855b048e9ceabacdf8c6a908321c44299dc62d8e06975c9d77b9"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIyfDE3OTcxMDE5NTY%3D.9fea61446781a19e49eb26fd1c151294e1aadc44a874d210a1fdfd7897f89f53"/>
     <updated>2026-12-11T17:45:49+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · schedule · cg-hc-staff/2026</summary>
@@ -998,7 +1038,7 @@
   <entry>
     <id>urn:sha256:7e38c739405699725068f4710c7f5078efb955ac9a08dca01fa4dbcab4d699a0</id>
     <title>Appointment Order (dated 10.12.2026) PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIxfDE3OTcwNzkyMTI%3D.1b42e48d6439b2ce7cfd3debcb2f782b162e2d3a6315e5f669486b023dedcaf7"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIxfDE3OTcxMDE5NTY%3D.d4167091669f32e95045bfe6c7c04a74166addcf2f6ceea836670397a7be1d00"/>
     <updated>2026-12-10T16:49:17+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · notification · cg-hc-staff/2026</summary>
@@ -1581,7 +1621,7 @@
   </entry>
   <entry>
     <id>urn:sha256:a8d31c7198ff029c86eb6f0e80bdaf80aaa5b498ad14a2a737bb0c7b800f5a5c</id>
-    <title>1 Notice regarding Answer Key Challenge for Non-Ministerial [Technical] Examination - 2026 08-12-2026 Download</title>
+    <title>Notice regarding Answer Key Challenge for Non-Ministerial [Technical] Examination - 2026</title>
     <link href="https://apssb.nic.in/upload/files/RECINS001/NMTE_26_notice_regarding_answer_key_20261208_131814.pdf"/>
     <updated>2026-12-08T21:16:25+05:30</updated>
     <category term="ar-apssb-recruitment"/>
@@ -2221,7 +2261,7 @@
   </entry>
   <entry>
     <id>urn:sha256:5161652849075b4795ee9a3937a4b056f18efb906c80499b00309cd51bfc8efe</id>
-    <title>2 Notice for downloading of Admit Cards for Combined Secondary Level Examination - 2026 07-12-2026 Download</title>
+    <title>Notice for downloading of Admit Cards for Combined Secondary Level Examination - 2026</title>
     <link href="https://apssb.nic.in/upload/files/RECINS001/admit_card_notice_20261207_135813.pdf"/>
     <updated>2026-12-07T20:41:43+05:30</updated>
     <category term="ar-apssb-recruitment"/>
@@ -2362,45 +2402,5 @@
     <updated>2026-12-07T11:50:52+05:30</updated>
     <category term="in-sail-recruitment"/>
     <summary>in-sail-recruitment · admit_card · in-sail-recruitment/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:048d994d44ac6dd2a59df28d64e6ad4b23e4c604739621b02d03b2069af1d1bc</id>
-    <title>Download Admit Card for SNAP Test 1 &amp; 2</title>
-    <link href="https://snap2026.ishinfosys.com/SYMExamAdmit-CD2026/"/>
-    <updated>2026-12-07T11:50:52+05:30</updated>
-    <category term="in-snap"/>
-    <summary>in-snap · admit_card</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:ebd3216b042d562d92c064f51a752d57ff34ea66ffd610167335519d8f09dcef</id>
-    <title>Press release: Do’s and Don’ts for candidates for CTET Dec., 2026</title>
-    <link href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf"/>
-    <updated>2026-12-06T22:24:51+05:30</updated>
-    <category term="in-ctet"/>
-    <summary>in-ctet · press_release · in-ctet/2026-dec</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:92ce32aaadb1623fd61c7eea1155b9b8e5d933a116d8d40fb435ae0443fc0547</id>
-    <title>Notification for Ph.D. Admission (Exempted Category &amp; Executive) 2026-27</title>
-    <link href="https://jmicoe.in/uploads/Notifications/20261205103011669_b13a3068_PhD_Admission_2026_27_for_exempted_category_and_executive.pdf"/>
-    <updated>2026-12-06T06:00:02+05:30</updated>
-    <category term="dl-jmi-entrance"/>
-    <summary>dl-jmi-entrance · notification · dl-jmi-entrance/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:6877e793b71dae5cb534da215b990118431a11a50e43f895ccbeff8eadf94cf7</id>
-    <title>07/12/2026 IOCL Visiting Consultant Doctor – 1 Posts MBBS, MS/MD – 21-12-2026 Get Details</title>
-    <link href="https://www.freejobalert.com/articles/iocl-visiting-consultant-doctor-recruitment-2026-3088154"/>
-    <updated>2026-12-06T06:00:02+05:30</updated>
-    <category term="in-iocl-recruitment"/>
-    <summary>in-iocl-recruitment · notification · in-iocl-recruitment/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:ff2509fbb2cba18c08d5ef1ceff8150c576a49a405b24bda6bd09047519cdd88</id>
-    <title>Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Assistant Section Officer/ Assistant Grade Limited Departmental Competitive Examination, 2022, 2023 and 2024 held on 15.06.2025</title>
-    <link href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/ASO_03072025.pdf"/>
-    <updated>2026-12-06T00:04:36+05:30</updated>
-    <category term="in-ssc-ldce"/>
-    <summary>in-ssc-ldce · answer_key · in-ssc-ldce/2024</summary>
   </entry>
 </feed>
