@@ -13,14 +13,23 @@
   "sha256": "acea90c1513697d68d13e3ba1361dd719d763f4d52839e0806303738748ad468",
   "bytes": 901718,
   "pages": 2,
-  "chars": 2,
+  "chars": 1744,
   "ocr": true,
-  "indic_share": 0.0,
-  "fetched": "2026-12-11T01:25:55+05:30"
+  "ocr_engine": "pytesseract",
+  "indic_share": 0.09,
+  "fetched": "2026-12-13T15:57:58+05:30"
  },
  "kind": "notice",
+ "links": {
+  "apply": [
+   "https://exams.nta.nic.in/sainik-school-society/"
+  ],
+  "other": [
+   "https://www.nta.ac.in"
+  ]
+ },
  "warnings": [
-  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "page 1: OCR failed (no result after 300s)",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }
