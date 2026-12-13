@@ -353,14 +353,14 @@ link_apply         = 'unknown'
   document_published = 2026-02-26
   document_title     = 'Tentative Vacancies of Junior Engineer (Civil, Mechanical and Electrical) Examination, 2025 as on 26.02.2026'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancy_26022026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260615024251/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancy_26022026.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261009112844/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf'
   document_title     = 'Tentative Vacancies of Junior Engineer Examination, 2026.'
 
   [[links.documents]]
@@ -369,14 +369,14 @@ link_apply         = 'unknown'
   document_published = 2026-09-10
   document_title     = 'Addendum- Notice of Junior Engineer Examination, 2026'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_JE_10092026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261008082919/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_JE_10092026.pdf'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261206233445/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf'
   document_title     = 'Notice of Junior Engineer Examination, 2026'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

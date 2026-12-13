@@ -346,7 +346,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://dsssbonline.nic.in/'
+link_official_page = 'https://dsssb.delhi.gov.in/'
 link_apply         = 'https://dsssb.delhi.gov.in/user/login'
 
   [[links.documents]]
@@ -369,8 +369,8 @@ link_apply         = 'https://dsssb.delhi.gov.in/user/login'
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://dsssb.delhi.gov.in/'
-  document_archive   = 'http://web.archive.org/web/20260720101911/https://dsssb.delhi.gov.in/'
+  document_url       = 'https://dsssbonline.nic.in/'
+  document_archive   = 'http://web.archive.org/web/20261123113909/https://dsssbonline.nic.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

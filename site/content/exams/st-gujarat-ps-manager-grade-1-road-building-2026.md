@@ -315,7 +315,7 @@ link_apply         = 'https://gpsc-ojas.gujarat.gov.in/ScribeApplication.aspx'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://gpsc-ojas.gujarat.gov.in/'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20230927023353/https://gpsc-ojas.gujarat.gov.in/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

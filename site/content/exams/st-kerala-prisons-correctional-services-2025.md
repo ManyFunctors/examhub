@@ -304,7 +304,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-11-04
   document_title     = 'Featured Latest, 2026, Idukki UP SCHOOL TEACHER (TAMIL MEDIUM) (RECRUITMENT BY TRANSFER) (Cat.No. 385/2025)…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-11/3852025_06_0_0.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261212135313/https://keralapsc.gov.in/sites/default/files/2026-11/3852025_06_0_0.pdf'
 
   [[links.documents]]
   document_type      = 'notification'

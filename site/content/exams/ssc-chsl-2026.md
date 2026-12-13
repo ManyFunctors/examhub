@@ -353,7 +353,7 @@ link_apply         = 'unknown'
   document_published = 2026-06-18
   document_title     = 'Final Vacancies of Combined Higher Secondary (10+2) Level Examination, 2025 (as on 18.06.2026)'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancies_18062026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260718180659/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancies_18062026.pdf'
 
   [[links.documents]]
   document_type      = 'corrigendum'
@@ -361,14 +361,14 @@ link_apply         = 'unknown'
   document_published = 2026-08-19
   document_title     = 'Corrigendum to First Round of Tentative Allocation (FRTA) dated 17.08.2026 of Combined Higher Secondary…'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_19082026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261030035456/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_19082026.pdf'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261119173808/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf'
   document_title     = 'Notice of adv chsl 2026'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
