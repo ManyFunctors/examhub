@@ -5,8 +5,8 @@
  "body": "dl-nlud",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 1,
- "documents_in_cycle": 1,
+ "documents": 2,
+ "documents_in_cycle": 2,
  "fields": {
   "dates": {
    "admit_card_from": {
@@ -18,11 +18,44 @@
      "kind": "admit_card",
      "page": 1
     }
+   },
+   "registration_deadline": {
+    "date": "2026-11-13",
+    "source": {
+     "notice": "1378cf6c5da6082d3b1a1df919e527d77a8b162dc886e90132c476265004866d",
+     "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf",
+     "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
+     "kind": "corrigendum",
+     "page": 1
+    }
+   }
+  },
+  "apply": {
+   "value": {
+    "from": null,
+    "until": "2026-11-13"
+   },
+   "source": {
+    "notice": "1378cf6c5da6082d3b1a1df919e527d77a8b162dc886e90132c476265004866d",
+    "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf",
+    "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
+    "kind": "corrigendum",
+    "page": 1
+   }
+  },
+  "apply_links": {
+   "value": [
+    "https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Written_Examination_for_Persons_with_Benchmark_Disabilities_2027.pdf"
+   ],
+   "source": {
+    "notice": "1378cf6c5da6082d3b1a1df919e527d77a8b162dc886e90132c476265004866d",
+    "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf",
+    "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
+    "kind": "corrigendum"
    }
   }
  },
  "gaps": [
-  "apply",
   "exam_date",
   "fee",
   "eligibility",

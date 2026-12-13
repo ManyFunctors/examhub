@@ -1,0 +1,55 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "1378cf6c5da6082d3b1a1df919e527d77a8b162dc886e90132c476265004866d",
+  "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf",
+  "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
+  "body": "dl-nlud",
+  "exam": "dl-ailet",
+  "feed": "dl-nlud/home",
+  "published": "2026-12-13",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "2038dc506dcc85d67e16a2c0a7767a15f253292e4a2e2a3e3220dd38c136012d",
+  "bytes": 97316,
+  "pages": 2,
+  "chars": 2726,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-14T04:31:40+05:30"
+ },
+ "kind": "corrigendum",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-11-13",
+   "evidence": "1. Extension of Last Date for Submission of Online Application Form The last date for submission of the online application form for AILET 2027 has been extended",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "1. Extension of Last Date for Submission of Online Application Form The last date for submission of the online application form for AILET 2027 has been extended",
+   "key": "registration_deadline",
+   "date": "2026-11-13",
+   "page": 1
+  }
+ ],
+ "links": {
+  "apply": [
+   "https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Written_Examination_for_Persons_with_Benchmark_Disabilities_2027.pdf"
+  ],
+  "other": [
+   "https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf",
+   "https://nationallawuniversitydelhi.in/",
+   "https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pd",
+   "https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Wri"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2026-11-13"
+  }
+ }
+}

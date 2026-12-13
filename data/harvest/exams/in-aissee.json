@@ -8,6 +8,18 @@
  "documents": 20,
  "documents_in_cycle": 5,
  "fields": {
+  "apply_links": {
+   "value": [
+    "https://exams.nta.nic.in/sainik-school-society/"
+   ],
+   "source": {
+    "notice": "09c72a0ad4939114ef74c3abc4f85e2e508115d782f802f1da698e14e4c04343",
+    "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261210557101553.pdf",
+    "title": "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027",
+    "kind": "notice",
+    "ocr": true
+   }
+  },
   "eligibility": {
    "value": {
     "education_levels": [

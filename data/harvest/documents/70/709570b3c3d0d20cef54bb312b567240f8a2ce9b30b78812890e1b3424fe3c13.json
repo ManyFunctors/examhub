@@ -1,0 +1,34 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "709570b3c3d0d20cef54bb312b567240f8a2ce9b30b78812890e1b3424fe3c13",
+  "url": "https://www.cbse.gov.in/cbsenew/documents/CTET_Press_Release_13122026.pdf",
+  "title": "Press Release : CBSE successfully conducts the 22nd Edition of Central Teacher Eligibility Test (CTET)",
+  "body": "in-cbse",
+  "exam": "in-ctet",
+  "feed": "in-cbse/notices",
+  "published": "2026-12-13",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "891a9f94033c342e7b95a4708c3f4186f8245d10ef5b9c787673cdd42f787e7a",
+  "bytes": 261241,
+  "pages": 3,
+  "chars": 3861,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-14T04:31:34+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-12",
+   "evidence": "The Central Board of Secondary Education (CBSE) has successfully conducted the 22nd edition of the Central Teacher Eligibility Test (CTET) on 12th and 13th December 2026 across the country",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "summary": {
+  "exam_date": "2026-12-12"
+ }
+}
