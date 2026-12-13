@@ -310,7 +310,7 @@ link_apply         = 'unknown'
   document_published = 2026-09-24
   document_title     = 'Tentative Vacancy of Combined Graduate Level Examination, 2026 as on 24.09.2026'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260924172844/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -318,7 +318,7 @@ link_apply         = 'unknown'
   document_published = 2026-03-06
   document_title     = 'Final Vacancies of Combined Graduate Level Examination, 2025 (as on 06.03.2026)'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CGLE_2025_Final_Vacancies_09032026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261030035400/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CGLE_2025_Final_Vacancies_09032026.pdf'
 
   [[links.documents]]
   document_type      = 'corrigendum'
@@ -326,14 +326,14 @@ link_apply         = 'unknown'
   document_published = 2026-03-05
   document_title     = 'Combined Graduate Level Examination, 2025: Corrigendum to Annexure-V (Details of benchmark disabilities…'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Annexure_V_Corrigendum_CGLE_2025_05_03_2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261030035430/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Annexure_V_Corrigendum_CGLE_2025_05_03_2026.pdf'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261210123936/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf'
   document_title     = 'Notice of Combined Graduate Level Examination, 2026'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

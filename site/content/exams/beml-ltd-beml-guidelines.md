@@ -300,13 +300,13 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.bemlindia.in/wp-content/uploads/2026/11/BEML-Guidelines-for-DPSU-Challenge_Final.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261210120838/https://www.bemlindia.in/wp-content/uploads/2026/11/BEML-Guidelines-for-DPSU-Challenge_Final.pdf'
   document_title     = 'BEML Guidelines for DPSU Challenge Final'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-12-04T18:59:27+05:30
-provenance_last_checked = 2026-12-11T16:30:26+05:30
+provenance_last_checked = 2026-12-13T14:39:34+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].exam'

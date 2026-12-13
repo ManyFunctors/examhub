@@ -298,7 +298,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://csirnet.nta.nic.in/'
-link_apply         = 'https://csirnet.nta.nic.in/'
+link_apply         = 'unknown'
 
   [[links.documents]]
   document_type      = 'notification'

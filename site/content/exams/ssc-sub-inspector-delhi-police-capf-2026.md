@@ -346,14 +346,14 @@ link_apply         = 'unknown'
   document_published = 2026-02-16
   document_title     = 'Tentative vacancies for SI in Delhi Police and CAPFs Examination, 2025 (As on 16.02.2026)'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative Vacancies- SI CPO, 2025.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260615023207/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20Vacancies-%20SI%20CPO,%202025.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice_revised_dated_26_10_2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261102160753/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf'
   document_title     = 'Important Notice - Revised dates for Junior Engineer Examination, 2026 and Sub-Inspector in Delhi Police and…'
 
   [[links.documents]]
@@ -369,7 +369,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261107150637/https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf'
   document_title     = 'Notice of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.'
 
 # ═══ provenance (never shown) ════════════════════════════════════════

@@ -298,6 +298,14 @@ link_apply         = 'unknown'
   [[links.documents]]
   document_type      = 'notification'
   document_stage     = 'all'
+  document_published = 2026-12-11
+  document_title     = 'Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical…'
+  document_url       = 'https://meghealth.gov.in/news/2026-12-11-DHSMER-215-USTM-BAMS-2026-9701-Advertisement 3rd Stray Round.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
   document_published = 2026-12-09
   document_title     = 'Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College &…'
   document_url       = 'https://meghealth.gov.in/news/2026-12-09-DHSMER-.52-USTM-MBBS-2026-8639-Advertisement for Second Stray Round Counselling 2026 for PIMC.pdf'
@@ -336,14 +344,6 @@ link_apply         = 'unknown'
   document_archive   = 'http://web.archive.org/web/20261006084032/https://meghealth.gov.in/news/2026-09-11-DHSMER-150-MBBS-Admission2026-27-5607.pdf'
 
   [[links.documents]]
-  document_type      = 'notification'
-  document_stage     = 'all'
-  document_published = 2026-09-11
-  document_title     = 'Notification - List of Selected Candidates to Study in Paramedical/Allied Courses in seats allotted to the…'
-  document_url       = 'https://meghealth.gov.in/news/2026-09-11-DHSMER-Estt-Para-Med-44-2026-5614.pdf.pdf'
-  document_archive   = 'http://web.archive.org/web/20261013032816/https://www.meghealth.gov.in/news/2026-09-11-DHSMER-Estt-Para-Med-44-2026-5614.pdf.pdf'
-
-  [[links.documents]]
   document_type      = 'corrigendum'
   document_stage     = 'all'
   document_published = 2026-11-12
@@ -370,7 +370,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-11-05T06:49:12+05:30
-provenance_last_checked = 2026-12-10T14:51:31+05:30
+provenance_last_checked = 2026-12-13T14:42:28+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application.from'
