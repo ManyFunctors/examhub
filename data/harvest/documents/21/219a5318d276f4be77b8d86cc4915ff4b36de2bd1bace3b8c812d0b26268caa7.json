@@ -1,0 +1,88 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "219a5318d276f4be77b8d86cc4915ff4b36de2bd1bace3b8c812d0b26268caa7",
+  "url": "https://nationallawuniversitydelhi.in/notification/Admision Notice_AILET 2027.pdf",
+  "title": "7-08-2026 AILET 2027 Admission Notice",
+  "body": "dl-nlud",
+  "exam": "dl-ailet",
+  "feed": "dl-nlud/home",
+  "published": "2026-12-13",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "f723dd9e4f421549cce24decc9604efad597199489ff02b5407a71198afb3b23",
+  "bytes": 250063,
+  "pages": 2,
+  "chars": 4566,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-14T16:22:00+05:30"
+ },
+ "kind": "schedule",
+ "dates": {
+  "exam_date": {
+   "date": "2027-05-02",
+   "evidence": "Further, the University will also conduct the All-India Entrance Test (AIET) for the following programmes on May 2, 2027:",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 3000,
+   "raw": "ONLINE APPLICATION FEE Interested candidates must apply online by paying an application fee of Rs.3,000/- (Rupees Three Thousand only)",
+   "page": 1
+  },
+  {
+   "categories": [
+    "SC",
+    "ST",
+    "PwBD"
+   ],
+   "amount": 1000,
+   "raw": "The application fee for SC/ST candidates and Persons with Disabilities (PwD) is Rs.1,000/- (Rupees One Thousand only)",
+   "page": 1
+  },
+  {
+   "categories": [
+    "SC",
+    "ST",
+    "Women",
+    "BPL"
+   ],
+   "amount": 0,
+   "raw": "SC/ST and women candidates who are Below Poverty Line (BPL), applicants are exempted from payment of the online application fee",
+   "page": 1
+  }
+ ],
+ "eligibility": {
+  "clauses": [
+   {
+    "text": "Foreign Nationals/OCI/PIO are exempted from AILET but should have 65% marks in the qualifying examination",
+    "page": 1
+   },
+   {
+    "text": "In all the above-mentioned cases, the candidate must have secured a minimum of 55% marks in aggregate (50% for reserved categories such as SC/ST/Persons with Disability)",
+    "page": 1
+   }
+  ]
+ },
+ "links": {
+  "other": [
+   "https://nationallawuniversitydelhi.in/",
+   "http://www.nludelhi.ac.in/",
+   "https://www.nludelhi.ac.in"
+  ]
+ },
+ "summary": {
+  "exam_date": "2027-05-02",
+  "fee": {
+   "min": 0,
+   "max": 3000
+  }
+ }
+}
