@@ -1,0 +1,33 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "2c4609f4f4cb079c0128a1485caf08f0ab362052d5f0154ed2fbc56a4f67edda",
+  "url": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17972249466717.pdf",
+  "title": "PDF Notification regarding Lakshadweep Cooperative Societies Regulation, 2022 (Gazette Vol.LXII No. 75) Download Document Opens downloadable PDF document",
+  "body": "ld-admin",
+  "exam": "ld-direct-recruitment",
+  "feed": "ld-admin/home",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "4c2b461a40921a2ba2337d4d96ca26ccd105d637db1429bcc42500a025e4921f",
+  "bytes": 301595,
+  "pages": 4,
+  "chars": 8014,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-14T18:53:18+05:30"
+ },
+ "kind": "notice",
+ "exam": {
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://lakshadweep.gov.in"
+  ]
+ }
+}

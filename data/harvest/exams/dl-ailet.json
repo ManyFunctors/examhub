@@ -5,9 +5,49 @@
  "body": "dl-nlud",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 2,
- "documents_in_cycle": 2,
+ "documents": 3,
+ "documents_in_cycle": 3,
  "fields": {
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 3000,
+     "raw": "ONLINE APPLICATION FEE Interested candidates must apply online by paying an application fee of Rs.3,000/- (Rupees Three Thousand only)",
+     "page": 1
+    },
+    {
+     "categories": [
+      "SC",
+      "ST",
+      "PwBD"
+     ],
+     "amount": 1000,
+     "raw": "The application fee for SC/ST candidates and Persons with Disabilities (PwD) is Rs.1,000/- (Rupees One Thousand only)",
+     "page": 1
+    },
+    {
+     "categories": [
+      "SC",
+      "ST",
+      "Women",
+      "BPL"
+     ],
+     "amount": 0,
+     "raw": "SC/ST and women candidates who are Below Poverty Line (BPL), applicants are exempted from payment of the online application fee",
+     "page": 1
+    }
+   ],
+   "source": {
+    "notice": "219a5318d276f4be77b8d86cc4915ff4b36de2bd1bace3b8c812d0b26268caa7",
+    "url": "https://nationallawuniversitydelhi.in/notification/Admision Notice_AILET 2027.pdf",
+    "title": "7-08-2026 AILET 2027 Admission Notice",
+    "kind": "schedule",
+    "page": 1
+   }
+  },
   "dates": {
    "admit_card_from": {
     "date": "2026-12-13",
@@ -17,6 +57,16 @@
      "title": "04-12-2026 AILET 2027 - Important Instructions to Candidates",
      "kind": "admit_card",
      "page": 1
+    }
+   },
+   "exam_date": {
+    "date": "2027-05-02",
+    "source": {
+     "notice": "219a5318d276f4be77b8d86cc4915ff4b36de2bd1bace3b8c812d0b26268caa7",
+     "url": "https://nationallawuniversitydelhi.in/notification/Admision Notice_AILET 2027.pdf",
+     "title": "7-08-2026 AILET 2027 Admission Notice",
+     "kind": "schedule",
+     "page": 2
     }
    },
    "registration_deadline": {
@@ -43,6 +93,16 @@
     "page": 1
    }
   },
+  "exam_date": {
+   "value": "2027-05-02",
+   "source": {
+    "notice": "219a5318d276f4be77b8d86cc4915ff4b36de2bd1bace3b8c812d0b26268caa7",
+    "url": "https://nationallawuniversitydelhi.in/notification/Admision Notice_AILET 2027.pdf",
+    "title": "7-08-2026 AILET 2027 Admission Notice",
+    "kind": "schedule",
+    "page": 2
+   }
+  },
   "apply_links": {
    "value": [
     "https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Written_Examination_for_Persons_with_Benchmark_Disabilities_2027.pdf"
@@ -53,12 +113,29 @@
     "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
     "kind": "corrigendum"
    }
+  },
+  "eligibility": {
+   "value": {
+    "clauses": [
+     {
+      "text": "Foreign Nationals/OCI/PIO are exempted from AILET but should have 65% marks in the qualifying examination",
+      "page": 1
+     },
+     {
+      "text": "In all the above-mentioned cases, the candidate must have secured a minimum of 55% marks in aggregate (50% for reserved categories such as SC/ST/Persons with Disability)",
+      "page": 1
+     }
+    ]
+   },
+   "source": {
+    "notice": "219a5318d276f4be77b8d86cc4915ff4b36de2bd1bace3b8c812d0b26268caa7",
+    "url": "https://nationallawuniversitydelhi.in/notification/Admision Notice_AILET 2027.pdf",
+    "title": "7-08-2026 AILET 2027 Admission Notice",
+    "kind": "schedule"
+   }
   }
  },
  "gaps": [
-  "exam_date",
-  "fee",
-  "eligibility",
   "exam_pattern"
  ],
  "older_documents": 0
