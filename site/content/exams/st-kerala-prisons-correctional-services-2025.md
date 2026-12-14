@@ -312,7 +312,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_published = 2026-10-05
   document_title     = 'Featured Latest, 2026, Thrissur LP SCHOOL TEACHER (MALAYALAM MEDIUM)RECRUITMENT BY TRANSFER (Cat.No.…'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/2026-10/1142025_08_0_0-1.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261010105048/https://www.keralapsc.gov.in/sites/default/files/2026-10/1142025_08_0_0-1.pdf'
 
   [[links.documents]]
   document_type      = 'notification'
