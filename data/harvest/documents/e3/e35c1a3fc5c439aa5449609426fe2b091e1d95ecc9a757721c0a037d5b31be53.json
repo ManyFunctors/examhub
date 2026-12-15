@@ -1,0 +1,40 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "e35c1a3fc5c439aa5449609426fe2b091e1d95ecc9a757721c0a037d5b31be53",
+  "url": "https://bseodisha.ac.in/certificates.pdf",
+  "title": "2026-11-09 NOTIFICATION REGARDING NON-RECEIPT & CORRECTION OF CERTIFCATES OF SOTET-2025, OTET-2025, OSSTET-2025 & OTET-2026",
+  "body": "od-bse",
+  "exam": "od-osstet",
+  "feed": "od-bse/home",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "56328defce7728363fc4efdba9993bc056b14862a88dcbc937b8afcd1a90df60",
+  "bytes": 1284466,
+  "pages": 4,
+  "chars": 5121,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-15T22:17:18+05:30"
+ },
+ "kind": "admit_card",
+ "advertisement_no": "It",
+ "dates": {
+  "exam_date": {
+   "date": "2025-09-27",
+   "evidence": "Special OTET-2025 held on 27.09.2025",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.bseodisha.ac.in/",
+   "https://www.bseodisha.nic.in"
+  ]
+ },
+ "summary": {
+  "exam_date": "2025-09-27"
+ }
+}
