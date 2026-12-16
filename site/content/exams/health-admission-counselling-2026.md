@@ -301,7 +301,7 @@ link_apply         = 'unknown'
   document_published = 2026-12-11
   document_title     = 'Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical…'
   document_url       = 'https://meghealth.gov.in/news/2026-12-11-DHSMER-215-USTM-BAMS-2026-9701-Advertisement 3rd Stray Round.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261214120220/https://meghealth.gov.in/news/2026-12-11-DHSMER-215-USTM-BAMS-2026-9701-Advertisement%203rd%20Stray%20Round.pdf'
 
   [[links.documents]]
   document_type      = 'notification'

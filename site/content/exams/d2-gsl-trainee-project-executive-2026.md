@@ -336,7 +336,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://goashipyard.in/notice-board/career/advertisement'
-link_apply         = 'https://goashipyard.in/notice-board/career/advertisement'
+link_apply         = 'https://www.rxil.in/'
 documents          = []
 
 # ═══ provenance (never shown) ════════════════════════════════════════

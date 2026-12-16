@@ -295,15 +295,15 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://cets.apsche.ap.gov.in/apsche/'
+link_official_page = 'https://cets.apsche.ap.gov.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://cets.apsche.ap.gov.in/'
-  document_archive   = 'http://web.archive.org/web/20240113014849/https://cets.apsche.ap.gov.in/'
+  document_url       = 'https://cets.apsche.ap.gov.in/apsche/'
+  document_archive   = 'http://web.archive.org/web/20260123081742/https://cets.apsche.ap.gov.in/APSCHE/'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
