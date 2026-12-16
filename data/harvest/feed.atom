@@ -2,7 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-15T22:48:47+05:30</updated>
+  <updated>2026-12-16T09:01:17+05:30</updated>
+  <entry>
+    <id>urn:sha256:751705bfc42106c576e615b872b0be1b52065322adf088b243dbea99630f7c2e</id>
+    <title>GUJCET Exam Registration 2027</title>
+    <link href="https://gujcet.gseb.org/"/>
+    <updated>2026-12-16T09:01:17+05:30</updated>
+    <category term="gj-gujcet"/>
+    <summary>gj-gujcet · other · gj-gujcet/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:6502f82cddd9af1aadb89850c77f67e4f598fa8d1463faaeda32fa33296a1e27</id>
+    <title>Advertisement &amp; Branding</title>
+    <link href="https://ncrtc.in/ars-commercial-development-in-parking-areas/"/>
+    <updated>2026-12-16T09:01:17+05:30</updated>
+    <category term="in-ncrtc-recruitment"/>
+    <summary>in-ncrtc-recruitment · notification</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ef6150fcc2e6774b4eef2a19d79d713f92ca5192272686882558bf5c950a053a</id>
     <title>RANKED LIST CANCELLATION NOTIFICATION- WATCHER (CAT NO 24/2022)- TDB – DATED 11.12.2026 – REG</title>
@@ -22,7 +38,7 @@
   <entry>
     <id>urn:sha256:da4f02962b8725bbf7f26d787b119c343467f13c47d7d10a7f9cef17e8c8b0a2</id>
     <title>1. Notice for recruitment to the post of Legal Assistant 2026 .</title>
-    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzM1MjM3Nw%3D%3D.3a628711a0f4e0fd7eabb1452aeca2c96ba343409015e427aafea28da19186d1"/>
+    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzM5NTA1Mw%3D%3D.7f7bf3020551bd325c00389f7b082c0333ee92b78f826a38b46eb3d63f18b9d8"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · notification · cg-hc-staff/2026</summary>
@@ -158,7 +174,7 @@
   <entry>
     <id>urn:sha256:805a3cec609ed40d4f66098c172a8d2b6d2b26e3682478352a9a45f16492a98f</id>
     <title>Notice and Provisional eligible list PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTczNTM5Njc%3D.d78c35614b362db902c36c37d185f5cf708803971f822b8080f00265b19422b2"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTczOTUyNjU%3D.19328babdf83f8cd9cbf106a75c706036a3197ef46412c48a47c2bd9df8681c1"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · application_status</summary>
@@ -2386,21 +2402,5 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:af53daefd3b80ad745609262fa6dda1346b64faba67f2bff7eb220d34cc22ea1</id>
-    <title>06.10.2026</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/jaadv179126614714.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:aefc9753d41c594650168dcd2f38bf2f5da1c424f0edd142157b4c157eeb71c8</id>
-    <title>16.08.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/admitcard169218514541.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · admit_card · rj-hc-staff/2023</summary>
   </entry>
 </feed>

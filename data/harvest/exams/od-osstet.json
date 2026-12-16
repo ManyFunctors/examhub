@@ -5,12 +5,43 @@
  "body": "od-bse",
  "purpose": "eligibility",
  "cycle": "2026",
- "documents": 4,
- "documents_in_cycle": 3,
- "fields": {},
+ "documents": 5,
+ "documents_in_cycle": 4,
+ "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2025-09-27",
+    "source": {
+     "notice": "e35c1a3fc5c439aa5449609426fe2b091e1d95ecc9a757721c0a037d5b31be53",
+     "url": "https://bseodisha.ac.in/certificates.pdf",
+     "title": "2026-11-09 NOTIFICATION REGARDING NON-RECEIPT & CORRECTION OF CERTIFCATES OF SOTET-2025, OTET-2025, OSSTET-2025 & OTET-2026",
+     "kind": "admit_card",
+     "page": 1
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2025-09-27",
+   "source": {
+    "notice": "e35c1a3fc5c439aa5449609426fe2b091e1d95ecc9a757721c0a037d5b31be53",
+    "url": "https://bseodisha.ac.in/certificates.pdf",
+    "title": "2026-11-09 NOTIFICATION REGARDING NON-RECEIPT & CORRECTION OF CERTIFCATES OF SOTET-2025, OTET-2025, OSSTET-2025 & OTET-2026",
+    "kind": "admit_card",
+    "page": 1
+   }
+  },
+  "advertisement_no": {
+   "value": "It",
+   "source": {
+    "notice": "e35c1a3fc5c439aa5449609426fe2b091e1d95ecc9a757721c0a037d5b31be53",
+    "url": "https://bseodisha.ac.in/certificates.pdf",
+    "title": "2026-11-09 NOTIFICATION REGARDING NON-RECEIPT & CORRECTION OF CERTIFCATES OF SOTET-2025, OTET-2025, OSSTET-2025 & OTET-2026",
+    "kind": "admit_card"
+   }
+  }
+ },
  "gaps": [
   "apply",
-  "exam_date",
   "fee",
   "eligibility",
   "exam_pattern"
