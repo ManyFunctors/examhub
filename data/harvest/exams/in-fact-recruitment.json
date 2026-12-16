@@ -4,10 +4,20 @@
  "name": "FACT Direct Recruitment (non-GATE posts)",
  "body": "in-fact",
  "purpose": "recruitment",
- "cycle": "2021",
- "documents": 3,
+ "cycle": "2026",
+ "documents": 4,
  "documents_in_cycle": 1,
- "fields": {},
+ "fields": {
+  "advertisement_no": {
+   "value": "9/2026",
+   "source": {
+    "notice": "1022b8413c609cf7612aefdf6dd1327588e01b348ed60e00f742627b46aa122a",
+    "url": "https://fact.co.in//images/upload/Merit-Panel-Rec-Not-09-2026-dated-16.11.2026_896.pdf",
+    "title": "Merit Panel to the post of Diesel Mechanic on Fixed Tenure Contract Adhoc Basis- Recruitment Notification No. 09/2026 dated 16.11.2026",
+    "kind": "advertisement"
+   }
+  }
+ },
  "gaps": [
   "vacancies",
   "apply",
@@ -18,5 +28,5 @@
   "eligibility",
   "selection"
  ],
- "older_documents": 2
+ "older_documents": 3
 }

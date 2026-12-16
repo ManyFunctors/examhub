@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "918beb914c2f195190e7c9763655d5368c51ad48d62ec766f839e2fd73e362e7",
+  "url": "https://www.sebexam.org/AdvertiseFiles/2026/nmms-2027 (eng.medium) set-a qp_122026.pdf",
+  "title": "NMMS-2027 (English Medium) SET-A QP",
+  "body": "gj-seb",
+  "exam": "gj-nmms-pse",
+  "feed": "gj-seb/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "b5cdef1fe99b7cec8e160d7baff738ec3be5613c223acc1ae9b830317d749d6e",
+  "bytes": 26096434,
+  "pages": 32,
+  "chars": 62,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-16T20:20:51+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

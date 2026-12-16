@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "51c777f9a21189bb7f789a6726722f112ffee9ff29da39dd59bcf6b1699d36bc",
+  "url": "https://www.sebexam.org/AdvertiseFiles/2026/nmms-2027 (guj.medium) set-a qp_122026.pdf",
+  "title": "NMMS-2027 (Gujarati Medium) SET-A QP",
+  "body": "gj-seb",
+  "exam": "gj-nmms-pse",
+  "feed": "gj-seb/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "7156fbb03f3530025c44178479c910f827972c4cbfe3f019e71d6479f0bc4a2d",
+  "bytes": 21532389,
+  "pages": 32,
+  "chars": 62,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-16T20:20:49+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

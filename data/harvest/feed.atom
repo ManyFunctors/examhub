@@ -2,7 +2,367 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-16T16:52:35+05:30</updated>
+  <updated>2026-12-16T20:19:56+05:30</updated>
+  <entry>
+    <id>urn:sha256:f60b9c9a71fe40f9a7a743b8e22bdc5dae550ab72c36e64effc9e5f42c2e0840</id>
+    <title>Notification regarding Downloading of Admit Cards for the System Assistant written Examination.</title>
+    <link href="https://hcmimphal.nic.in/Documents/system assistant notification_0001.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="mn-hc-staff"/>
+    <summary>mn-hc-staff · admit_card</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:f54202e66262d9915129f8b38c862e7535720b461dc4ade365567716c16bb1b1</id>
+    <title>Round 1 — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:f2e671fe529cdeae5c572f382326586c1470fb0cb3b55239534739884ce9b450</id>
+    <title>Round 1 — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:f24cfb459b722638603905f220b739bfa732dc939a40435d05bbc84472dc93c2</id>
+    <title>General — Vocational Ex-Servicemen</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-VOCATIONAL-WARD-OF-EXSERVICEMEN-PROVISIONAL-ALLOTMENTS.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:f0d75aed4608921d37c9dc7dfa8b235bf63e9409574a838db9ccfc303787b370</id>
+    <title>Featured Latest, 2026, Palakkad CIVIL EXCISE OFFICER DRIVER(Part I-Direct Recruitment) (Category No. 386/2025) in KERALA EXCISE AND PROHIBITION Department in PALAKKAD District Ranked List No. : 952/2026/DOP Dated: 11.12.2026 CIVIL EXCISE OFFICER DRIVER(Part I-Direct Recruitment) (Category No. 386/20</title>
+    <link href="https://keralapsc.gov.in/sites/default/files/2026-12/ranklist386202509_20261216.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="kl-kpsc-other"/>
+    <summary>kl-kpsc-other · result · kl-kpsc-other/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:e881834740a97e2df32e439a5e78c5b01f6dd5217cb9108e83d10ab897612332</id>
+    <title>16/12/2026 ISI Project Linked Person (Project Assistant as per DST) – 1 Posts B.Tech/B.E, B.Sc PU/507/ADV/1073 04-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/isi-project-linked-person-project-assistant-as-per-recruitment-2026-3091255"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-isi-admission"/>
+    <summary>in-isi-admission · notification · in-isi-admission/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:e498996f7c167221007f7d95b15949148267c3fc1c5f0bba56b71b33e67002b7</id>
+    <title>16/12/2026 HPRCA Clerk LDR – 17 Posts Graduate 16/2026 15-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/hprca-clerk-ldr-on-regular-basis-recruitment-2026-3091213"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="hp-hprca-group-c"/>
+    <summary>hp-hprca-group-c · notification · hp-hprca-group-c/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:e30c93e1942b6661ed8b11d6b30c1482985df03a2365236702df48b30a4bc5a7</id>
+    <title>16/12/2026 HPRCA Sub Fire Officer (Job Trainee), Fireman (Job Trainee) – 232 Posts 12TH, B.Tech/B.E 17/2026 15-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/hprca-recruitment-2026-fireman-sub-fire-officer-3091215"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="hp-hprca-group-c"/>
+    <summary>hp-hprca-group-c · notification · hp-hprca-group-c/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:e157dee85c0d1cd9a07e84ede842c5c2c74a6cb475a0c76e313a03f215b79373</id>
+    <title>SCA to SC — General Vocational</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:e0eb099b964e4488564a4437f265cd7b7bd7da7daa9822e1cf52d80ffb699c89</id>
+    <title>General — Vocational Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENTS.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:df621abbeef00242920bd07880303a7ea4bbf8e79195c43fa65b41f33275943a</id>
+    <title>Round 3 — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:de8ce9ca37840e5bbf11a0a30e3836aee0985751319b499a737f8fb7daf81661</id>
+    <title>16/12/2026 JIPMER Data Entry Operator – 1 Posts Graduate JlP/Patho/Diamonds/Recruit-5 30-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/jipmer-data-entry-operator-pathology-recruitment-2026-3091177"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-jipmer-recruitment"/>
+    <summary>in-jipmer-recruitment · notification · in-jipmer-recruitment/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:d4294d27ba6766f9a071078a70ffbc5d5c180770e7fa41ee80ef27f0871bcba7</id>
+    <title>નેશનલ મીન્સ કમ મેરીટ સ્કોલરશીપ પરીક્ષા (NMMS)-2026-27 પરીક્ષાની A સિરીઝના પ્રશ્નપત્રની પ્રોવિઝનલ આન્સર કી</title>
+    <link href="https://www.sebexam.org/AdvertiseFiles/2026/provisional ans key - nmms - 2026-27_122026.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="gj-nmms-pse"/>
+    <summary>gj-nmms-pse · other · gj-nmms-pse/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:d1ed172719abca3f9fa43864bcda908f56ae5049f6d03d0b1799e45073c2face</id>
+    <title>Govt. Quota (7.5%) — Sports</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-SPORTS-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:cfac471290f14f84287762c0070513a1fa1f659fa6fa91ca744e1b993ed3fdab</id>
+    <title>16/12/2026 HPRCA Sports Coach – 5 Posts Graduate, 10TH, 12TH, Diploma, PG Diploma 18/2026 15-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/hprca-recruitment-2026-sports-coach-3091243"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="hp-hprca-group-c"/>
+    <summary>hp-hprca-group-c · notification · hp-hprca-group-c/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:cc3107a1ce35be8b8f5a826d8e57d42bbddb031adf70317451dad8545c4bcb37</id>
+    <title>SCA to SC — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:cb630e7fd083c7089edecae413a0c178e6af24d1d6cf7282b89362cbb777d6ba</id>
+    <title>General — Academic Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-ACADEMIC-DAP-PROVISIONAL-ALLOTMENTS.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:c2a78939737eeaafd9fc70737506605d0c83c0f87f3dd078aae9608a41abf030</id>
+    <title>SCA to SC — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:c1ff8d7f43129af86165812fedf26ddc907adfeaafd306bfcd490d666f404c2d</id>
+    <title>16/12/2026 GSSSB Technical Assistant (Class-3) – 25 Posts B.Tech/B.E, Post Graduate 456/202627 30-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/gsssb-technical-assistant-class-3-recruitment-2026-3091077"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="gj-gsssb-other"/>
+    <summary>gj-gsssb-other · notification · gj-gsssb-other/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:ba379a6ed815721fa4a91e9c7066af085bb31ae0ac8c38b3ec5700f11f96b795</id>
+    <title>Govt. Quota (7.5%) — Academic Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-ACADEMIC-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:b729f5459a3c574cda1fcc8547bbb177e5285325f525c27d45585c5d74b9239d</id>
+    <title>General — Sports</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-SPORTS-PERSON-PROVISIONAL-ALLOTMENTS.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:b6f30f17d37f769584dd638c3e1b2831a0a891cb6fb6311abdb4ba667100f5b8</id>
+    <title>Govt. Quota (7.5%) — Academic Ex-Servicemen</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-ACADEMIC-EXSERVICEMEN-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:b1fd6ed90ca5534f6b2d75bb22fe06443488ccdfbe1ec06f19068d9a82b2c2c9</id>
+    <title>16/12/2026 RITES Site Engineer, Section Engineer and More – 4 Posts B.Tech/B.E YP/26-R5/25, YP/32-R4/25 03-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/rites-recruitment-2026-site-engineer-section-engineer-3091129"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-rites-recruitment"/>
+    <summary>in-rites-recruitment · notification · in-rites-recruitment/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:b1aea20f4bc0250ae7894e0e28b499cccb99937066cf0bb73c93676d36e65347</id>
+    <title>General — Academic Ex-Servicemen</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-ACADEMIC-WARD-OF-EXSERVICEMEN-PROVISIONAL-ALLOTMENTS.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:b18df0be9c64c4180d7147de11897d9d26ae06c18c4df5c44114221b6bb5197d</id>
+    <title>16/12/2026 RITES Individual Consultant, Site Engineer – 6 Posts B.Tech/B.E YP/73-R1/26, YP/76-R1/26, YP/77-R1/26, YP/81-R1/26, YP/85-R1/26, YP/90-R1/26 06-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/rites-recruitment-2026-individual-consultant-and-site-engineer-3091133"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-rites-recruitment"/>
+    <summary>in-rites-recruitment · notification · in-rites-recruitment/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:a79d6ce1009a77e5984efbdbf902c2fa0d39e317e7a77ad2a4e13f3372883405</id>
+    <title>16/12/2026 ESIC Professor, Assistant Professor and More – 85 Posts MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, Diploma Z/121/2023-MED ADMN-Part(1) 20-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/esic-recruitment-2026-professor-assistant-professor-3091110"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-esic-recruitment"/>
+    <summary>in-esic-recruitment · notification · in-esic-recruitment/2023</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:a48b18304eaaf9b5d92bfe41d760195365891e7c3b592b3b4254b216fa0d886d</id>
+    <title>NOTICE - HSLC 2027 Examination Final Rollsheet and Packing Scheme</title>
+    <link href="https://www.mbse.edu.in/wp-content/uploads/2026/12/Combine.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="mz-mbse-class-10"/>
+    <summary>mz-mbse-class-10 · other · mz-mbse-class-10/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:a0250a1ffc941868f014ea353d823501a3b21b669ba8b99dd13f04fddb012fad</id>
+    <title>CIVIL EXCISE OFFICER DRIVER(Part I-Direct Recruitment) (Category No. 386/2025) in KERALA EXCISE AND PROHIBITION Department in PALAKKAD District</title>
+    <link href="http://www.keralapsc.gov.in/civil-excise-officer-driverpart-i-direct-recruitment-category-no-3862025-kerala-excise-and"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="kl-kpsc-other"/>
+    <summary>kl-kpsc-other · notification · kl-kpsc-other/2025</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:997d974885bae010e3bd51f1726943e0b3f6ffbe0a95544bb8b25d271904189e</id>
+    <title>TNUSRB SI Revised Final Answer Key 2026</title>
+    <link href="https://www.freejobalert.com/articles/tnusrb-si-revised-final-answer-key-2026-3091123"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnusrb-si"/>
+    <summary>tn-tnusrb-si · answer_key · tn-tnusrb-si/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:964552ec9dee728738c8ecd3861074c92a7e1e38c6ad7946c8fc22180a2367f0</id>
+    <title>HPPSC HPAS Answer Key 2026 Out</title>
+    <link href="https://www.freejobalert.com/articles/hppsc-hpas-answer-key-2026-3091115"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="hp-hppsc-has"/>
+    <summary>hp-hppsc-has · answer_key · hp-hppsc-has/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:95bd196a98df29ce0a4adbdc7fc6a9dddc1441d49369143adfbd9dcea3f3d987</id>
+    <title>Round 2 — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:91db9749f1615afe9ced66371a0197ef37a530c7020e5b1b874b9bde12fc0508</id>
+    <title>CIVIL EXCISE OFFICER DRIVER(Part I-Direct Recruitment) (Category No. 386/2025) in KERALA EXCISE AND PROHIBITION Department in PALAKKAD District</title>
+    <link href="https://keralapsc.gov.in/index.php/civil-excise-officer-driverpart-i-direct-recruitment-category-no-3862025-kerala-excise-and"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="kl-kpsc-other"/>
+    <summary>kl-kpsc-other · notification · kl-kpsc-other/2025</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:918beb914c2f195190e7c9763655d5368c51ad48d62ec766f839e2fd73e362e7</id>
+    <title>NMMS-2027 (English Medium) SET-A QP</title>
+    <link href="https://www.sebexam.org/AdvertiseFiles/2026/nmms-2027 (eng.medium) set-a qp_122026.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="gj-nmms-pse"/>
+    <summary>gj-nmms-pse · other · gj-nmms-pse/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:8655b7b5f5bcf865faf6de3babadfc09da87d7e853a26eae5fedc3df52e42bf2</id>
+    <title>16/12/2026 CONCOR Group General Manager (HR)/E-8 Grade – 1 Posts Graduate 14 / 2026 15-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/concor-group-general-manager-hr-e-8-grade-recruitment-2026-3091285"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-concor-recruitment"/>
+    <summary>in-concor-recruitment · notification · in-concor-recruitment/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:82898640d302b5305cdd87f4dbe8ec7bc1749c43c26210e35e9f50108959e8d8</id>
+    <title>Round 3 — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:718044d3ae7422432e37d6e64a481ac72d4cf0fe802933ad9762d9640a065dac</id>
+    <title>Round 2 — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:63b8024bfbd8e2908c7177ffd280191c415e783a0241a7823726b0e7357041a3</id>
+    <title>16/12/2026 ISI Kolkata Project Linked Person – 1 Posts Post Graduate PU/507/ADV/1074 30-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/isi-kolkata-project-linked-person-recruitment-2026-3091257"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-isi-admission"/>
+    <summary>in-isi-admission · notification · in-isi-admission/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:53428226c6dca5dad5f89597de1f58e5ca7a290287e8907b07f6762238136b81</id>
+    <title>16/12/2026 CGPSC Subedar / Sub Inspector Cadre / Platoon Commander – 341 Posts Graduate 02/2024/परीक्षा 26-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/cgpsc-subedar-sub-inspector-cadre-platoon-commander-recruitment-2026-3091131"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="cg-cgpsc-police-si"/>
+    <summary>cg-cgpsc-police-si · notification · cg-cgpsc-police-si/2024</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:51c777f9a21189bb7f789a6726722f112ffee9ff29da39dd59bcf6b1699d36bc</id>
+    <title>NMMS-2027 (Gujarati Medium) SET-A QP</title>
+    <link href="https://www.sebexam.org/AdvertiseFiles/2026/nmms-2027 (guj.medium) set-a qp_122026.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="gj-nmms-pse"/>
+    <summary>gj-nmms-pse · other · gj-nmms-pse/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:4e579a8fb8f0b7dca32cdeba5d2fe1fb60c11291e5033e4268d80bbd357b88e5</id>
+    <title>16/12/2026 CSIR-NEIST Project Associate-I – 3 Posts B.Tech/B.E, M.E/M.Tech, M.Sc 11/2026-27-REC (PS) 23-12-2026 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/csir-neist-project-associate-i-recruitment-2026-3091158"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-rec-recruitment"/>
+    <summary>in-rec-recruitment · notification · in-rec-recruitment/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:39c2319b33d875abb6fef60ecc7fbaf060d88d5526075463526bafdbc3d70707</id>
+    <title>16/12/2026 MDL Engineering Graduate Apprentice, Diploma Apprentice and More – 200 Posts Diploma, B.Tech/B.E, B.Com, B.A, B.B.A MDLATS/2/2026 06-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/mdl-recruitment-2026-engineering-graduate-apprentice-3091175"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="in-mdl-recruitment"/>
+    <summary>in-mdl-recruitment · notification · in-mdl-recruitment/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:2721a7268c98272ac4322c16ca1493ccb652d54e23e2f2fe5353ca04792cee46</id>
+    <title>पदनाम-सचिवालय रक्षक(Advt No.-84) के रिक्त पदों के संशोधित विज्ञप्ति हेतु क्लिक करें</title>
+    <link href="https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612161817547785.pdf"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="uk-uksssc-group-c"/>
+    <summary>uk-uksssc-group-c · notification</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:1a4271f0ccb00718083f041f9fd5e10c8a6dbddcbe994b1d60cb147b2f44e399</id>
+    <title>Govt. Quota (7.5%) — Vocational Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:177ce086ecf74c296318d1ab88c4757fe433a743e0250df85a41eb80f1beb2b0</id>
+    <title>Round 1 — Govt. Quota (7.5%) Vocational</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GOVT-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:02f6c60e6bab3968342179085d3e81299381cede7b7a51437ec1c3cef52b0a8e</id>
+    <title>Round 1 — General Vocational</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797432446555"/>
+    <updated>2026-12-16T20:19:56+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ea3b47a2c1b8cf5f0b65810d6ff49ba0ce57909d5283fbf605beabae4f32bcec</id>
     <title>HS &amp; Inter Board Exam 2027 Schedule</title>
@@ -198,7 +558,7 @@
   <entry>
     <id>urn:sha256:da4f02962b8725bbf7f26d787b119c343467f13c47d7d10a7f9cef17e8c8b0a2</id>
     <title>2. Notice for recruitment to the post of Legal Assistant 2026 .</title>
-    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzQxNzQyMw%3D%3D.1d4b742e1a32ccc4c0d6853dfc55a7c1ec864c806bedc5c544bf28359b1f8d0d"/>
+    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzQzNTc3Mw%3D%3D.af5314c2feeafdfbddf9015462a01d9344addba9ea70f499471a6f1f362b0454"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · notification · cg-hc-staff/2026</summary>
@@ -326,7 +686,7 @@
   <entry>
     <id>urn:sha256:805a3cec609ed40d4f66098c172a8d2b6d2b26e3682478352a9a45f16492a98f</id>
     <title>Notice and Provisional eligible list PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTc0MTkwMzc%3D.40be93c2e7c65c237c3ac21f177a0ac37a9cb4d64ec91bced6c205ee1ab06e98"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTc0MzU5OTE%3D.145157837a5b0554c0f434bfe688c58ea034033c316de88a0222318650f84c07"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · application_status</summary>
@@ -548,14 +908,6 @@
     <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
   </entry>
   <entry>
-    <id>urn:sha256:f9a63b9699a7ca55271cd90e8e9a47d61cfe897a8ebbd4752422daaa11c2f696</id>
-    <title>Round 1 — General Vocational</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:f99a977d5ed9d37f6f186b7bdea7dee27ce6c14f85e8299c1bcebb9692e5edb1</id>
     <title>23.11.2020</title>
     <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/23112091.pdf"/>
@@ -596,14 +948,6 @@
     <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
   </entry>
   <entry>
-    <id>urn:sha256:f8e28fe01569588b62b3d40732e714e53e86231fdfcbe38e4fe11678cf992dc5</id>
-    <title>SCA to SC — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:f8c74503ac9abda91c242d0a90c81447967ded363f8ef3ad5b9784d592576937</id>
     <title>20.08.2024</title>
     <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/2103172414922675.pdf"/>
@@ -626,6 +970,14 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:f81205fd9e6a27258111644c5d4e5fe31d7fe56eba135e1abad83c30064d7560</id>
+    <title>Driver Gr II (HDV) Driver Cum Office Attendant (HDV)(Part II - By transfer Recruitment) (Category No. 624/2024) in Various ( Except NCC,Tourism,Excise,Police, SWD and Transport) Departments in Kasaragod District.</title>
+    <link href="https://keralapsc.gov.in/driver-gr-ii-hdv-driver-cum-office-attendant-hdvpart-ii-transfer-recruitment-category-no-6242024"/>
+    <updated>2026-12-15T13:28:14+05:30</updated>
+    <category term="kl-kpsc-other"/>
+    <summary>kl-kpsc-other · notification · kl-kpsc-other/2024</summary>
   </entry>
   <entry>
     <id>urn:sha256:f7e42f0841e590cc1747a19e659c80e1779ed8c4795734fb1b1ec9b1caffd657</id>
@@ -828,14 +1180,6 @@
     <summary>rj-hc-staff · other · rj-hc-staff/2020</summary>
   </entry>
   <entry>
-    <id>urn:sha256:ef847fe3538fecb68410355b5f9af68cf27b3bf32b5f9a7645beeafe4d9edfa2</id>
-    <title>Govt. Quota (7.5%) — Sports</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-SPORTS-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:ef6c7fbba66fc9a7d758976bacb78e657e9955306446e739a49051e4c073f4b2</id>
     <title>15.02.2019</title>
     <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/Abridge Advt81.pdf"/>
@@ -1010,22 +1354,6 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:e8658f5b6c6558b050674eacd6a78416fd1e2914330fc047594da795b6348124</id>
-    <title>SCA to SC — General Vocational</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:e85b99487be23a8388f1992cd7865a8b8ccc394fce310d1ff843e8345b867e60</id>
-    <title>Round 2 — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
     <id>urn:sha256:e78dd1ac9f37c3081f7107a68bd6e03774e45729d9b55777ba97dcfee662d4d2</id>
@@ -1748,14 +2076,6 @@
     <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
   </entry>
   <entry>
-    <id>urn:sha256:cf1e8b02303dc99dbcd17ab405a99fc42f961543baa9d087e760a5a8e74bf55e</id>
-    <title>Govt. Quota (7.5%) — Vocational Differently Abled</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:ce5d60b22294fd9e0cf36b05fddb08ec249266dafebc710e1220edd4c83224e5</id>
     <title>17.09.2025</title>
     <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/trns175809601477.pdf"/>
@@ -1802,14 +2122,6 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · corrigendum · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:cb7d51f4cd18afab00dd187b75949a28a1de626040ecdc18542d2c536ff190cc</id>
-    <title>SCA to SC — General Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
     <id>urn:sha256:cb5d65e2a947d7a633730fc8a6480c1b34df701348d8c61b4ae580e5d92f4f46</id>
@@ -1914,14 +2226,6 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:c63e13d2705eb8a3d7555338d7b242864747e96e551b45b58f76754c51860355</id>
-    <title>Round 3 — General Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
     <id>urn:sha256:c5dde3bab9e98324ccc4a642a98a3a84720cebf7a8271e55eac703de5b3a5259</id>
@@ -2098,309 +2402,5 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bed02408bb6afecc3daba1a30514caf80901131907a0363babc3417d94431ad4</id>
-    <title>16.05.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lr168422780681.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:be4e24ab6d4a2b6a98f4536568eefb290236c661233eef83262fb0fabafe1a63</id>
-    <title>04.08.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/schedule88.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · schedule · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:be4a5070ec6a6e0d6bcaec90bff83ec6cc8bb514e0508d0543ecd10487adf5dc</id>
-    <title>Round 3 — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1797321349278"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:be3b4fa3c25efd87636816e980167bb891c4b771c50a7c98c2e158f5dbfaf3a1</id>
-    <title>06.07.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lrvm168864838991.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bd832d9e6b04148b85c3eb422c7c296cd433a99bc38b2f8d060eee4ac919c362</id>
-    <title>05.09.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/pands169391447832.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bd3aea8db9d53bee3229604bb34d70123e414d4b2f240852684b50f12cc041d3</id>
-    <title>09.11.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/notices169951974112.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bce38585484dc6a7713e03f96995b385a0f5bb8fbd1a7c99fb1bd0a20e63868f</id>
-    <title>06.01.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/steno21.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bcd1791b05ca38690abffd823546beac25e45ab31bb0c44ed4c715a8d7a4aad1</id>
-    <title>30.04.2019</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/rhc-examcell-LR-2019-62513.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bcb6a3f5d8822f636fbeef2ec0d13886cd0244ac90222aa99321710e0a86d9dd</id>
-    <title>03.12.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lr29167004951579.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bc50ee43ae962fb1d1dcbac629bf959a4423d6962fab5efa73a52b3f7a5e3c04</id>
-    <title>03.08.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lrres172267233444.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bc500f17fd83c981469efba937227226c15e8f7a5c28112ebddae3b6f19e05b1</id>
-    <title>14.12.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lrr170254059546.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bc04a6b9f48cf36b7e6864408f3002cee45212351645a128da8dcab9c1b2227a</id>
-    <title>10.08.2026</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/result10082026178635785085.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bbe71c5c27a7dc7a9c3147adc2d8812df764d25d20c9273dbf479423099943ce</id>
-    <title>04.02.2020</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/LR4feb2018.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2020</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bbb09465e959ece7a61d8b5a8d52eb851928f656aef30464aaf258c667da2604</id>
-    <title>22.04.2025</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lrk174531136825.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bbaba1cbc7bb39702fc903188dd28f639eb4c4968196e310f70270344d34054a</id>
-    <title>22.08.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/instruction5.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bb4ea6d3ea16e86e0dbf24bd4fa3ffeed1e38beea907e14ecba22ab2781916d6</id>
-    <title>11.05.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/2168377940268.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bb27e9d2b360b1515511db1a78f8350309bac207c09a269ebf61f001a62747d4</id>
-    <title>25.02.2026</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/Dvr306177200933231.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bb201f177152200011e562f592c867f3025a649392892ea22c7b2df7ec8c2a9c</id>
-    <title>09.07.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/1728lce172050126265.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bad4b8941de57886784fd08a7b372700461dfc8362cab20e431d827fc183427f</id>
-    <title>18.02.2025</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/insmain173987477548.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bac09ed29259c121d43486aee51427b05f084e4171648aae29bd477d090f15d6</id>
-    <title>23.03.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/notice6770.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:ba2c3c818eddd9f2049fdde1518cad9bf3659221d033d6dc78ab2b3c36ad901b</id>
-    <title>15.10.2026</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/ins26179205986951.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:ba16dd14c38e17abecb151ad88d37e8eeff8efe0eed2789b1a9218b2032d8803</id>
-    <title>16.04.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lr171325536299.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b988a189b65f1a006c613c298b1afb9b2fdd2e8598cd81314faa17fd95bcce37</id>
-    <title>24.03.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/mrks66.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b855c08e78a50e5a7da235c60910dd9453f60f47395b9ef46d0be6fa67bc4bd4</id>
-    <title>07.06.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lrsc171773492441.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b7e75325ec83d29665143bed7c26ae3b653ec6def4d48ce84a46da0ced33b943</id>
-    <title>29.01.2020</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/instructionsteno202093.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2020</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b79e3390cb2236810df04676f098fddb5bf0e6200991637fe8598f5589b3e0f5</id>
-    <title>12.09.2025</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/CJC3504175767023257.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b78c3f2c0f114b1cc1e0e00ee2b0801c68fb97ba3baf475c7ffb42fd50c93419</id>
-    <title>31.10.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lr169874101474.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b7869fb9ae8cfc6faad52c53e4de611f8b3a427b3a16a9636cad8c5b4e55e00a</id>
-    <title>21.07.2020</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/NIC0721202016382959.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2020</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b6e24eface24c4f5037795078afa37f1e590890ae125c03ec176196dd43e43ec</id>
-    <title>21.10.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/Notice22.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b694cc55b72d87fb8ccbb42311bc95d1118bbfa1eac7c5497c248148ae119f24</id>
-    <title>25.08.2019</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/Direct44.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b60f5f13a3a927161cc9fc2fdad28b6aee8035769dfb28e159ca389749352088</id>
-    <title>09.06.2025</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/205300187562026_1179234410671.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b5e55ead382d782ef5436506464a0217d3c5ca71af5f7b5138825f9661c156c6</id>
-    <title>08.03.2019</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/noticerhcexam71.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b4c9f5d7d8acf2c366067a1c1a3e41b241d23523e3649902249260d9863672ee</id>
-    <title>25.06.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/RALRak171925901391.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b49ba34f54b09bb17f526ef3b5e7ddba2e530990dba0eca7634da3ec80540bb3</id>
-    <title>28.06.2021</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/Instructions80.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2021</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b461b9d1bcf838328524a6b6939ac9600603de039d0e294f6d052a64a15dd08c</id>
-    <title>12.03.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/LR582171023114893.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b44c9457d646a03325f3e666e5338fa7d339c6bd350c9bd9f8fa86767ec884ff</id>
-    <title>13.03.2026</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/SPA177338817547.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b3a365909aa918ee732f974a843c2cb4984ea78a8eff48591ef0e0944b3377bf</id>
-    <title>29.03.2023</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lr168006611013.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2023</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b38c4cf3a0a89195b5fa908be0076e1f4d4115c9deb42d18320748ece87ee501</id>
-    <title>30.08.2019</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/notice84639.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
   </entry>
 </feed>
