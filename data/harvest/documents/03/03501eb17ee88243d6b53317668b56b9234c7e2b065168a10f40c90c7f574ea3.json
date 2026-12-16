@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "03501eb17ee88243d6b53317668b56b9234c7e2b065168a10f40c90c7f574ea3",
   "url": "https://cohsem.nic.in/docs/Notice/formSubmission2425.pdf",
@@ -15,12 +15,13 @@
   "pages": 1,
   "chars": 0,
   "ocr": true,
+  "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-10-17T15:05:52+05:30"
+  "fetched": "2026-12-16T16:21:04+05:30"
  },
  "kind": "advertisement",
  "warnings": [
-  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "page 1: OCR failed (no result after 300s)",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }
