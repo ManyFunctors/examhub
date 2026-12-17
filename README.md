@@ -9,7 +9,7 @@ ExamHub tracks recruitment, admission and eligibility exams: central and state, 
 <!-- stats:start -->
 | | |
 |---|---|
-| Exam pages | 328 |
+| Exam pages | 329 |
 | Exams in the catalogue | 1,028 |
 | Conducting bodies | 463 |
 | Feeds crawled daily | 476 |
