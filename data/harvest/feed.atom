@@ -2,7 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-17T04:00:44+05:30</updated>
+  <updated>2026-12-17T09:11:35+05:30</updated>
+  <entry>
+    <id>urn:sha256:ed4a56a53631dd3f4648fbe8d3f97d7b0af69ffa58fca3db6f62692deba83346</id>
+    <title>Recruitment &amp; Assessment Centre (RAC), DRDO invites application for the appointment of Chairperson Advertisement No 158 Published Date 11/08/2026 Start Date 11/08/2026 End Date 07/09/2026 View More</title>
+    <link href="http://drdo.gov.in/drdo/en/offerings/vacancies/recruitment-assessment-centre-rac-drdo-invites-application-appointment"/>
+    <updated>2026-12-17T09:11:35+05:30</updated>
+    <category term="in-drdo-rac-scientist"/>
+    <summary>in-drdo-rac-scientist · notification · in-drdo-rac-scientist/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:27910ef0e596bcf00b01a647fb7bac42ca0724c9fa9d6f882dfd743d5ab63f66</id>
+    <title>Result of Provisionally Selected DRDO RAs &amp; JRFs through Interviews held during 15-24 July 2026 at INMAS Delhi… Advertisement No INMAS/RAC/1774/JRF-Interview-1/2026 Published Date 17/08/2026 Start Date 17/08/2026 End Date 16/09/2026 View More</title>
+    <link href="http://drdo.gov.in/drdo/en/offerings/vacancies/result-provisionally-selected-drdo-ras-jrfs-through-interviews-held-during-15"/>
+    <updated>2026-12-17T09:11:35+05:30</updated>
+    <category term="in-drdo-rac-scientist"/>
+    <summary>in-drdo-rac-scientist · result · in-drdo-rac-scientist/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:ffb2a5ebe90799fa8adcc1b83401d508430d67708742c58ad70398bbbf179b11</id>
     <title>उत्तराखण्ड राज्य के राजकीय नर्सिंग कॉलेजों के अन्तर्गत असिस्टेन्ट प्रोफेसर (नर्सिंग) के रिक्त 16 पदों का अंतिम परीक्षा परिणाम (आंशिक संशोधन)</title>
@@ -1190,7 +1206,7 @@
   <entry>
     <id>urn:sha256:da4f02962b8725bbf7f26d787b119c343467f13c47d7d10a7f9cef17e8c8b0a2</id>
     <title>2. Notice for recruitment to the post of Legal Assistant 2026 .</title>
-    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzQ2MzQzNw%3D%3D.d43a7bc546834c60082f8b3c5bda456fb9e38adcbf3a115b45439f06b073c2fe"/>
+    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzQ3NTk5Ng%3D%3D.a823a51dd222a0ea75e6b178f1b312dd1d46e60e9ec95e67053fe7adf8f14542"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · notification · cg-hc-staff/2026</summary>
@@ -1318,7 +1334,7 @@
   <entry>
     <id>urn:sha256:805a3cec609ed40d4f66098c172a8d2b6d2b26e3682478352a9a45f16492a98f</id>
     <title>Notice and Provisional eligible list PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTc0NjM2MzI%3D.33c14c6841365a40b067249ceb12a5e8a92f802af2f37c1e52f261c9c3c06c44"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTc0Nzc1ODM%3D.04cad185f8da44ebbd9cce57eb61e4af080b1c1180b35b48844315d981f9c3d8"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · application_status</summary>
@@ -2386,21 +2402,5 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:d9c2c614b4020fcd08df02b105808b75a095baf1141dd68934d51cfcc2c16138</id>
-    <title>08.11.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/LR3335173105672912.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:d99c2a76c6e9c38e48e0ab053bbe2a82031effb49eb1dbe041be3e85d9f5490e</id>
-    <title>26.07.2024</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/lr172199251988.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
   </entry>
 </feed>

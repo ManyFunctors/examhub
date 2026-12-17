@@ -21,7 +21,7 @@
 {"final_url": "https://asseb.in/", "id": "https://asseb.in/", "refs": ["body:as-asseb"], "since": "2026-10-17T11:34:22+05:30", "state": "ok", "status": 200, "title": "Welcome to Assam State School Education Board (ASSEB)"}
 {"final_url": "https://astu.ac.in/", "id": "https://astu.ac.in/", "refs": ["body:as-astu"], "since": "2026-10-17T11:34:22+05:30", "state": "ok", "status": 200, "title": "Assam Science and Technology University - Home"}
 {"final_url": "https://ayush.gov.in/", "id": "https://ayush.gov.in/", "refs": ["body:in-ayush"], "since": "2026-10-17T11:34:22+05:30", "state": "ok", "status": 200, "title": "Moaayush"}
-{"final_url": "https://bankofbaroda.bank.in/", "id": "https://bankofbaroda.bank.in/", "refs": ["body:in-bob"], "since": "2026-12-13T17:15:42+05:30", "state": "ok", "status": 200, "title": "Bank of Baroda - Personal Banking, NetBanking, Corporate Banking, NRI Banking Services Online"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://bankofbaroda.bank.in/", "refs": ["body:in-bob"], "since": "2026-12-17T10:22:45+05:30", "state": "error"}
 {"final_url": "https://bankofindia.bank.in/", "id": "https://bankofindia.bank.in/", "refs": ["body:in-boi"], "since": "2026-10-17T11:34:24+05:30", "state": "blocked", "status": 403, "title": "Just a moment..."}
 {"final_url": "https://bankofmaharashtra.bank.in/", "id": "https://bankofmaharashtra.bank.in/", "refs": ["body:in-bom"], "since": "2026-10-17T11:34:26+05:30", "state": "ok", "status": 200, "title": "Bank of Maharashtra: Loans, Deposits, MSME, Govt. schemes"}
 {"error": "IgnoreRequest: Forbidden by robots.txt", "id": "https://bankofmaharashtra.bank.in/error404", "refs": ["body:in-bom"], "since": "2026-12-04T22:51:49+05:30", "state": "error"}
@@ -36,7 +36,7 @@
 {"final_url": "https://bosem.in/", "id": "https://bosem.in/", "refs": ["body:mn-bosem"], "since": "2026-10-17T11:34:34+05:30", "state": "ok", "status": 200, "title": "Home::BSEM, Manipur"}
 {"final_url": "https://bpsc.bihar.gov.in/", "id": "https://bpsc.bihar.gov.in/", "refs": ["body:br-bpsc"], "since": "2026-10-17T11:34:36+05:30", "state": "ok", "status": 200, "title": "Home - Bihar Public Service Commission"}
 {"final_url": "https://bpssc.bihar.gov.in/", "id": "https://bpssc.bihar.gov.in/", "refs": ["body:br-bpssc"], "since": "2026-10-17T11:34:39+05:30", "state": "ok", "status": 200, "title": "Bihar Police Sub-Ordinate Service Commission : BPSSC."}
-{"error": "DownloadTimeoutError: Getting https://bse.ap.gov.in/ took longer than 30.0 seconds.", "id": "https://bse.ap.gov.in/", "refs": ["body:ap-bseap"], "since": "2026-10-17T11:54:35+05:30", "state": "error"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://bse.ap.gov.in/", "refs": ["body:ap-bseap"], "since": "2026-10-17T11:54:35+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://bse.telangana.gov.in/", "refs": ["body:tg-bse"], "since": "2026-10-17T11:54:35+05:30", "state": "error"}
 {"final_url": "https://bseh.org.in/", "id": "https://bseh.org.in/", "refs": ["body:hr-bseh"], "since": "2026-10-17T11:34:41+05:30", "state": "ok", "status": 200, "title": "Board of School Education Haryana, Bhiwani"}
 {"final_url": "https://bseodisha.ac.in/", "id": "https://bseodisha.ac.in/", "refs": ["body:od-bse"], "since": "2026-10-17T11:34:42+05:30", "state": "blocked", "status": 403, "title": "Just a moment..."}
@@ -51,7 +51,7 @@
 {"final_url": "https://centralbank.bank.in/en", "id": "https://centralbank.bank.in/", "refs": ["body:in-central-bank"], "since": "2026-10-17T11:54:08+05:30", "state": "ok", "status": 200, "title": "Welcome to Central Bank of India | Central Bank of India"}
 {"final_url": "https://cetcell.mahacet.org/", "id": "https://cetcell.mahacet.org/", "refs": ["body:mh-cet-cell"], "since": "2026-10-17T11:35:12+05:30", "state": "ok", "status": 200, "title": "Home - State Common Entrance Test Cell"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://cetonline.karnataka.gov.in/kea/", "refs": ["body:ka-kea"], "since": "2026-10-17T11:54:37+05:30", "state": "error"}
-{"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: cets.apsche.ap.gov.in.", "id": "https://cets.apsche.ap.gov.in/", "refs": ["body:ap-apsche"], "since": "2026-12-16T17:43:24+05:30", "state": "error"}
+{"final_url": "https://cets.apsche.ap.gov.in/APSCHE/APSCHEHome.aspx", "id": "https://cets.apsche.ap.gov.in/", "refs": ["body:ap-apsche"], "since": "2026-12-17T10:03:24+05:30", "state": "ok", "status": 200, "title": "APCETs"}
 {"final_url": "https://cewacor.nic.in/", "id": "https://cewacor.nic.in/", "refs": ["body:in-cwc"], "since": "2026-10-23T06:05:42+05:30", "state": "ok", "status": 200, "title": "CWC - Central Warehousing Corporation"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://cgbse.nic.in/", "refs": ["body:cg-cgbse"], "since": "2026-10-17T11:54:38+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://cgpolice.gov.in/", "refs": ["body:cg-police"], "since": "2026-10-17T11:54:38+05:30", "state": "error"}
@@ -70,7 +70,7 @@
 {"final_url": "https://csab.nic.in/", "id": "https://csab.nic.in/", "refs": ["body:in-csab"], "since": "2026-10-17T11:36:03+05:30", "state": "ok", "status": 200, "title": "CENTRAL SEAT ALLOCATION BOARD (CSAB) | India"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://csauk.ac.in/", "refs": ["body:up-csau"], "since": "2026-10-17T11:54:49+05:30", "state": "error"}
 {"final_url": "https://csbc.bihar.gov.in/", "id": "https://csbc.bihar.gov.in/", "refs": ["body:br-csbc"], "since": "2026-10-29T09:08:39+05:30", "state": "ok", "status": 200, "title": "CSBC Website"}
-{"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: cse.ap.gov.in.", "id": "https://cse.ap.gov.in/", "refs": ["body:ap-cse"], "since": "2026-12-16T17:44:37+05:30", "state": "error"}
+{"final_url": "https://cse.ap.gov.in/", "id": "https://cse.ap.gov.in/", "refs": ["body:ap-cse"], "since": "2026-12-17T10:02:28+05:30", "state": "ok", "status": 200, "title": "Home page"}
 {"final_url": "https://csirnet.nta.nic.in/", "id": "https://csirnet.nta.nic.in/", "refs": ["exam:in-csir-net"], "since": "2026-10-17T11:36:10+05:30", "state": "ok", "status": 200, "title": "Council of Scientific and Industrial Research | CSIR | India"}
 {"final_url": "https://ctet.nic.in/", "id": "https://ctet.nic.in/", "refs": ["exam:in-ctet"], "since": "2026-10-17T11:36:39+05:30", "state": "ok", "status": 200, "title": "Central Teacher Eligibility Test | CTET | India"}
 {"final_url": "https://cuet.nta.nic.in/", "id": "https://cuet.nta.nic.in/", "refs": ["exam:in-cuet-ug"], "since": "2026-10-17T11:54:21+05:30", "state": "ok", "status": 200, "title": "COMMON UNIVERSITY ENTRANCE TEST (CUET-UG) 2025 | CUET-UG 2025 | India"}
@@ -86,7 +86,7 @@
 {"final_url": "https://dsssb.delhi.gov.in/", "id": "https://dsssb.delhi.gov.in/", "refs": ["body:dl-dsssb"], "since": "2026-10-29T09:09:18+05:30", "state": "ok", "status": 200, "title": "Home | Delhi Subordinate Services Selection Board"}
 {"final_url": "https://dte.goa.gov.in/", "id": "https://dte.goa.gov.in/", "refs": ["body:ga-dte"], "since": "2026-12-04T09:14:53+05:30", "state": "ok", "status": 200, "title": "Home | DIRECTORATE OF TECHNICAL EDUCATION, Government of Goa, India"}
 {"error": "IgnoreRequest: Forbidden by robots.txt", "id": "https://dte.mponline.gov.in/", "refs": ["body:mp-dte"], "since": "2026-10-17T11:36:40+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://dtet.odisha.gov.in/", "refs": ["body:od-scte"], "since": "2026-10-23T06:28:08+05:30", "state": "error"}
+{"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://dtet.odisha.gov.in/", "refs": ["body:od-scte"], "since": "2026-10-23T06:28:08+05:30", "state": "error"}
 {"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://educationrecruitmentboard.com/", "refs": ["body:pb-erb"], "since": "2026-10-17T11:54:53+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://energy.rajasthan.gov.in/rvunl", "refs": ["body:rj-rvunl"], "since": "2026-12-04T09:33:37+05:30", "state": "error"}
 {"final_url": "https://engineersindia.com/", "id": "https://engineersindia.com/", "refs": ["body:in-eil"], "since": "2026-10-17T11:36:46+05:30", "state": "ok", "status": 200, "title": "EIL – Global Engineering Consultancy Offering Total Energy Solutions"}
@@ -115,11 +115,11 @@
 {"final_url": "https://hcmimphal.nic.in/", "id": "https://hcmimphal.nic.in/", "refs": ["body:mn-hc"], "since": "2026-10-17T11:37:58+05:30", "state": "ok", "status": 200, "title": "High Court of Manipur at Imphal"}
 {"final_url": "https://hcraj.nic.in/hcraj/", "id": "https://hcraj.nic.in/", "refs": ["body:rj-hc"], "since": "2026-10-17T11:54:39+05:30", "state": "ok", "status": 200, "title": "Rajasthan High Court ~"}
 {"final_url": "https://highcourt.cg.gov.in/", "id": "https://highcourt.cg.gov.in/", "refs": ["body:cg-hc"], "since": "2026-10-17T11:38:05+05:30", "state": "ok", "status": 200, "title": "High Court of Chhattisgarh"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://highcourtchd.gov.in/", "refs": ["body:ch-phhc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
+{"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://highcourtchd.gov.in/", "refs": ["body:ch-phhc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
 {"final_url": "https://highcourtofuttarakhand.gov.in/", "id": "https://highcourtofuttarakhand.gov.in/", "refs": ["body:uk-hc"], "since": "2026-10-17T11:38:10+05:30", "state": "ok", "status": 200, "title": "Homepage | High Court of Uttarakhand | at Nainital | India"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hpbose.org/", "refs": ["body:hp-hpbose"], "since": "2026-12-13T17:36:59+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hphighcourt.nic.in/", "refs": ["body:hp-hc"], "since": "2026-12-13T17:36:59+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hppsc.hp.gov.in/", "refs": ["body:hp-hppsc"], "since": "2026-12-13T17:37:03+05:30", "state": "error"}
+{"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: hppsc.hp.gov.in.", "id": "https://hppsc.hp.gov.in/", "refs": ["body:hp-hppsc"], "since": "2026-12-13T17:37:03+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hprca.hp.gov.in/", "refs": ["body:hp-hprca"], "since": "2026-12-13T17:37:04+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hpsc.gov.in/", "refs": ["body:hr-hpsc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
 {"final_url": "https://hssc.gov.in/", "id": "https://hssc.gov.in/", "refs": ["body:hr-hssc"], "since": "2026-10-17T11:38:20+05:30", "state": "ok", "status": 200, "title": "Haryana Staff Selection Commission"}
@@ -130,7 +130,7 @@
 {"final_url": "https://icmai.in/", "id": "https://icmai.in/", "refs": ["body:in-icmai"], "since": "2026-10-17T11:38:24+05:30", "state": "ok", "status": 200, "title": "ICMAI - The Institute of Cost Accountants of India"}
 {"final_url": "https://iimcat.ac.in/per/g06/pub/32842/ASM/WebPortal/1/index.html?32842@@1@@1", "id": "https://iimcat.ac.in/", "refs": ["body:in-iims"], "since": "2026-10-17T11:54:40+05:30", "state": "ok", "status": 200, "title": "CAT 2026"}
 {"final_url": "https://www.iisc.ac.in/", "id": "https://iisc.ac.in/", "refs": ["body:in-iisc"], "since": "2026-10-17T11:54:43+05:30", "state": "ok", "status": 200, "title": "Indian Institute of Science"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://indianairforce.nic.in/", "refs": ["body:in-iaf"], "since": "2026-10-17T11:55:13+05:30", "state": "error"}
+{"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://indianairforce.nic.in/", "refs": ["body:in-iaf"], "since": "2026-10-17T11:55:13+05:30", "state": "error"}
 {"final_url": "https://indianbank.bank.in/en/", "id": "https://indianbank.bank.in/", "refs": ["body:in-indian-bank"], "since": "2026-10-17T11:54:51+05:30", "state": "ok", "status": 200, "title": "Personal & Home Loan - Digital Banking Services - Indian Bank"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281", "refs": ["body:in-rrb"], "since": "2026-12-04T09:34:01+05:30", "state": "error"}
 {"error": "HttpError: Ignoring non-200 response", "id": "https://iocl.com/", "refs": ["body:in-iocl"], "since": "2026-10-17T11:38:33+05:30", "state": "error"}
@@ -162,7 +162,7 @@
 {"error": "DownloadFailedError: [<twisted.python.failure.Failure twisted.web.http_headers.InvalidHeaderName: b'x-xss-protection '>]", "id": "https://kpsc.kar.nic.in/", "refs": ["body:ka-kpsc"], "since": "2026-10-17T11:55:35+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://kseab.karnataka.gov.in/", "refs": ["body:ka-kseab"], "since": "2026-10-17T11:55:37+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://ksp.karnataka.gov.in/", "refs": ["body:ka-ksp"], "since": "2026-10-17T11:55:37+05:30", "state": "error"}
-{"final_url": "https://kvs.gov.in", "id": "https://kvsangathan.nic.in/", "refs": ["body:in-kvs"], "since": "2026-12-16T18:06:45+05:30", "state": "blocked", "status": 503, "title": "503 Service Temporarily Unavailable"}
+{"final_url": "https://kvs.gov.in", "id": "https://kvsangathan.nic.in/", "refs": ["body:in-kvs"], "since": "2026-12-17T10:23:44+05:30", "state": "redirected", "status": 200, "title": "के. वि. सं. - केन्द्रीय विद्यालय संगठन, भारत सरकार | भारत"}
 {"final_url": "https://ladakh.gov.in/", "id": "https://ladakh.gov.in/", "refs": ["body:la-admin"], "since": "2026-10-17T11:40:21+05:30", "state": "ok", "status": 200, "title": "Homepage | The Administration of Union Territory of Ladakh | Administration of Union Territory of Ladakh | India"}
 {"final_url": "https://lakshadweep.gov.in/", "id": "https://lakshadweep.gov.in/", "refs": ["body:ld-admin"], "since": "2026-10-17T11:40:26+05:30", "state": "ok", "status": 200, "title": "Lakshadweep | Official Website of Administration of Lakshadweep | India"}
 {"final_url": "https://lbscentre.kerala.gov.in/", "id": "https://lbscentre.kerala.gov.in/", "refs": ["body:kl-lbs"], "since": "2026-10-17T11:40:31+05:30", "state": "ok", "status": 200, "title": "LBS Centre for Science & Technology - Govt. of Kerala Undertaking"}
@@ -218,7 +218,7 @@
 {"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: niperjee.in.", "id": "https://niperjee.in/", "refs": ["body:in-niper"], "since": "2026-10-17T11:55:32+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://npcc.gov.in/", "refs": ["body:in-npcc"], "since": "2026-10-17T11:56:03+05:30", "state": "error"}
 {"final_url": "https://npsc.nagaland.gov.in/", "id": "https://npsc.nagaland.gov.in/", "refs": ["body:nl-npsc"], "since": "2026-10-17T11:55:35+05:30", "state": "ok", "status": 200, "title": "NPSC :: Nagaland Public Service Commission"}
-{"final_url": "https://nssb.nagaland.gov.in/", "id": "https://nssb.nagaland.gov.in/", "refs": ["body:nl-nssb"], "since": "2026-12-13T17:23:16+05:30", "state": "ok", "status": 200, "title": "NSSB: Nagaland |"}
+{"error": "DownloadTimeoutError: Getting https://nssb.nagaland.gov.in/ took longer than 30.0 seconds.", "id": "https://nssb.nagaland.gov.in/", "refs": ["body:nl-nssb"], "since": "2026-12-17T10:24:23+05:30", "state": "error"}
 {"final_url": "https://nta.ac.in/", "id": "https://nta.ac.in/", "refs": ["body:in-nta"], "since": "2026-10-17T11:42:02+05:30", "state": "ok", "status": 200, "title": "National Testing Agency"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://odishapolice.gov.in/", "refs": ["body:od-police"], "since": "2026-10-17T11:56:04+05:30", "state": "error"}
 {"final_url": "https://ojee.nic.in/", "id": "https://ojee.nic.in/", "refs": ["body:od-ojee"], "since": "2026-10-17T11:42:11+05:30", "state": "ok", "status": 200, "title": "Odisha Joint Entrance Examination (OJEE) | India"}
@@ -255,7 +255,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://recindia.com", "refs": ["body:in-rec"], "since": "2026-10-17T11:58:35+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://recindia.nic.in/", "refs": ["body:in-rec"], "since": "2026-12-04T09:35:03+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://recruitment.itbpolice.nic.in/", "refs": ["body:in-itbp"], "since": "2026-10-17T11:56:15+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://recruitment.py.gov.in/", "refs": ["body:py-dpar"], "since": "2026-10-17T11:56:21+05:30", "state": "error"}
+{"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://recruitment.py.gov.in/", "refs": ["body:py-dpar"], "since": "2026-10-17T11:56:21+05:30", "state": "error"}
 {"error": "DownloadFailedError: [<twisted.python.failure.Failure twisted.internet.error.ConnectionLost: Connection to the other side was lost in a non-clean fashion: Connection lost.>]", "id": "https://rect.crpf.gov.in/", "refs": ["body:in-crpf"], "since": "2026-10-17T11:56:23+05:30", "state": "error"}
 {"final_url": "https://rectt.bsf.gov.in/", "id": "https://rectt.bsf.gov.in/", "refs": ["body:in-bsf"], "since": "2026-10-17T11:43:47+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://rimc.gov.in/", "refs": ["body:in-rimc"], "since": "2026-10-17T11:56:23+05:30", "state": "error"}
@@ -299,7 +299,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://tpsc.tripura.gov.in/", "refs": ["body:tr-tpsc"], "since": "2026-10-17T11:56:53+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://trb.tn.gov.in/", "refs": ["body:tn-trb"], "since": "2026-10-17T11:56:53+05:30", "state": "error"}
 {"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: trbt.tripura.gov.in.", "id": "https://trbt.tripura.gov.in/", "refs": ["body:tr-trbt"], "since": "2026-10-17T11:56:34+05:30", "state": "error"}
-{"error": "DownloadTimeoutError: Getting https://treirb.telangana.gov.in/ took longer than 30.0 seconds.", "id": "https://treirb.telangana.gov.in/", "refs": ["body:tg-treirb"], "since": "2026-10-17T11:57:04+05:30", "state": "error"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://treirb.telangana.gov.in/", "refs": ["body:tg-treirb"], "since": "2026-10-17T11:57:04+05:30", "state": "error"}
 {"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: tripurapolice.gov.in.", "id": "https://tripurapolice.gov.in/", "refs": ["body:tr-police"], "since": "2026-10-17T11:56:34+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://tshc.gov.in/", "refs": ["body:tg-hc"], "since": "2026-10-23T06:30:29+05:30", "state": "error"}
 {"final_url": "https://ubse.uk.gov.in/", "id": "https://ubse.uk.gov.in/", "refs": ["body:uk-ubse"], "since": "2026-10-17T11:46:38+05:30", "state": "ok", "status": 200, "title": "Homepage | Uttrakhand Vidyalayee Siksha Parishad Ramnagar Nainital | India"}
@@ -365,7 +365,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.forests.tn.gov.in/", "refs": ["body:tn-forest"], "since": "2026-10-17T11:57:30+05:30", "state": "error"}
 {"final_url": "https://www.freejobalert.com/", "id": "https://www.freejobalert.com/", "refs": ["body:in-freejobalert"], "since": "2026-10-23T06:21:16+05:30", "state": "ok", "status": 200, "title": "Free Job Alert 2026: Latest Govt Jobs & Sarkari Naukri | FreeJobAlert.Com"}
 {"final_url": "https://www.gailonline.com/", "id": "https://www.gailonline.com/", "refs": ["body:in-gail"], "since": "2026-10-17T11:48:53+05:30", "state": "ok", "status": 200, "title": "GAIL India Limited"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.gbshse.info/", "refs": ["body:ga-gbshse"], "since": "2026-12-14T18:10:21+05:30", "state": "error"}
+{"error": "IgnoreRequest: Forbidden by robots.txt", "id": "https://www.gbshse.info/", "refs": ["body:ga-gbshse"], "since": "2026-12-14T18:10:21+05:30", "state": "error"}
 {"final_url": "https://www.gicre.in/en/", "id": "https://www.gicre.in/", "refs": ["body:in-gic-re"], "since": "2026-10-17T11:57:05+05:30", "state": "ok", "status": 200, "title": "Home | General Insurance Corporation of India"}
 {"final_url": "https://www.gseb.org/", "id": "https://www.gseb.org/", "refs": ["body:gj-gseb"], "since": "2026-12-12T19:38:43+05:30", "state": "ok", "status": 200, "title": "Gujarat Secondary and Higher Secondary Education Board, Gandhinagar"}
 {"final_url": "https://gsi.gov.in:443/", "id": "https://www.gsi.gov.in/", "refs": ["body:in-gsi"], "since": "2026-10-17T11:57:06+05:30", "state": "ok", "status": 200, "title": "GSI - Geological Survey of India | Ministry of Mines, Govt. of India"}
@@ -441,7 +441,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.punjabpolice.gov.in/", "refs": ["body:pb-police"], "since": "2026-10-17T11:57:43+05:30", "state": "error"}
 {"final_url": "https://www.rashtriyamilitaryschools.edu.in/", "id": "https://www.rashtriyamilitaryschools.edu.in/", "refs": ["body:in-rms"], "since": "2026-12-04T09:29:33+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
 {"final_url": "https://www.rbi.org.in/", "id": "https://www.rbi.org.in/", "refs": ["body:in-rbi"], "since": "2026-12-12T19:40:47+05:30", "state": "ok", "status": 200, "title": "Home | Official website of Reserve Bank of India"}
-{"final_url": "https://www.rcfltd.com/", "id": "https://www.rcfltd.com/", "refs": ["body:in-rcf"], "since": "2026-12-14T18:03:57+05:30", "state": "ok", "status": 200, "title": "Rashtriya Chemicals and Fertilizers Limited"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.rcfltd.com/", "refs": ["body:in-rcf"], "since": "2026-12-17T10:26:06+05:30", "state": "error"}
 {"final_url": "https://www.rites.com/", "id": "https://www.rites.com/", "refs": ["body:in-rites"], "since": "2026-10-17T11:51:17+05:30", "state": "ok", "status": 200, "title": "RITES || THE INFRASTRUCTURE PEOPLE"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.rrbahmedabad.gov.in/", "refs": ["body:in-rrb-ahmedabad"], "since": "2026-10-17T11:57:45+05:30", "state": "error"}
 {"final_url": "https://www.rrbald.gov.in/", "id": "https://www.rrbald.gov.in/", "refs": ["body:in-rrb-prayagraj"], "since": "2026-10-17T11:51:21+05:30", "state": "not_found", "status": 404, "title": "Not Found"}
@@ -470,7 +470,7 @@
 {"final_url": "https://www.sidbi.in/en/", "id": "https://www.sidbi.in/en/", "refs": ["body:in-sidbi"], "since": "2026-10-17T11:53:38+05:30", "state": "ok", "status": 200, "title": "Home - Small Industries Development Bank of India"}
 {"error": "IgnoreRequest: Forbidden by robots.txt", "id": "https://www.siu.edu.in/", "refs": ["body:in-symbiosis"], "since": "2026-12-16T00:09:01+05:30", "state": "error"}
 {"final_url": "https://www.slat-test.org/", "id": "https://www.slat-test.org/", "refs": ["exam:in-slat"], "since": "2026-10-17T11:53:36+05:30", "state": "ok", "status": 200, "title": "SLAT 2027 - Symbiosis Law Entrance Exam (Official Site)"}
-{"final_url": "https://www.sletne.org/", "id": "https://www.sletne.org/", "refs": ["body:as-slet-ne"], "since": "2026-12-16T18:02:10+05:30", "state": "ok", "status": 200, "title": "SLET NE"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.sletne.org/", "refs": ["body:as-slet-ne"], "since": "2026-12-17T10:26:36+05:30", "state": "error"}
 {"final_url": "https://www.snaptest.org/", "id": "https://www.snaptest.org/", "refs": ["exam:in-snap"], "since": "2026-10-17T11:53:39+05:30", "state": "ok", "status": 200, "title": "SNAP 2026 - Symbiosis M.B.A. Entrance Exam Registration [Official Site]"}
 {"final_url": "https://www.srmist.edu.in/", "id": "https://www.srmist.edu.in/", "refs": ["body:in-srmist"], "since": "2026-10-17T11:53:41+05:30", "state": "ok", "status": 200, "title": "SRM Institute of Science & Technology - Learn. Leap. Lead."}
 {"final_url": "https://www.telanganaset.org/", "id": "https://www.telanganaset.org/", "refs": ["body:tg-ou"], "since": "2026-10-17T11:53:42+05:30", "state": "not_found", "status": 404, "title": "Not Found"}
