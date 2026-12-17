@@ -5,8 +5,8 @@
  "body": "dl-nlud",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 4,
- "documents_in_cycle": 4,
+ "documents": 5,
+ "documents_in_cycle": 5,
  "fields": {
   "fee": {
    "value": [
@@ -78,11 +78,21 @@
      "kind": "corrigendum",
      "page": 1
     }
+   },
+   "registration_open": {
+    "date": "2026-08-07",
+    "source": {
+     "notice": "7ce1e68b0e7da76d3cccb1964bd090d576315191393e8f35aafe4250fc52b353",
+     "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027.pdf",
+     "title": "23-07-2026 AILET 2027 Notification",
+     "kind": "schedule",
+     "page": 1
+    }
    }
   },
   "apply": {
    "value": {
-    "from": null,
+    "from": "2026-08-07",
     "until": "2026-11-13"
    },
    "source": {

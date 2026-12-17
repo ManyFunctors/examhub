@@ -1,0 +1,27 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "15c91b793fd61e964c2718d56666487d39bb1718842b2b23bbb3982ba476c07c",
+  "url": "https://meghealth.gov.in/news/2026-12-17-MBBS-PIMC-Provisonal seat Allotment letter.pdf",
+  "title": "Provisional Seat Allotment Letter",
+  "body": "ml-health",
+  "exam": "ml-health-admission-counselling",
+  "feed": "ml-health/home",
+  "published": "2026-12-17",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "4921cad9bf040bcb2f016f6e048fc026e3879d4bf537fdbf1b2ea4d0a3be1c1c",
+  "bytes": 1925035,
+  "pages": 2,
+  "chars": 2,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-18T01:33:44+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

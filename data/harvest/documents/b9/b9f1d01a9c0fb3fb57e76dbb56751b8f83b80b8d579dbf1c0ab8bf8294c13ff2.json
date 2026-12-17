@@ -1,0 +1,27 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "b9f1d01a9c0fb3fb57e76dbb56751b8f83b80b8d579dbf1c0ab8bf8294c13ff2",
+  "url": "https://meghealth.gov.in/news/2026-12-17-MBBS-PIMC-OFFICE ORDER.pdf",
+  "title": "Office Order",
+  "body": "ml-health",
+  "exam": "ml-health-admission-counselling",
+  "feed": "ml-health/home",
+  "published": "2026-12-17",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "78e07a724e6054c5c3252ddeb280308776bac43ea79d7c990623c608cf7f3573",
+  "bytes": 1234394,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-18T01:33:48+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
