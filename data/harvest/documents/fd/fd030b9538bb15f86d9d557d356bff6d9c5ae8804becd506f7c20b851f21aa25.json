@@ -1,0 +1,34 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "fd030b9538bb15f86d9d557d356bff6d9c5ae8804becd506f7c20b851f21aa25",
+  "url": "https://nationallawuniversitydelhi.in/notification/Master_Guidelines_for_conducting_Written_Examination_for_Persons_with_Benchmark_Disabilities_2027.pdf",
+  "title": "3-11-2026 Guidelines for Persons with Disabilities (PwDs) Appearing in AILET 2027",
+  "body": "dl-nlud",
+  "exam": "dl-ailet",
+  "feed": "dl-nlud/home",
+  "published": "2026-12-17",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "fa6a4998152c873223773b27170d1599b8500e7045d8f4020835432e6a36eca6",
+  "bytes": 1534459,
+  "pages": 15,
+  "chars": 14589,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-18T04:57:17+05:30"
+ },
+ "kind": "corrigendum",
+ "exam": {
+  "duration": {
+   "value": "3 examination is less than an hour, then the duration of the compensatory time should be allowed on pro-rata basis",
+   "page": 12
+  }
+ },
+ "links": {
+  "other": [
+   "https://depwd.gov.in/en/document-category/guidelines/"
+  ]
+ }
+}
