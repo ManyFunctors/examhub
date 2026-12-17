@@ -295,7 +295,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://slprb.ap.gov.in/UI/recruitments.aspx'
+link_official_page = 'https://slprb.ap.gov.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
@@ -307,11 +307,11 @@ link_apply         = 'unknown'
   document_title     = 'SLPRB AP PC DRIVERANDMECHANIC Notification 2026'
 
   [[links.documents]]
-  document_type      = 'other'
+  document_type      = 'notification'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://slprb.ap.gov.in/'
-  document_archive   = 'http://web.archive.org/web/20230323200335/https://slprb.ap.gov.in/'
+  document_url       = 'https://slprb.ap.gov.in/UI/recruitments.aspx'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

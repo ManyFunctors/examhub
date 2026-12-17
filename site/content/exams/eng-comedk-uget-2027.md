@@ -129,7 +129,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2027-05-08
+    to           = 'unknown'
+    status       = 'confirmed'
     change       = 'none'
     changed_from = 'none'
 
@@ -297,17 +299,31 @@ training_offered_for          = 'unknown'
 [links]
 link_official_page = 'https://www.comedk.org/'
 link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/1022/97617/login.html'
-documents          = []
+
+  [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf'
+  document_archive   = 'not_archived'
+  document_title     = 'for Notification of COMEDK UGET 2027 Exam Date'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-09-27T19:36:16+05:30
+provenance_last_checked = 2026-12-17T07:26:54+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'none'
   evidence_document = 'https://www.comedk.org/'
   evidence_page     = 0
   evidence_words    = 'nothing extracted'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam.from'
+  evidence_document = 'https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf'
+  evidence_page     = 1
+  evidence_words    = 'exam date 2027-05-08'
   evidence_method   = 'rule'
 +++
