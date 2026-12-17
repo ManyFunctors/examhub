@@ -1,0 +1,38 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "f60b9c9a71fe40f9a7a743b8e22bdc5dae550ab72c36e64effc9e5f42c2e0840",
+  "url": "https://hcmimphal.nic.in/Documents/system assistant notification_0001.pdf",
+  "title": "Notification regarding for written examination for the post of System Assistant which is schedule to be held on 27-12-2026.",
+  "body": "mn-hc",
+  "exam": "mn-hc-staff",
+  "feed": "mn-hc/recruitment",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "5c5a0d843d0a55a4e7b7036a98d8a354c13bf8d3e851a83d85d3facb4bbad7a2",
+  "bytes": 174652,
+  "pages": 1,
+  "chars": 1104,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-17T11:13:41+05:30"
+ },
+ "kind": "schedule",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-27",
+   "evidence": "HCMEST/A-96/2023/Estt/ 2g 4\\ b : it is hereby informed to all concerned that the Admit Cards for the System Assistant Written Examination, 2025, which is scheduled to be held on 27.12.2026 (Sunday), can be downloaded from the official websi",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.hcmimphal.nic.in"
+  ]
+ },
+ "summary": {
+  "exam_date": "2026-12-27"
+ }
+}

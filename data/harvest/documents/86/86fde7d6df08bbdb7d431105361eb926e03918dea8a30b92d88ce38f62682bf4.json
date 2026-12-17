@@ -1,0 +1,62 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "86fde7d6df08bbdb7d431105361eb926e03918dea8a30b92d88ce38f62682bf4",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R4.pdf",
+  "title": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/home",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "51ceb0d07a40f825114eaee34008534de3500817d2cc8483aea975f8161f0102",
+  "bytes": 419137,
+  "pages": 5,
+  "chars": 8052,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-17T11:13:41+05:30"
+ },
+ "kind": "advertisement",
+ "unmapped_classes": [
+  {
+   "label": "RCG",
+   "page": 5
+  },
+  {
+   "label": "DQ",
+   "page": 5
+  }
+ ],
+ "vacancies": {
+  "total": 20,
+  "by_category": {
+   "Unreserved": 20,
+   "SC": 0,
+   "ST": 0,
+   "EWS": 0,
+   "br:EBC": 0,
+   "br:BC": 0
+  },
+  "rows": [
+   {
+    "label": "OpenSeats / College & Hospital Patna , / REPERTORY",
+    "total": 4,
+    "by_category": {
+     "Unreserved": 4,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 4
+   }
+  ],
+  "from": "table"
+ },
+ "summary": {
+  "vacancies": 20
+ }
+}

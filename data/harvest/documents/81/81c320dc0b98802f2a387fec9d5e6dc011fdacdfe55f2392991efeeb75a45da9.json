@@ -1,0 +1,25 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "81c320dc0b98802f2a387fec9d5e6dc011fdacdfe55f2392991efeeb75a45da9",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32dbf21633f03afcf882eaf10e4b5caca/uploads/2026/12/202612161519908414.pdf",
+  "title": "Press Note HS & Inter Board Exam 2027 Schedule",
+  "body": "uk-ubse",
+  "exam": "uk-ubse-class-12",
+  "feed": "uk-ubse/home",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "1998b888ea882f82cf69cf94a505865131c7999857b057a62d744ff170a04dfb",
+  "bytes": 279200,
+  "pages": 1,
+  "chars": 1160,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-17T11:13:45+05:30"
+ },
+ "kind": "schedule",
+ "warnings": [
+  "text layer is Hindi in a legacy font and unreadable: 1 of 1 pages (from page 1); an English edition of the notice is needed to read it"
+ ]
+}
