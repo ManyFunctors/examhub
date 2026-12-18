@@ -5,8 +5,8 @@
  "body": "dl-nlud",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 6,
- "documents_in_cycle": 6,
+ "documents": 7,
+ "documents_in_cycle": 7,
  "fields": {
   "fee": {
    "value": [
@@ -70,14 +70,15 @@
     }
    },
    "registration_deadline": {
-    "date": "2026-11-13",
+    "date": "2026-12-28",
     "source": {
-     "notice": "1378cf6c5da6082d3b1a1df919e527d77a8b162dc886e90132c476265004866d",
-     "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf",
-     "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
-     "kind": "corrigendum",
+     "notice": "bb690c7aed19165e0552f86cf834c939ef5efe2ebaef048996c5fc24e07edcce",
+     "url": "https://nationallawuniversitydelhi.in/notification/Counselling_Invitees_AILET_2027.pdf",
+     "title": "18-12-2026 AILET 2027 : Counselling Invite Notification",
+     "kind": "result",
      "page": 1
-    }
+    },
+    "alternatives": 1
    },
    "registration_open": {
     "date": "2026-08-07",
@@ -93,13 +94,13 @@
   "apply": {
    "value": {
     "from": "2026-08-07",
-    "until": "2026-11-13"
+    "until": "2026-12-28"
    },
    "source": {
-    "notice": "1378cf6c5da6082d3b1a1df919e527d77a8b162dc886e90132c476265004866d",
-    "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Extension.pdf",
-    "title": "11-11-2026 Deadline extended for submission of applications - AILET 2027",
-    "kind": "corrigendum",
+    "notice": "bb690c7aed19165e0552f86cf834c939ef5efe2ebaef048996c5fc24e07edcce",
+    "url": "https://nationallawuniversitydelhi.in/notification/Counselling_Invitees_AILET_2027.pdf",
+    "title": "18-12-2026 AILET 2027 : Counselling Invite Notification",
+    "kind": "result",
     "page": 1
    }
   },

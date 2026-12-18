@@ -137,7 +137,7 @@
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "ch-police-constable"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "ch-teacher-recruitment"}
 {"cycle": null, "documents": 1, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "eligibility", "selection"], "id": "dh-direct-recruitment"}
-{"cycle": "2027", "documents": 6, "gaps": ["exam_pattern"], "id": "dl-ailet"}
+{"cycle": "2027", "documents": 7, "gaps": ["exam_pattern"], "id": "dl-ailet"}
 {"cycle": null, "documents": 0, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "dl-cet-polytechnic"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "dl-dmrc-recruitment"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "dl-dsssb-combined"}
@@ -151,7 +151,7 @@
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "dl-hc-staff"}
 {"cycle": null, "documents": 0, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "dl-ipu-cet"}
 {"cycle": "2026", "documents": 4, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "dl-jmi-entrance"}
-{"cycle": "2026", "documents": 4, "gaps": ["apply", "exam_date"], "id": "dl-jnu-phd"}
+{"cycle": "2026", "documents": 5, "gaps": ["apply", "exam_date"], "id": "dl-jnu-phd"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "dl-police-mts"}
 {"cycle": null, "documents": 0, "gaps": ["exam_date"], "id": "ga-gbshse-class-10"}
 {"cycle": null, "documents": 0, "gaps": ["exam_date"], "id": "ga-gbshse-class-12"}
@@ -568,7 +568,7 @@
 {"cycle": null, "documents": 0, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "in-tifr-gs"}
 {"cycle": "2027", "documents": 1, "gaps": ["fee"], "id": "in-uceed"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "in-uco-recruitment"}
-{"cycle": "2026-12", "documents": 91, "gaps": [], "id": "in-ugc-net"}
+{"cycle": "2026-12", "documents": 93, "gaps": [], "id": "in-ugc-net"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "in-uiic-ao"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "in-uiic-assistant"}
 {"cycle": "2026", "documents": 11, "gaps": ["fee", "age"], "id": "in-union-bank-recruitment"}
@@ -942,7 +942,7 @@
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-hc-staff"}
 {"cycle": null, "documents": 1, "gaps": ["apply", "exam_date", "fee", "exam_pattern"], "id": "uk-jeep"}
 {"cycle": null, "documents": 1, "gaps": ["exam_date"], "id": "uk-ubse-class-10"}
-{"cycle": "2027", "documents": 8, "gaps": ["exam_date"], "id": "uk-ubse-class-12"}
+{"cycle": "2027", "documents": 9, "gaps": ["exam_date"], "id": "uk-ubse-class-12"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ubter-recruitment"}
 {"cycle": "2026", "documents": 3, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukmssb-recruitment"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukpsc-ae"}

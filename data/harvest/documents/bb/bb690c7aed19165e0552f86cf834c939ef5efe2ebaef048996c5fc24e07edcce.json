@@ -1,0 +1,42 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "bb690c7aed19165e0552f86cf834c939ef5efe2ebaef048996c5fc24e07edcce",
+  "url": "https://nationallawuniversitydelhi.in/notification/Counselling_Invitees_AILET_2027.pdf",
+  "title": "18-12-2026 AILET 2027 : Counselling Invite Notification",
+  "body": "dl-nlud",
+  "exam": "dl-ailet",
+  "feed": "dl-nlud/home",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "b20350ee7c1863882916b0a451e74664dd082889c69bf34597837a4c55817f8c",
+  "bytes": 61007,
+  "pages": 2,
+  "chars": 4980,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-18T21:01:09+05:30"
+ },
+ "kind": "result",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-12-28",
+   "evidence": "Eligible candidates are required to complete their online counselling registration on or before December 28, 2026",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "links": {
+  "other": [
+   "https://nationallawuniversitydelhi.in/notification/Counselling_Notification_B.A.LL.B.(Hons_2027).pdf",
+   "https://nationallawuniversitydelhi.in/notification/Counelling_Notification_LL.M._Programme_2027.pdf",
+   "https://nationallawuniversitydelhi.in"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2026-12-28"
+  }
+ }
+}
