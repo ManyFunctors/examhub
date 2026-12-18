@@ -2,7 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-18T21:00:17+05:30</updated>
+  <updated>2026-12-19T01:32:03+05:30</updated>
+  <entry>
+    <id>urn:sha256:ddad7fb0f6b8754c9bf18b7bd620177c137dab90de231a53b3f8c47f628ec00c</id>
+    <title>18.11.2026</title>
+    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/acradmit179499972270.pdf"/>
+    <updated>2026-12-19T01:32:03+05:30</updated>
+    <category term="rj-hc-staff"/>
+    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:74f931c2eb5606b8782c47e0eaa224342496287fce8cbbd3972ad82f874b5b32</id>
+    <title>18.11.2026</title>
+    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/ASRins179499750229.pdf"/>
+    <updated>2026-12-19T01:32:03+05:30</updated>
+    <category term="rj-hc-staff"/>
+    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:f2f254595ab426004d2608eb182c062e832d2d8e8dc01085d1a14689f5260abf</id>
     <title>Indian Navy INCET 01/2025 Updated Answer Key</title>
@@ -2070,7 +2086,7 @@
   <entry>
     <id>urn:sha256:da4f02962b8725bbf7f26d787b119c343467f13c47d7d10a7f9cef17e8c8b0a2</id>
     <title>3. Notice for recruitment to the post of Legal Assistant 2026 .</title>
-    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzYxMTAzMA%3D%3D.b2b286ee5f4f8ce78374cfb02ee262731a1210b66556fa7103fad2adfa27d129"/>
+    <link href="https://highcourt.cg.gov.in/noti/view_file_noti.php?token=MzgyMjZ8MTc5NzYyNzMzNQ%3D%3D.9ddfe43d0af9534ae78ba24e64ab0cdbea5fce469e2113ecf52059486f312702"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · notification · cg-hc-staff/2026</summary>
@@ -2198,7 +2214,7 @@
   <entry>
     <id>urn:sha256:805a3cec609ed40d4f66098c172a8d2b6d2b26e3682478352a9a45f16492a98f</id>
     <title>Notice and Provisional eligible list PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTc2MTEyNDg%3D.bb31c8cb4d2548c8b9cb3cb667ee7fba3c5a160742f000871e3a0798e1036412"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjIzfDE3OTc2Mjc1NDc%3D.65b195b4ea810c93ec5aaa81f80c2091a338d453c1122ac6c60718c481018d7b"/>
     <updated>2026-12-15T22:48:47+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · application_status</summary>
@@ -2386,21 +2402,5 @@
     <updated>2026-12-15T13:28:14+05:30</updated>
     <category term="rj-hc-staff"/>
     <summary>rj-hc-staff · other · rj-hc-staff/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:fb3df74cd35f7bc29ed9de01c82f6f578a07d6f9650e7973bee542bedbd84e68</id>
-    <title>03.09.2019</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/164299.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2019</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:fb270d8013c91e46d590833b5d078d8ee592826e446f093600e2a40f6daec8bd</id>
-    <title>13.04.2022</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/notice3.pdf"/>
-    <updated>2026-12-15T13:28:14+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2022</summary>
   </entry>
 </feed>
