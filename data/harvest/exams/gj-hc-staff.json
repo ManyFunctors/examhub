@@ -5,23 +5,43 @@
  "body": "gj-hc",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 5,
- "documents_in_cycle": 2,
+ "documents": 6,
+ "documents_in_cycle": 3,
  "fields": {
   "vacancies": {
    "value": {
-    "total": 4,
-    "evidence": "Details of vacancies Reqistrar : vacancies:- 4 Existing:- 03 vacancies in DRTs at Kolkata*, Madurai, Chennai' Anticipated:- 01 vacancy in DRT at Cuttack and any unforeseen vacancies Assis nt Reqistrar : vacanci :- 02 Existing:- 01 vacancy i",
-    "page": 2,
-    "from": "text"
+    "total": 237,
+    "rows": [
+     {
+      "label": "Transl ator (Group-C) / RC/1304/2026 (TR)",
+      "total": 6,
+      "page": 1
+     },
+     {
+      "label": "English Stenograph er (Grad e-II) (Group-C) / RC/1304/2026 (ES2)",
+      "total": 99,
+      "page": 1
+     },
+     {
+      "label": "English Stenograph er (Grad e-II) (Group-B) / RC/1434/2026 (ES2)",
+      "total": 74,
+      "page": 1
+     },
+     {
+      "label": "ી ્ટે ્ર ગજરાત સનોગાફર ુ (Grad e-II) (Group-B) / RC/1434/2026 (GS2)",
+      "total": 58,
+      "page": 1
+     }
+    ],
+    "from": "table"
    },
    "source": {
-    "notice": "370c2ef4dd0462583708e80cf512cfe1baac00ada06e624b37740a041a3275b1",
-    "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Image_3819.pdf",
-    "title": "Filling up of existing, anticipated and unforeseen vacancies upto 31 .12.2026 for the post of Registrar, Assistant Registrar and Recovery Officer on deputation basis in Debts Recovery Appellate Tribunals (DRATS) and Debts Recovery Tribunals (DRTs) under Department of Financial Services, Ministry of Finance",
-    "kind": "advertisement",
-    "page": 2
-   }
+    "notice": "662e66ff7f88c1be4703788f40a65c761dcb105f6b6033cb3b3cece795bec791",
+    "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_18_420.pdf",
+    "title": "Brief Advertisement for the Posts of Translator and English Stenographer Grade-II on the Establishment of the High Court of Gujarat & English Stenographer Grade-II and Gujarati Stenographer Grade-II on the establishments of the District Judiciary, Industrial Courts and Labour Courts in the State of Gujarat [No.RC/1304/202(TR-ES2) & No.RC/1434/2026 (ES2-GS2)]",
+    "kind": "advertisement"
+   },
+   "alternatives": 1
   },
   "dates": {
    "age_as_on": {
@@ -56,6 +76,15 @@
     "title": "Filling up of existing, anticipated and unforeseen vacancies upto 31 .12.2026 for the post of Registrar, Assistant Registrar and Recovery Officer on deputation basis in Debts Recovery Appellate Tribunals (DRATS) and Debts Recovery Tribunals (DRTs) under Department of Financial Services, Ministry of Finance",
     "kind": "advertisement",
     "page": 2
+   }
+  },
+  "advertisement_no": {
+   "value": "Vacancies",
+   "source": {
+    "notice": "662e66ff7f88c1be4703788f40a65c761dcb105f6b6033cb3b3cece795bec791",
+    "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_18_420.pdf",
+    "title": "Brief Advertisement for the Posts of Translator and English Stenographer Grade-II on the Establishment of the High Court of Gujarat & English Stenographer Grade-II and Gujarati Stenographer Grade-II on the establishments of the District Judiciary, Industrial Courts and Labour Courts in the State of Gujarat [No.RC/1304/202(TR-ES2) & No.RC/1434/2026 (ES2-GS2)]",
+    "kind": "advertisement"
    }
   },
   "eligibility": {
