@@ -1,0 +1,52 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "251b498d13f1b82cca5603ee38c419b05adb2d0fb3f4fa1b5e54766d473966bb",
+  "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612191979988806.pdf",
+  "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+  "body": "in-nta",
+  "exam": "in-ugc-net",
+  "feed": "in-nta/ugcnet",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "d8a80eea0dc0d5161cfdf12fd4e599da2af32bf29d3df6f20bd22e79454b5b81",
+  "bytes": 497786,
+  "pages": 1,
+  "chars": 2937,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-19T19:44:05+05:30"
+ },
+ "kind": "schedule",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-18",
+   "evidence": "PUBLIC NOTICE NATIONAL TESTING AGENCY PUBLIC NOTICE",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "PUBLIC NOTICE NATIONAL TESTING AGENCY PUBLIC NOTICE",
+   "key": "exam_date",
+   "date": "2026-12-18",
+   "page": 1
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.nta.gov.in"
+  ]
+ },
+ "summary": {
+  "exam_date": "2026-12-18"
+ }
+}

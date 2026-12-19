@@ -5,8 +5,8 @@
  "body": "in-nta",
  "purpose": "eligibility",
  "cycle": "2026-12",
- "documents": 93,
- "documents_in_cycle": 13,
+ "documents": 95,
+ "documents_in_cycle": 15,
  "fields": {
   "fee": {
    "value": [
@@ -70,7 +70,7 @@
      "kind": "schedule",
      "page": 1
     },
-    "alternatives": 6
+    "alternatives": 8
    },
    "payment_deadline": {
     "date": "2026-11-01",
