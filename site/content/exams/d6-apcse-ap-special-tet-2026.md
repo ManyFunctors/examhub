@@ -302,7 +302,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://cse.ap.gov.in/'
-link_apply         = 'unknown'
+link_apply         = 'https://cse.ap.gov.in/'
 documents          = []
 
 # ═══ provenance (never shown) ════════════════════════════════════════
