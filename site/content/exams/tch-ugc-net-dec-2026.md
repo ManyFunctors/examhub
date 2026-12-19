@@ -398,6 +398,14 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
   document_title     = 'Public Notice regarding Subject-wise Scheduled of UGC-NET June 2026 Examination'
 
   [[links.documents]]
+  document_type      = 'schedule'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = 'Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.'
+  document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'press_release'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -424,7 +432,7 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-17T07:26:58+05:30
+provenance_last_checked = 2026-12-19T05:40:54+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'fee.rows'

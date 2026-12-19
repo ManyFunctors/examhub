@@ -292,20 +292,14 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'unknown'
+link_official_page = 'https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/'
 link_apply         = 'unknown'
-
-  [[links.documents]]
-  document_type      = 'notification'
-  document_stage     = 'all'
-  document_published = 'unknown'
-  document_url       = 'https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/'
-  document_archive   = 'not_archived'
+documents          = []
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-12-17T07:26:12+05:30
-provenance_last_checked = 2026-12-17T07:26:12+05:30
+provenance_last_checked = 2026-12-19T05:40:08+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].exam'

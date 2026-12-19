@@ -300,14 +300,15 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications'
-link_apply         = 'https://applications-psc.ap.gov.in/'
+link_apply         = 'https://portal-psc.ap.gov.in/LoginApplication'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://portal-psc.ap.gov.in/LoginApplication'
-  document_archive   = 'http://web.archive.org/web/20260815121515/https://portal-psc.ap.gov.in/LoginApplication'
+  document_url       = 'https://applications-psc.ap.gov.in/'
+  document_archive   = 'http://web.archive.org/web/20261010122152/https://applications-psc.ap.gov.in/'
+  document_title     = '(Published on 30/10/2025)'
 
   [[links.documents]]
   document_type      = 'other'
@@ -319,7 +320,7 @@ link_apply         = 'https://applications-psc.ap.gov.in/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-10T14:51:34+05:30
+provenance_last_checked = 2026-12-19T05:40:54+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'
