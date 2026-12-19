@@ -299,7 +299,7 @@ documents          = []
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-12-10T14:45:36+05:30
-provenance_last_checked = 2026-12-19T05:37:23+05:30
+provenance_last_checked = 2026-12-20T03:39:34+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].exam'
