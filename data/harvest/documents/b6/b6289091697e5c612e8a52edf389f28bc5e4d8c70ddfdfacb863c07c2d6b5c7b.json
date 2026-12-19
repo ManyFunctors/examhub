@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "b6289091697e5c612e8a52edf389f28bc5e4d8c70ddfdfacb863c07c2d6b5c7b",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32dbf21633f03afcf882eaf10e4b5caca/uploads/2026/12/20261219343900341.pdf",
+  "title": "Inter Rank 20 Hindi",
+  "body": "uk-ubse",
+  "exam": "uk-ubse-class-12",
+  "feed": "uk-ubse/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "69f9b69d1d928b8440224b1746460d8039fa73560a2ebf662e143db1c3c7399c",
+  "bytes": 5788002,
+  "pages": 22,
+  "chars": 42,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-19T23:56:33+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
