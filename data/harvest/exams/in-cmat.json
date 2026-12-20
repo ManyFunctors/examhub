@@ -4,9 +4,9 @@
  "name": "Common Management Admission Test",
  "body": "in-nta",
  "purpose": "admission",
- "cycle": "2026",
- "documents": 21,
- "documents_in_cycle": 7,
+ "cycle": "2027",
+ "documents": 23,
+ "documents_in_cycle": 2,
  "fields": {
   "eligibility": {
    "value": {
@@ -57,5 +57,5 @@
   "fee",
   "exam_pattern"
  ],
- "older_documents": 14
+ "older_documents": 21
 }
