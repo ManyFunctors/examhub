@@ -1,0 +1,193 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "3a994ec4aa8be6b6f49776baeb61b95d7e691603d4dfe23b9cf9cbf812f5bf4c",
+  "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf",
+  "title": "Detailed Advertisement for the Posts of English Stenographer Grade-II on the Establishments of the District Judiciary, Industrial Courts and Labour Courts in the State of Gujarat. [No.RC/1434/2026 (ES2)]",
+  "body": "gj-hc",
+  "exam": "gj-hc-staff",
+  "feed": "gj-hc/recruitment",
+  "published": "2026-12-21",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "f9534243a22992ca4820f6758563d5af55b738109e6cc39aef75368a8f4de94e",
+  "bytes": 114741,
+  "pages": 11,
+  "chars": 23541,
+  "ocr": false,
+  "indic_share": 0.01,
+  "fetched": "2026-12-22T05:22:52+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "RC/1434/2026",
+ "dates": {
+  "registration_open": {
+   "date": "2026-12-28",
+   "evidence": "Starting d ate f orsub missionofOnlineApplication",
+   "page": 1,
+   "from": "table"
+  },
+  "exam_date": {
+   "date": "2027-02-21",
+   "evidence": "EliminationTest(Objective Type-MCQs)",
+   "page": 1,
+   "from": "table"
+  },
+  "registration_deadline": {
+   "date": "2027-01-20",
+   "provisional": true,
+   "evidence": "(as on the last date for submitting Online Application i.e. 20/01/2027) Essential Educational Qualifications  [document-level hedge: TENTATIVE Schedule]",
+   "page": 2,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2027-01-20",
+   "provisional": true,
+   "evidence": "AGE LIMITS : (as on the last date | (as on the last date for submitting Online Application i.e. 20/01/2027) Essential Educational Qualifications  [document-level hedge: TENTATIVE Schedule]",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Starting d ate f orsub missionofOnlineApplication",
+   "key": "registration_open",
+   "date": "2026-12-28",
+   "page": 1
+  },
+  {
+   "event": "Cl osing d ate f or sub missionofOnline Application",
+   "date": "2027-01-20",
+   "page": 1
+  },
+  {
+   "event": "EliminationTest(Objective Type-MCQs)",
+   "key": "exam_date",
+   "date": "2027-02-21",
+   "page": 1
+  }
+ ],
+ "vacancies": {
+  "total": 148,
+  "by_category": {
+   "PwBD": 6
+  },
+  "rows": [
+   {
+    "label": "DistrictJudiciary",
+    "total": 73,
+    "by_category": {
+     "PwBD": 3
+    },
+    "page": 1
+   },
+   {
+    "label": "IndustrialCourts& LabourCourts",
+    "total": 1,
+    "by_category": {
+     "PwBD": 0
+    },
+    "page": 1
+   },
+   {
+    "label": "T otal*",
+    "total": 74,
+    "by_category": {
+     "PwBD": 3
+    },
+    "page": 1
+   }
+  ],
+  "from": "table"
+ },
+ "age": {
+  "limits": [
+   {
+    "min": 21,
+    "max": 40,
+    "evidence": "(as on the last date for submitting Online Application i.e. 20/01/2027) (a) A Candidate applying for the said post, shall not be less than 21 years and not more than 40 years of age",
+    "page": 2
+   }
+  ],
+  "as_on": "2027-01-20"
+ },
+ "pay": [
+  {
+   "low": 44900,
+   "high": 142400,
+   "text": "₹44,900–142,400",
+   "evidence": "Stenography / Skill Test In the Month of March/April, 2027 Viva-voce Test (Oral Interview) In the Month of June, 2027 The High Court of Gujarat invites ‘Online Applications’, from the eligible candidates, for filling up 73 vacant posts of English Stenographer Grade-II (Group-B) on the…",
+   "page": 1
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Postgraduate",
+   "Graduate",
+   "Class 12",
+   "Class 10"
+  ],
+  "clauses": [
+   {
+    "text": "In case of SEBC/EWS Candidates, while applying Online, the Candidate should possess a VALID Non- Creamy Layer Certificate or EWS Certificate, as the case may be, issued by the Competent Authority of the State of Gujarat",
+    "page": 7
+   },
+   {
+    "text": "(iii) Educational qualifications i.e. all Mark-sheets and Certificates of SSC, HSC, Graduation, Post Graduation, as per requirement / applicable",
+    "page": 8
+   }
+  ]
+ },
+ "selection": [
+  "Written examination",
+  "Skill / trade test",
+  "Interview"
+ ],
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 4
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  },
+  "duration": {
+   "value": "Duration of the Test shall be 120 Minutes",
+   "page": 4
+  }
+ },
+ "links": {
+  "apply": [
+   "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/HOWTOAPPLY.pdf"
+  ],
+  "other": [
+   "https://gujarathighcourt.nic.in/",
+   "http://hc-ojas.gujarat.gov.in/",
+   "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/SBIePayDocumentation.pdf",
+   "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/CommonGeneralInstructions.pdf",
+   "https://hc-ojas.gujarat.gov.in/"
+  ]
+ },
+ "summary": {
+  "vacancies": 148,
+  "apply": {
+   "from": "2026-12-28",
+   "until": "2027-01-20"
+  },
+  "exam_date": "2027-02-21",
+  "age": {
+   "min": 21,
+   "max": 40
+  },
+  "pay": "₹44,900–142,400",
+  "education": [
+   "Postgraduate",
+   "Graduate",
+   "Class 12",
+   "Class 10"
+  ],
+  "selection": "Written examination → Skill / trade test → Interview"
+ }
+}
