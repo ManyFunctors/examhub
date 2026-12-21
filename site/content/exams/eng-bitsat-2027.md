@@ -295,14 +295,27 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://www.bitsadmission.com/'
-link_apply         = 'https://www.bits-pilani.ac.in/bitsat/'
-documents          = []
+link_official_page = 'https://admissions.bits-pilani.ac.in/FD/FD.html'
+link_apply         = 'unknown'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://www.bits-pilani.ac.in/bitsat/'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://www.bitsadmission.com/'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-09-27T19:36:16+05:30
+provenance_last_checked = 2026-12-21T05:55:36+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'none'

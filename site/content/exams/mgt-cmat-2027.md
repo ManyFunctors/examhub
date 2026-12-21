@@ -308,10 +308,18 @@ link_apply         = 'https://cmat.nta.nic.in/'
   document_archive   = 'http://web.archive.org/web/20261025232648/https://nta.ac.in/Download/Notice/Examcalendar.pdf'
   document_title     = 'Examcalendar'
 
+  [[links.documents]]
+  document_type      = 'press_release'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = 'Extension of last date for submission of Online Applications for Common Management Admission Test…'
+  document_url       = 'https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf'
+  document_archive   = 'not_archived'
+
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:24+05:30
+provenance_last_checked = 2026-12-21T05:55:37+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].exam'
