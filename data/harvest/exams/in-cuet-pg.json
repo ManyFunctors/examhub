@@ -5,12 +5,108 @@
  "body": "in-nta",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 43,
- "documents_in_cycle": 2,
- "fields": {},
+ "documents": 44,
+ "documents_in_cycle": 3,
+ "fields": {
+  "dates": {
+   "admit_card_from": {
+    "date": "2027-02-23",
+    "source": {
+     "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+     "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+     "kind": "schedule",
+     "page": 1
+    }
+   },
+   "correction_window": {
+    "date": "2027-01-18",
+    "source": {
+     "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+     "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+     "kind": "schedule",
+     "page": 1
+    }
+   },
+   "exam_date": {
+    "date": "2027-02-10",
+    "source": {
+     "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+     "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+     "kind": "schedule",
+     "page": 1
+    }
+   },
+   "payment_deadline": {
+    "date": "2027-01-11",
+    "source": {
+     "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+     "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+     "kind": "schedule",
+     "page": 1
+    }
+   },
+   "registration_deadline": {
+    "date": "2027-01-11",
+    "provisional": true,
+    "source": {
+     "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+     "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+     "kind": "schedule",
+     "page": 1
+    }
+   },
+   "registration_open": {
+    "date": "2027-01-15",
+    "source": {
+     "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+     "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+     "kind": "schedule",
+     "page": 1
+    }
+   }
+  },
+  "apply": {
+   "value": {
+    "from": "2027-01-15",
+    "until": "2027-01-11"
+   },
+   "source": {
+    "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+    "kind": "schedule",
+    "page": 1
+   }
+  },
+  "exam_date": {
+   "value": "2027-02-10",
+   "source": {
+    "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+    "kind": "schedule",
+    "page": 1
+   }
+  },
+  "apply_links": {
+   "value": [
+    "https://nta.gov.in/exams/cuet-pg"
+   ],
+   "source": {
+    "notice": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+    "kind": "schedule"
+   }
+  }
+ },
  "gaps": [
-  "apply",
-  "exam_date",
   "fee",
   "eligibility",
   "exam_pattern"

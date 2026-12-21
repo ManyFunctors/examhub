@@ -1,0 +1,124 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "0b3fbbc71327f4e8694c7e1ce93df1f0e61433ccc1d74e8f69a92bae45620277",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+  "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+  "body": "in-nta",
+  "exam": "in-cuet-pg",
+  "feed": "in-nta/home",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "d49c151bda49142e16e86e05ae640fab764339b3609515bbf9b6c6367d59838b",
+  "bytes": 658530,
+  "pages": 3,
+  "chars": 4987,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-21T23:07:13+05:30"
+ },
+ "kind": "schedule",
+ "dates": {
+  "payment_deadline": {
+   "date": "2027-01-11",
+   "evidence": "2027(up to 11:50 PM) Last Date for successful transaction of application fee (through Credit /Debit Card/Net Banking/UPI)",
+   "page": 1,
+   "from": "table"
+  },
+  "registration_open": {
+   "date": "2027-01-15",
+   "evidence": "Late submission of online application form with late fee of Rs. 500/- Submission of online application Form with Late",
+   "page": 1,
+   "from": "table"
+  },
+  "correction_window": {
+   "date": "2027-01-18",
+   "evidence": "Correction in the Particulars in the online Application Form",
+   "page": 1,
+   "from": "table"
+  },
+  "exam_date": {
+   "date": "2027-02-10",
+   "evidence": "Intimation of the cities of exam centres",
+   "page": 1,
+   "from": "table"
+  },
+  "admit_card_from": {
+   "date": "2027-02-23",
+   "evidence": "Downloading of the e-Admit Card from the NTA website",
+   "page": 1,
+   "from": "table"
+  },
+  "registration_deadline": {
+   "date": "2027-01-11",
+   "provisional": true,
+   "evidence": "Events Tentative Date(s) Online registration and submission of Application Form 21 December 2026 to 11 January 2027(up to 11:50 PM) Last Date for successful transaction of application fee (through Credit /Debit Card/Net Banking/UPI) 11 Janu",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "schedule": [
+  {
+   "event": "2027(up to 11:50 PM) Last Date for successful transaction of application fee (through Credit /Debit Card/Net Banking/UPI)",
+   "key": "payment_deadline",
+   "date": "2027-01-11",
+   "page": 1
+  },
+  {
+   "event": "Late submission of online application form with late fee of Rs. 500/- Submission of online application Form with Late",
+   "key": "registration_open",
+   "date": "2027-01-15",
+   "page": 1
+  },
+  {
+   "event": "Correction in the Particulars in the online Application Form",
+   "key": "correction_window",
+   "date": "2027-01-18",
+   "page": 1
+  },
+  {
+   "event": "Intimation of the cities of exam centres",
+   "key": "exam_date",
+   "date": "2027-02-10",
+   "page": 1
+  },
+  {
+   "event": "Downloading of the e-Admit Card from the NTA website",
+   "key": "admit_card_from",
+   "date": "2027-02-23",
+   "page": 1
+  },
+  {
+   "event": "Date of Examination",
+   "key": "exam_date",
+   "date": "2027-03-02",
+   "page": 1
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "links": {
+  "apply": [
+   "https://nta.gov.in/exams/cuet-pg"
+  ],
+  "other": [
+   "tel:011-40759000",
+   "https://nta.gov.in/",
+   "tel:01169227700",
+   "http://www.nta.gov.in/",
+   "https://www.nta.gov.in"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "from": "2027-01-15",
+   "until": "2027-01-11"
+  },
+  "exam_date": "2027-02-10"
+ }
+}
