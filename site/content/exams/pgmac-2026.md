@@ -318,7 +318,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://bceceboard.bihar.gov.in/pdf_Seat/UGAAC26_SM_R6.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261221030054/https://bceceboard.bihar.gov.in/pdf_Seat/UGAAC26_SM_R6.pdf'
   document_title     = 'Seat Matrix of UGMAC[AYUSH]-2026 Stray Vacancy Round-III'
 
   [[links.documents]]

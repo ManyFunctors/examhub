@@ -432,7 +432,7 @@ link_apply         = 'https://ugcnet.nta.nic.in/'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-21T05:55:40+05:30
+provenance_last_checked = 2026-12-22T08:24:31+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'fee.rows'

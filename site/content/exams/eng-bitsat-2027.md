@@ -295,21 +295,14 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://admissions.bits-pilani.ac.in/FD/FD.html'
-link_apply         = 'unknown'
+link_official_page = 'https://www.bitsadmission.com/'
+link_apply         = 'https://www.bits-pilani.ac.in/bitsat/'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://www.bits-pilani.ac.in/bitsat/'
-  document_archive   = 'not_archived'
-
-  [[links.documents]]
-  document_type      = 'other'
-  document_stage     = 'all'
-  document_published = 'unknown'
-  document_url       = 'https://www.bitsadmission.com/'
+  document_url       = 'https://admissions.bits-pilani.ac.in/FD/FD.html'
   document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
