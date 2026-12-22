@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "exam": "in-kvs-recruitment",
+ "name": "KVS Teaching and Non-Teaching Recruitment",
+ "body": "in-kvs",
+ "purpose": "recruitment",
+ "cycle": "2025",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "advertisement_no": {
+   "value": "01/2025",
+   "source": {
+    "notice": "4e7ad3dbfa1cde3fee2c602316e79feeeb6c2b93dc07f7aaa4eed052c0928adc",
+    "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf",
+    "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत KVS में TGT (शारीरिक एवं स्वास्थ्य शिक्षा) तथा NVS में TGT (शारीरिक शिक्षा – महिला एवं पुरुष) पदों हेतु चयन पैनल। नई",
+    "kind": "notice"
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "apply",
+  "exam_date",
+  "fee",
+  "age",
+  "pay",
+  "eligibility",
+  "selection"
+ ],
+ "older_documents": 0
+}
