@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "aad09cbad185bd86480f147fda90f7e8a4e2d1e22b5effdea7eed98954aabea7",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612221466224312.pdf",
+  "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) – 2027 (Session 1)",
+  "body": "in-nta",
+  "exam": "in-jee-main",
+  "feed": "in-nta/jeemain",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "d973b11c312fe03edf049b79f8c1be819ca7ae98c3828410a99fbfaa49b66ff4",
+  "bytes": 445963,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-22T17:26:33+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
