@@ -1,0 +1,43 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "c8f501e135da67528206b37497b6547a0eb526fd7623e928b253af04d8e03b2b",
+  "url": "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2010-12-2026.pdf",
+  "title": "10 Dec 2026 Police Recruitment — Press Release",
+  "body": "tg-tgprb",
+  "exam": "tg-tgprb-constable",
+  "feed": "tg-tgprb/home",
+  "published": "2026-12-20",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "7747e76972a2183fe968b504c14fdd80b25de125707d0d632023104529b9792d",
+  "bytes": 297600,
+  "pages": 2,
+  "chars": 5536,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-22T12:12:29+05:30"
+ },
+ "kind": "advertisement",
+ "vacancies": {
+  "total": 7112,
+  "evidence": "As per our announcement dated 17th September 2026, the Preliminary Written Test of the recruitment process of 7,112 vacancies of SCT PC Civil and / or equivalent posts concerning the Notification issued on 29th July 2026 will be held on 20t",
+  "page": 1,
+  "from": "text"
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 2
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.tgprb.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 7112
+ }
+}

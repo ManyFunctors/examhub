@@ -5,9 +5,25 @@
  "body": "tg-tgprb",
  "purpose": "recruitment",
  "cycle": "2026-12",
- "documents": 5,
- "documents_in_cycle": 1,
+ "documents": 7,
+ "documents_in_cycle": 3,
  "fields": {
+  "vacancies": {
+   "value": {
+    "total": 7112,
+    "evidence": "Preliminary Written Test for the Recruitment to the Posts of SCT PCs Civil and / or equivalent Posts whose 7,112 vacancies were notified by the Telangana State Level Police Recruitment Board on 29 th July 2026 has been successfully conducte",
+    "page": 1,
+    "from": "text"
+   },
+   "source": {
+    "notice": "9192ef7dd98939e3e9c5bf13dac3915a57cc7c212d323a8c03daec58139d2145",
+    "url": "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2020-12-2026.pdf",
+    "title": "20 Dec 2026 Police Recruitment — Press Release",
+    "kind": "advertisement",
+    "page": 1
+   },
+   "alternatives": 1
+  },
   "dates": {
    "exam_date": {
     "date": "2026-11-29",
@@ -32,7 +48,6 @@
   }
  },
  "gaps": [
-  "vacancies",
   "apply",
   "fee",
   "age",

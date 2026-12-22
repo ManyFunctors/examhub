@@ -1,0 +1,168 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "9d1210d32f58270715c63d710fcc804d61f147001fdb2a00b84df09942edd56e",
+  "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_392.pdf",
+  "title": "Detailed Advertisement for the Posts of Translator on the Establishment of the High Court of Gujarat. [No.RC/1304/2026(TR)]",
+  "body": "gj-hc",
+  "exam": "gj-hc-staff",
+  "feed": "gj-hc/recruitment",
+  "published": "2026-12-21",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "370987a71e67dffdee88fdc399f3448f0ff3bb7f1e0e01f468fbb79c3bf6b5f6",
+  "bytes": 79572,
+  "pages": 10,
+  "chars": 17140,
+  "ocr": false,
+  "indic_share": 0.01,
+  "fetched": "2026-12-22T12:12:23+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "RC/1304/2026",
+ "dates": {
+  "registration_open": {
+   "date": "2026-12-28",
+   "evidence": "Starting d ate f or sub mission of Online Application",
+   "page": 1,
+   "from": "table"
+  },
+  "exam_date": {
+   "date": "2027-02-07",
+   "evidence": "Elimination Test (Objective T ype – MCQ s)",
+   "page": 1,
+   "from": "table"
+  },
+  "registration_deadline": {
+   "date": "2027-01-20",
+   "provisional": true,
+   "evidence": "Closing date for submission of Online Application 20/01/2027 (23:59 Hours)  [document-level hedge: TENTATIVE SCHEDULE]",
+   "page": 1,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2027-01-20",
+   "provisional": true,
+   "evidence": "AGE LIMIT : [As on the last date | Closing date for submission of Online Application 20/01/2027 (23:59 Hours)  [document-level hedge: TENTATIVE SCHEDULE]",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Starting d ate f or sub mission of Online Application",
+   "key": "registration_open",
+   "date": "2026-12-28",
+   "page": 1
+  },
+  {
+   "event": "Cl osing d ate f or sub mission of Online Application",
+   "date": "2027-01-20",
+   "page": 1
+  },
+  {
+   "event": "Elimination Test (Objective T ype – MCQ s)",
+   "key": "exam_date",
+   "date": "2027-02-07",
+   "page": 1
+  }
+ ],
+ "vacancies": {
+  "total": 6,
+  "rows": [
+   {
+    "total": 6,
+    "page": 1
+   }
+  ],
+  "from": "table"
+ },
+ "age": {
+  "limits": [
+   {
+    "min": 18,
+    "max": 35,
+    "evidence": "[As on the last date for submitting Online Application i.e. 20/01/2027] (i) A Candidate applying to the said posts, shall not be less than 18 years and not more than 35 years of age",
+    "page": 2
+   }
+  ],
+  "as_on": "2027-01-20"
+ },
+ "pay": [
+  {
+   "low": 35400,
+   "high": 112400,
+   "text": "₹35,400–112,400",
+   "evidence": "Translation Test In the month of March/April 2027 Viva-voce Test (Oral Interview) In the month of June 2027 The High Court of Gujarat invites ‘Online Applications’ from eligible Candidates for filling up 06 vacant posts of Translator, in the Pay Matrix of ₹35,400 - ₹1,12,400/- plus usual…",
+   "page": 1
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Postgraduate",
+   "Graduate",
+   "Class 12",
+   "Class 10"
+  ],
+  "clauses": [
+   {
+    "text": "In case of SEBC/EWS Candidates, while applying Online, the Candidate should possess a VALID Non-Creamy Layer Certificate or EWS Certificate as the case may be, issued by the Competent Authority of the State",
+    "page": 7
+   },
+   {
+    "text": "(iii) Educational Qualification : Mark-Sheets and Certificates of SSC, HSC & Educational Qualifications as stipulated in Para 2(A) above and Post Graduation (if any)",
+    "page": 8
+   }
+  ]
+ },
+ "selection": [
+  "Written examination",
+  "Interview"
+ ],
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 4
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  },
+  "duration": {
+   "value": "Duration of the Elimination Test (Objective Type-MCQs) shall be 120 Minutes",
+   "page": 4
+  }
+ },
+ "links": {
+  "apply": [
+   "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/HOWTOAPPLY.pdf"
+  ],
+  "other": [
+   "https://gujarathighcourt.nic.in/",
+   "https://hc-ojas.gujarat.gov.in/",
+   "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/SBIePayDocumentation.pdf",
+   "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/CommonGeneralInstructions.pdf"
+  ]
+ },
+ "summary": {
+  "vacancies": 6,
+  "apply": {
+   "from": "2026-12-28",
+   "until": "2027-01-20"
+  },
+  "exam_date": "2027-02-07",
+  "age": {
+   "min": 18,
+   "max": 35
+  },
+  "pay": "₹35,400–112,400",
+  "education": [
+   "Postgraduate",
+   "Graduate",
+   "Class 12",
+   "Class 10"
+  ],
+  "selection": "Written examination → Interview"
+ }
+}

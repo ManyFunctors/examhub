@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "exam": "tg-tgprb-app",
+ "name": "Telangana Assistant Public Prosecutor Recruitment",
+ "body": "tg-tgprb",
+ "purpose": "recruitment",
+ "cycle": "2026-10",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2026-10-17",
+    "source": {
+     "notice": "95f0127a04d7735b753b33ddb863f0a01eecca017aeba6f293c275516607593b",
+     "url": "https://www.tgprb.in/APP_PDF/Press%20Note%20for%20APP-25%20Selection%20dated%2017%20October%202026.pdf",
+     "title": "17 Oct 2026 APP — Press Release",
+     "kind": "result",
+     "page": 1
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2026-10-17",
+   "source": {
+    "notice": "95f0127a04d7735b753b33ddb863f0a01eecca017aeba6f293c275516607593b",
+    "url": "https://www.tgprb.in/APP_PDF/Press%20Note%20for%20APP-25%20Selection%20dated%2017%20October%202026.pdf",
+    "title": "17 Oct 2026 APP — Press Release",
+    "kind": "result",
+    "page": 1
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "apply",
+  "fee",
+  "age",
+  "pay",
+  "eligibility",
+  "selection"
+ ],
+ "older_documents": 0
+}

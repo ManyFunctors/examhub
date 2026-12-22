@@ -1,0 +1,46 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "95f0127a04d7735b753b33ddb863f0a01eecca017aeba6f293c275516607593b",
+  "url": "https://www.tgprb.in/APP_PDF/Press%20Note%20for%20APP-25%20Selection%20dated%2017%20October%202026.pdf",
+  "title": "17 Oct 2026 APP — Press Release",
+  "body": "tg-tgprb",
+  "exam": "tg-tgprb-app",
+  "feed": "tg-tgprb/home",
+  "published": "2026-12-20",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "a66eac2981203c354aabbd5af57f68149160cfe908218d550ad1517f93e87bcb",
+  "bytes": 298935,
+  "pages": 2,
+  "chars": 3403,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-22T12:12:26+05:30"
+ },
+ "kind": "result",
+ "dates": {
+  "exam_date": {
+   "date": "2026-10-17",
+   "evidence": "At the conclusion of the Certificates Verification conducted today (17th October 2026), 12 Female Candidates and 10 Male Candidates who satisfied all the requirements were found to fit in the vacancies notified - as per the considerations o",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 118,
+  "evidence": "APP-2025 RECRUITMENT - SELECTIONS ANNOUNCED In the Notification issued on 15th August 2025 seeking the direct recruitment for 118 vacancies of Assistant Public Prosecutors in Telangana State Prosecution Service, the process of selections ha",
+  "page": 1,
+  "from": "text"
+ },
+ "links": {
+  "other": [
+   "https://www.tgprb.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 118,
+  "exam_date": "2026-10-17"
+ }
+}
