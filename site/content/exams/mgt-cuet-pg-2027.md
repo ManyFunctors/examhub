@@ -83,7 +83,9 @@ service_posting_area                = 'none'
 city_slip_separate = 'unknown'
 
   [dates.application]
-  status       = 'not_announced'
+  from         = 2027-01-15
+  to           = 'unknown'
+  status       = 'confirmed'
   change       = 'none'
   changed_from = 'none'
 
@@ -130,7 +132,9 @@ city_slip_separate = 'unknown'
     changed_from = 'none'
 
     [dates.stages.exam]
-    status       = 'not_announced'
+    from         = 2027-02-10
+    to           = 'unknown'
+    status       = 'confirmed'
     change       = 'none'
     changed_from = 'none'
 
@@ -354,6 +358,14 @@ link_official_page = 'https://exams.nta.nic.in/cuet-pg/'
 link_apply         = 'unknown'
 
   [[links.documents]]
+  document_type      = 'notification'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf'
+  document_archive   = 'not_archived'
+  document_title     = 'Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to…'
+
+  [[links.documents]]
   document_type      = 'calendar'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -371,7 +383,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:24+05:30
+provenance_last_checked = 2026-12-22T08:24:28+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'fee.rows'
@@ -385,5 +397,19 @@ provenance_last_checked = 2026-10-22T14:28:24+05:30
   evidence_document = 'https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf'
   evidence_page     = 0
   evidence_words    = 'nothing extracted'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.application.from'
+  evidence_document = 'https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf'
+  evidence_page     = 1
+  evidence_words    = 'registration open 2027-01-15'
+  evidence_method   = 'rule'
+
+  [[provenance.evidence]]
+  evidence_field    = 'dates.stages[1].exam.from'
+  evidence_document = 'https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf'
+  evidence_page     = 1
+  evidence_words    = 'exam date 2027-02-10'
   evidence_method   = 'rule'
 +++
