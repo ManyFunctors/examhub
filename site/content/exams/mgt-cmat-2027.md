@@ -314,7 +314,7 @@ link_apply         = 'https://cmat.nta.nic.in/'
   document_published = 'unknown'
   document_title     = 'Extension of last date for submission of Online Applications for Common Management Admission Test…'
   document_url       = 'https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261222051711/https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
