@@ -5,9 +5,431 @@
  "body": "tg-tgpsc",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 1,
- "documents_in_cycle": 1,
+ "documents": 2,
+ "documents_in_cycle": 2,
  "fields": {
+  "vacancies": {
+   "value": {
+    "total": 196,
+    "by_category": {
+     "Unreserved": 100,
+     "OBC": 27,
+     "SC": 43,
+     "ST": 10,
+     "EWS": 8,
+     "PwBD-A": 8
+    },
+    "rows": [
+     {
+      "label": "ZONE 1 – (KALESHWARAM) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 2 – (BASARA) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 4 – (BHADRADRI) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 5 – (YADADRI) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 6 – (CHARMINAR) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 7 – (JOGULAMBA) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 17
+     },
+     {
+      "label": "ZONE 1 – (KALESHWARAM) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 2 – (BASARA) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 4 – (BHADRADRI) / -",
+      "total": 4,
+      "by_category": {
+       "Unreserved": 2,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 5 – (YADADRI) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 6 – (CHARMINAR) / -",
+      "total": 8,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 2,
+       "ST": 1,
+       "PwBD-A": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 7 – (JOGULAMBA) / -",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 18
+     },
+     {
+      "label": "ZONE 1 – (KALESHWARAM) / -",
+      "total": 11,
+      "by_category": {
+       "Unreserved": 4,
+       "EWS": 1,
+       "OBC": 2,
+       "SC": 2,
+       "ST": 1,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 2 – (BASARA) / -",
+      "total": 9,
+      "by_category": {
+       "Unreserved": 3,
+       "EWS": 1,
+       "OBC": 1,
+       "SC": 2,
+       "ST": 1,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+      "total": 17,
+      "by_category": {
+       "Unreserved": 6,
+       "EWS": 2,
+       "OBC": 3,
+       "SC": 3,
+       "ST": 2,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 4 – (BHADRADRI) / -",
+      "total": 14,
+      "by_category": {
+       "Unreserved": 6,
+       "EWS": 1,
+       "OBC": 3,
+       "SC": 2,
+       "ST": 1,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 5 – (YADADRI) / -",
+      "total": 14,
+      "by_category": {
+       "Unreserved": 6,
+       "EWS": 1,
+       "OBC": 3,
+       "SC": 2,
+       "ST": 1,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 6 – (CHARMINAR) / -",
+      "total": 14,
+      "by_category": {
+       "Unreserved": 6,
+       "EWS": 1,
+       "OBC": 3,
+       "SC": 2,
+       "ST": 1,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 7 – (JOGULAMBA) / -",
+      "total": 16,
+      "by_category": {
+       "Unreserved": 6,
+       "EWS": 1,
+       "OBC": 3,
+       "SC": 3,
+       "ST": 2,
+       "PwBD-A": 1
+      },
+      "page": 19
+     },
+     {
+      "label": "ZONE 1 – (KALESHWARAM) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 20
+     },
+     {
+      "label": "ZONE 2 – (BASARA) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 20
+     },
+     {
+      "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 20
+     },
+     {
+      "label": "ZONE 5 – (YADADRI) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 20
+     },
+     {
+      "label": "ZONE 6 – (CHARMINAR) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 20
+     },
+     {
+      "label": "ZONE 7 – (JOGULAMBA) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 20
+     },
+     {
+      "label": "ZONE 1 – (KALESHWARAM) / -",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 2 – (BASARA) / -",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+      "total": 4,
+      "by_category": {
+       "Unreserved": 2,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 4 – (BHADRADRI) / -",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 5 – (YADADRI) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 6 – (CHARMINAR) / -",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 7 – (JOGULAMBA) / -",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 3,
+       "OBC": 1,
+       "SC": 1
+      },
+      "page": 21
+     },
+     {
+      "label": "ZONE 1 – (KALESHWARAM) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 23
+     },
+     {
+      "label": "ZONE 2 – (BASARA) / -",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 1
+      },
+      "page": 23
+     },
+     {
+      "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 1
+      },
+      "page": 23
+     },
+     {
+      "label": "ZONE 4 – (BHADRADRI) / -",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 1
+      },
+      "page": 23
+     },
+     {
+      "label": "ZONE 5 – (YADADRI) / -",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 1
+      },
+      "page": 23
+     },
+     {
+      "label": "ZONE 6 – (CHARMINAR) / -",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 2,
+       "SC": 1
+      },
+      "page": 23
+     },
+     {
+      "label": "ZONE 7 – (JOGULAMBA) / -",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 1,
+       "SC": 1
+      },
+      "page": 23
+     }
+    ],
+    "from": "table"
+   },
+   "source": {
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
+    "kind": "advertisement"
+   }
+  },
   "fee": {
    "value": [
     {
@@ -16,7 +438,7 @@
      ],
      "amount": 80,
      "raw": "8.2 Examination fee:- Each applicant has to pay Rs.80/- (Rupees Eighty Only) towards the examination fee, subject to the following:",
-     "page": 9
+     "page": 10
     },
     {
      "categories": [
@@ -24,16 +446,17 @@
      ],
      "amount": 500,
      "raw": "11.2 The candidate is required to pay a fee of Rs.500/-(Rupees Five Hundred only) for objection for each question raised through online by payment gateway duly following the online instructions",
-     "page": 9
+     "page": 11
     }
    ],
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement",
-    "page": 9
-   }
+    "page": 10
+   },
+   "alternatives": 1
   },
   "age": {
    "value": {
@@ -41,18 +464,18 @@
      {
       "min": 34,
       "max": 44,
-      "evidence": "Note : (As per G.O.Ms.No.86, G.A.(Ser.A) Department, Dt. 18/05/2026 the upper age limit is raised up to 10 years i.e., from 34 years to 44 years)",
+      "evidence": "Note : (As per G.O.Ms.No.86, G.A.(Ser.A) Department, Dt. 18/05/2026 the upper age limit is raised up to 10 years i.e., from 34 years to 44 years) The vacancies will be filled up as per the reservations applicable under Rule- 22 and 22(A)…",
       "page": 2
      },
      {
       "min": 18,
       "evidence": "6.2 Minimum age (18 years), an applicant should not be born after 01/07/2008",
-      "page": 7
+      "page": 8
      },
      {
       "max": 44,
       "evidence": "6.3 Maximum age (44 years), an applicant should not be born before 02/07/1982",
-      "page": 7
+      "page": 8
      }
     ],
     "as_on": "2026-07-01",
@@ -66,7 +489,7 @@
       "for": "SC/ST/BCs & EWS",
       "years": 5,
       "raw": "1 SC/ST/BCs & EWS 5 Years",
-      "page": 7
+      "page": 8
      },
      {
       "categories": [
@@ -75,7 +498,7 @@
       "for": "Physically Handicapped persons",
       "years": 10,
       "raw": "2 Physically Handicapped persons 10 Years",
-      "page": 7
+      "page": 8
      },
      {
       "categories": [
@@ -84,7 +507,7 @@
       "for": "Telangana State Government Employees (Employees of Corporations , Municipalities etc are not eligible) ., .",
       "years": 5,
       "raw": "3 Telangana State Government Employees (Employees of Corporations , Municipalities etc are not eligible) ., . Up to 5 Years based on the length of regular service .",
-      "page": 7
+      "page": 8
      },
      {
       "categories": [
@@ -93,210 +516,196 @@
       "for": "Ex-Servicemen",
       "years": 3,
       "raw": "4 Ex-Servicemen 3 years & length of service rendered in the armed forces .",
-      "page": 7
+      "page": 8
      },
      {
       "for": "N C C (who have worked as Instructor . . . in N C C ) . . .",
       "years": 3,
       "raw": "5 N C C (who have worked as Instructor . . . in N C C ) . . . 3 Years & length of service rendered in the N C C . . .",
-      "page": 7
+      "page": 8
      }
     ]
    },
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement",
     "page": 2
-   }
+   },
+   "alternatives": 1
   },
   "dates": {
    "age_as_on": {
     "date": "2026-07-01",
     "provisional": true,
     "source": {
-     "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-     "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+     "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+     "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
      "kind": "advertisement",
      "page": 2
-    }
+    },
+    "alternatives": 1
    },
    "exam_date": {
-    "date": "2026-11-27",
+    "date": "2027-01-20",
     "provisional": true,
     "source": {
-     "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-     "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+     "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+     "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
      "kind": "advertisement",
      "page": 1
-    }
+    },
+    "alternatives": 1
    },
    "registration_deadline": {
-    "date": "2026-11-27",
+    "date": "2027-01-20",
     "source": {
-     "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-     "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+     "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+     "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
      "kind": "advertisement",
      "page": 1
-    }
+    },
+    "alternatives": 1
    },
    "registration_open": {
-    "date": "2026-10-30",
+    "date": "2026-12-23",
     "source": {
-     "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-     "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+     "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+     "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+     "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
      "kind": "advertisement",
      "page": 1
-    }
+    },
+    "alternatives": 1
    }
   },
   "apply": {
    "value": {
-    "from": "2026-10-30",
-    "until": "2026-11-27"
+    "from": "2026-12-23",
+    "until": "2027-01-20"
    },
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement",
     "page": 1
    }
   },
   "exam_date": {
-   "value": "2026-11-27",
+   "value": "2027-01-20",
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement",
     "page": 1
    }
   },
   "advertisement_no": {
-   "value": "07/G/ES/2026",
+   "value": "08/G/MS/2026",
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "eligibility": {
    "value": {
     "education_levels": [
-     "Postgraduate",
-     "Graduate"
+     "Graduate",
+     "Diploma / ITI"
     ],
     "clauses": [
      {
-      "text": "SECTION 3: EDUCATIONALQUALIFICATION:",
-      "page": 2
-     },
-     {
-      "text": "3.1 The applicant should possess the prescribed academic qualification as on the date of Notification i.e., 28/10/2026",
-      "page": 2
-     },
-     {
-      "text": "3.2 It shall be noted that the result of requisite educational qualification must have been declared by the concerned University as on the date of notification",
+      "text": "3.2 It shall be noted that the result of requisite educational qualification must have been declared by the Department of Employment & Training and State Board of Technical Education and Training (SBTET) as on the date of Notification",
       "page": 3
      },
      {
-      "text": "Conduct of the examination or mere processing of the result by the University by the cut-off date does not fulfil the educational qualifications requirement",
+      "text": "1 Technical Assistant in Public Health & Municipal Engineering Department Must possess a minimum qualification of Trade certificate in Draughtsman (Civil) course from Government I.T.I. recognized by the Government of Telangana",
       "page": 3
      },
      {
-      "text": "Name of the Post Educational Qualifications as specified in the Service Rules of the department",
+      "text": "2 Technical Assistant in Public Health & Municipal Engineering Department 3 Technical Assistant in Panchayat Raj Engineering Department Must possess a minimum qualification of Trade certificate in Draughtsman (Civil) course of an I.T.I",
       "page": 3
      },
      {
-      "text": "Mandal Planning and Statistical Officers / Assistant Statistical Officers Must possess (i) Bachelor’s Degree with Statistics as one of the main subjects",
+      "text": "4 Technical Assistant in Roads and Buildings Department Must possess minimum Educational qualification of a Trade certificate in Draughtsman (Civil) course of an I.T.I. recognized by Government of Telangana 5 Technical Assistant in Irrigation and CAD Department Must possess a minimum qualification…",
       "page": 3
      },
      {
-      "text": "Unless such Degrees have been recognised by the relevant Statutory Authority, they will not be accepted for purpose of educational qualification vide its Public Notice No",
+      "text": "6 Technical Assistant in Engineer-in-Chief, Mission Bhagiratha Must possess a minimum qualification of Trade certificate in Draughtsman (Civil) course of an I.T.I",
       "page": 3
      },
      {
-      "text": "3.4 Equivalent qualification: If the applicant possesses an equivalence of qualification other than prescribed qualification in the Commission’s Notification, on such qualification/subjects related matters, an Expert Committee including the Unit Officer concerned will be constituted by the…",
-      "page": 3
+      "text": "Must Possess a Diploma in Civil Engineering awarded by the Telangana State Board of Technical Education or I.S.E",
+      "page": 4
      },
      {
-      "text": "The applicants have to produce proof of the community claimed in their application at all stages of selection along with the certificates relating to educational qualifications and local status certificates, etc",
-      "page": 5
+      "text": "OR Must have passed Draughtsman ship (Civil) course under the revised syllabus introduced from July, 1952 conducted by the Government of India or pass in Draftsman Civil Course conducted by the Industrial Training Institute, Government of Telangana with experience in drawing and designing for a…",
+      "page": 4
      },
      {
-      "text": "5.2 Definition of Local Candidate as per Para-7 of G.O.Ms.No.124 General Administration (SPF-MC) Department, Dated: 30.08.2018:- “(1) A candidate for direct recruitment to any post shall be regarded as a local candidate in relation to a local area,- (a) in cases where a minimum educational…",
-      "page": 5
+      "text": "OR Must have passed All India Trade Test for Surveyor course conducted by the Industrial Training Institute, Government of Telangana with experience in Town Planning or Engineering or Survey for a period of not less than one year",
+      "page": 4
      },
      {
-      "text": "(2) A candidate for direct recruitment to any post who is not regarded as a local candidate under sub-paragraph(1)in relation to any local area shall,- (a) in cases where a minimum educational qualification has been prescribed for recruitment to the post,- (i) If he has studied in educational…",
-      "page": 6
-     },
-     {
-      "text": "(iv) Proof of Educational Qualifications",
-      "page": 32
+      "text": "9 Assistant Architectural Draughtsman in Town and Country Planning Department 10 Sub-Overseer in Town and Country Planning Department 11 Surveyor in Town and Country Planning Department 12 Surveyor in Town and Country Planning Department 13 Tracer in Ground Water Department i) S.S.C. and ii) ITI…",
+      "page": 4
      }
     ]
    },
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "selection": {
    "value": [
     "Written examination"
    ],
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "exam_pattern": {
    "value": [
     {
-     "paper": "Paper-I: General Studies and General Abilities",
-     "page": 15,
-     "questions": 150
+     "paper": "1 .",
+     "page": 26,
+     "marks": 150,
+     "duration": "150"
     },
     {
-     "paper": "Paper-II: Statistics (Common for all) (Degree Level)",
-     "page": 15,
-     "questions": 150
-    },
-    {
-     "paper": "Name of the Papers",
-     "page": 15
-    },
-    {
-     "paper": "PAPER -I: General Studies and General Abilities",
-     "page": 15
-    },
-    {
-     "paper": "Paper-II: Statistics (Common for all) (",
-     "page": 15
+     "paper": "1 .",
+     "page": 28,
+     "marks": 150,
+     "duration": "150"
     }
    ],
    "source": {
-    "notice": "35e33a8e7aca4141ffb17d3e6b82ffd4cce4f608c63289ca746b34ef7938e71f",
-    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-    "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+    "notice": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+    "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+    "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   }
  },
  "gaps": [
-  "vacancies",
   "pay"
  ],
  "older_documents": 0

@@ -1,0 +1,664 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "c31ac6dfca89e7e34167f7ba6e70fa31c0f20c90d5025701e1719b9270a9cb3f",
+  "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+  "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
+  "body": "tg-tgpsc",
+  "exam": "tg-tgpsc-other",
+  "feed": "tg-tgpsc/direct-recruitment",
+  "published": "2026-12-23",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "cff43ea851eae3fabaf068e64b70f830e7e599331aa92d82a3a3d2e3ab07021d",
+  "bytes": 1185036,
+  "pages": 48,
+  "chars": 108697,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-23T10:51:47+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "08/G/MS/2026",
+ "dates": {
+  "registration_open": {
+   "date": "2026-12-23",
+   "evidence": "Submission of Online Application",
+   "page": 1,
+   "from": "table"
+  },
+  "registration_deadline": {
+   "date": "2027-01-20",
+   "evidence": "Last Date & Time of submission of Online Application",
+   "page": 1,
+   "from": "table"
+  },
+  "exam_date": {
+   "date": "2027-01-20",
+   "provisional": true,
+   "evidence": "To: 20/01/2027 at 5:00 PM Downloading of Hall tickets 7 days prior to the date of examination  [document-level hedge: Tentative Schedule]",
+   "page": 1,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2026-07-01",
+   "provisional": true,
+   "evidence": "Age as on 01/07/2026 Min  [document-level hedge: Tentative Schedule]",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Submission of Online Application",
+   "key": "registration_open",
+   "date": "2026-12-23",
+   "page": 1
+  },
+  {
+   "event": "Last Date & Time of submission of Online Application",
+   "key": "registration_deadline",
+   "date": "2027-01-20",
+   "page": 1
+  }
+ ],
+ "vacancies": {
+  "total": 196,
+  "by_category": {
+   "Unreserved": 100,
+   "OBC": 27,
+   "SC": 43,
+   "ST": 10,
+   "EWS": 8,
+   "PwBD-A": 8
+  },
+  "rows": [
+   {
+    "label": "ZONE 1 – (KALESHWARAM) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 2 – (BASARA) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 4 – (BHADRADRI) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 5 – (YADADRI) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 6 – (CHARMINAR) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 7 – (JOGULAMBA) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 17
+   },
+   {
+    "label": "ZONE 1 – (KALESHWARAM) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 2 – (BASARA) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 4 – (BHADRADRI) / -",
+    "total": 4,
+    "by_category": {
+     "Unreserved": 2,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 5 – (YADADRI) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 6 – (CHARMINAR) / -",
+    "total": 8,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 2,
+     "ST": 1,
+     "PwBD-A": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 7 – (JOGULAMBA) / -",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 18
+   },
+   {
+    "label": "ZONE 1 – (KALESHWARAM) / -",
+    "total": 11,
+    "by_category": {
+     "Unreserved": 4,
+     "EWS": 1,
+     "OBC": 2,
+     "SC": 2,
+     "ST": 1,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 2 – (BASARA) / -",
+    "total": 9,
+    "by_category": {
+     "Unreserved": 3,
+     "EWS": 1,
+     "OBC": 1,
+     "SC": 2,
+     "ST": 1,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+    "total": 17,
+    "by_category": {
+     "Unreserved": 6,
+     "EWS": 2,
+     "OBC": 3,
+     "SC": 3,
+     "ST": 2,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 4 – (BHADRADRI) / -",
+    "total": 14,
+    "by_category": {
+     "Unreserved": 6,
+     "EWS": 1,
+     "OBC": 3,
+     "SC": 2,
+     "ST": 1,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 5 – (YADADRI) / -",
+    "total": 14,
+    "by_category": {
+     "Unreserved": 6,
+     "EWS": 1,
+     "OBC": 3,
+     "SC": 2,
+     "ST": 1,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 6 – (CHARMINAR) / -",
+    "total": 14,
+    "by_category": {
+     "Unreserved": 6,
+     "EWS": 1,
+     "OBC": 3,
+     "SC": 2,
+     "ST": 1,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 7 – (JOGULAMBA) / -",
+    "total": 16,
+    "by_category": {
+     "Unreserved": 6,
+     "EWS": 1,
+     "OBC": 3,
+     "SC": 3,
+     "ST": 2,
+     "PwBD-A": 1
+    },
+    "page": 19
+   },
+   {
+    "label": "ZONE 1 – (KALESHWARAM) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 20
+   },
+   {
+    "label": "ZONE 2 – (BASARA) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 20
+   },
+   {
+    "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 20
+   },
+   {
+    "label": "ZONE 5 – (YADADRI) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 20
+   },
+   {
+    "label": "ZONE 6 – (CHARMINAR) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 20
+   },
+   {
+    "label": "ZONE 7 – (JOGULAMBA) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 20
+   },
+   {
+    "label": "ZONE 1 – (KALESHWARAM) / -",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 2 – (BASARA) / -",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+    "total": 4,
+    "by_category": {
+     "Unreserved": 2,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 4 – (BHADRADRI) / -",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 5 – (YADADRI) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 6 – (CHARMINAR) / -",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 7 – (JOGULAMBA) / -",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 3,
+     "OBC": 1,
+     "SC": 1
+    },
+    "page": 21
+   },
+   {
+    "label": "ZONE 1 – (KALESHWARAM) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 23
+   },
+   {
+    "label": "ZONE 2 – (BASARA) / -",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 1
+    },
+    "page": 23
+   },
+   {
+    "label": "ZONE 3 – (RAJANNA SIRICILLA) / -",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 1
+    },
+    "page": 23
+   },
+   {
+    "label": "ZONE 4 – (BHADRADRI) / -",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 1
+    },
+    "page": 23
+   },
+   {
+    "label": "ZONE 5 – (YADADRI) / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1
+    },
+    "page": 23
+   },
+   {
+    "label": "ZONE 6 – (CHARMINAR) / -",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 2,
+     "SC": 1
+    },
+    "page": 23
+   },
+   {
+    "label": "ZONE 7 – (JOGULAMBA) / -",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 1
+    },
+    "page": 23
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 80,
+   "raw": "8.2 Examination fee:- Each applicant has to pay Rs.80/- (Rupees Eighty Only) towards the examination fee, subject to the following:",
+   "page": 10
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 500,
+   "raw": "11.2 The candidate is required to pay a fee of Rs.500/-(Rupees Five Hundred only) for objection for each question raised through online by payment gateway duly following the online instructions",
+   "page": 11
+  }
+ ],
+ "age": {
+  "limits": [
+   {
+    "min": 34,
+    "max": 44,
+    "evidence": "Note : (As per G.O.Ms.No.86, G.A.(Ser.A) Department, Dt. 18/05/2026 the upper age limit is raised up to 10 years i.e., from 34 years to 44 years) The vacancies will be filled up as per the reservations applicable under Rule- 22 and 22(A)…",
+    "page": 2
+   },
+   {
+    "min": 18,
+    "evidence": "6.2 Minimum age (18 years), an applicant should not be born after 01/07/2008",
+    "page": 8
+   },
+   {
+    "max": 44,
+    "evidence": "6.3 Maximum age (44 years), an applicant should not be born before 02/07/1982",
+    "page": 8
+   }
+  ],
+  "as_on": "2026-07-01",
+  "relaxations": [
+   {
+    "categories": [
+     "SC",
+     "ST",
+     "EWS"
+    ],
+    "for": "SC/ST/BCs & EWS",
+    "years": 5,
+    "raw": "1 SC/ST/BCs & EWS 5 Years",
+    "page": 8
+   },
+   {
+    "categories": [
+     "PwBD"
+    ],
+    "for": "Physically Handicapped persons",
+    "years": 10,
+    "raw": "2 Physically Handicapped persons 10 Years",
+    "page": 8
+   },
+   {
+    "categories": [
+     "Government Employee"
+    ],
+    "for": "Telangana State Government Employees (Employees of Corporations , Municipalities etc are not eligible) ., .",
+    "years": 5,
+    "raw": "3 Telangana State Government Employees (Employees of Corporations , Municipalities etc are not eligible) ., . Up to 5 Years based on the length of regular service .",
+    "page": 8
+   },
+   {
+    "categories": [
+     "Ex-Servicemen"
+    ],
+    "for": "Ex-Servicemen",
+    "years": 3,
+    "raw": "4 Ex-Servicemen 3 years & length of service rendered in the armed forces .",
+    "page": 8
+   },
+   {
+    "for": "N C C (who have worked as Instructor . . . in N C C ) . . .",
+    "years": 3,
+    "raw": "5 N C C (who have worked as Instructor . . . in N C C ) . . . 3 Years & length of service rendered in the N C C . . .",
+    "page": 8
+   }
+  ]
+ },
+ "eligibility": {
+  "education_levels": [
+   "Graduate",
+   "Diploma / ITI"
+  ],
+  "clauses": [
+   {
+    "text": "3.2 It shall be noted that the result of requisite educational qualification must have been declared by the Department of Employment & Training and State Board of Technical Education and Training (SBTET) as on the date of Notification",
+    "page": 3
+   },
+   {
+    "text": "1 Technical Assistant in Public Health & Municipal Engineering Department Must possess a minimum qualification of Trade certificate in Draughtsman (Civil) course from Government I.T.I. recognized by the Government of Telangana",
+    "page": 3
+   },
+   {
+    "text": "2 Technical Assistant in Public Health & Municipal Engineering Department 3 Technical Assistant in Panchayat Raj Engineering Department Must possess a minimum qualification of Trade certificate in Draughtsman (Civil) course of an I.T.I",
+    "page": 3
+   },
+   {
+    "text": "4 Technical Assistant in Roads and Buildings Department Must possess minimum Educational qualification of a Trade certificate in Draughtsman (Civil) course of an I.T.I. recognized by Government of Telangana 5 Technical Assistant in Irrigation and CAD Department Must possess a minimum qualification…",
+    "page": 3
+   },
+   {
+    "text": "6 Technical Assistant in Engineer-in-Chief, Mission Bhagiratha Must possess a minimum qualification of Trade certificate in Draughtsman (Civil) course of an I.T.I",
+    "page": 3
+   },
+   {
+    "text": "Must Possess a Diploma in Civil Engineering awarded by the Telangana State Board of Technical Education or I.S.E",
+    "page": 4
+   },
+   {
+    "text": "OR Must have passed Draughtsman ship (Civil) course under the revised syllabus introduced from July, 1952 conducted by the Government of India or pass in Draftsman Civil Course conducted by the Industrial Training Institute, Government of Telangana with experience in drawing and designing for a…",
+    "page": 4
+   },
+   {
+    "text": "OR Must have passed All India Trade Test for Surveyor course conducted by the Industrial Training Institute, Government of Telangana with experience in Town Planning or Engineering or Survey for a period of not less than one year",
+    "page": 4
+   },
+   {
+    "text": "9 Assistant Architectural Draughtsman in Town and Country Planning Department 10 Sub-Overseer in Town and Country Planning Department 11 Surveyor in Town and Country Planning Department 12 Surveyor in Town and Country Planning Department 13 Tracer in Ground Water Department i) S.S.C. and ii) ITI…",
+    "page": 4
+   }
+  ]
+ },
+ "selection": [
+  "Written examination"
+ ],
+ "exam_pattern": [
+  {
+   "paper": "1 .",
+   "page": 26,
+   "marks": 150,
+   "duration": "150"
+  },
+  {
+   "paper": "1 .",
+   "page": 28,
+   "marks": 150,
+   "duration": "150"
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.tgpsc.gov.in/",
+   "https://websitenew.tgpsc.gov.in/certificateformats.jsp",
+   "https://www.tgpsc.govin/"
+  ]
+ },
+ "summary": {
+  "vacancies": 196,
+  "apply": {
+   "from": "2026-12-23",
+   "until": "2027-01-20"
+  },
+  "exam_date": "2027-01-20",
+  "fee": {
+   "min": 80,
+   "max": 500
+  },
+  "age": {
+   "min": 34,
+   "max": 44
+  },
+  "education": [
+   "Graduate",
+   "Diploma / ITI"
+  ],
+  "selection": "Written examination"
+ }
+}
