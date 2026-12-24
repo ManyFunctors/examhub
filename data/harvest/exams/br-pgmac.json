@@ -5,15 +5,15 @@
  "body": "br-bceceb",
  "purpose": "admission",
  "cycle": "2026",
- "documents": 53,
- "documents_in_cycle": 53,
+ "documents": 55,
+ "documents_in_cycle": 55,
  "fields": {
   "vacancies": {
    "value": {
-    "total": 20,
+    "total": 24,
     "by_category": {
      "Unreserved": 20,
-     "SC": 0,
+     "SC": 4,
      "ST": 0,
      "EWS": 0,
      "br:EBC": 0,
@@ -21,7 +21,20 @@
     },
     "rows": [
      {
-      "label": "OpenSeats / College & Hospital Patna , / REPERTORY",
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / HomMateriaMedica",
+      "total": 3,
+      "by_category": {
+       "Unreserved": 3,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 0,
+       "ST": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / HomPharmacy",
       "total": 4,
       "by_category": {
        "Unreserved": 4,
@@ -31,18 +44,135 @@
        "SC": 0,
        "ST": 0
       },
-      "page": 4
+      "page": 2
+     },
+     {
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / ORGANONOFMEDICINE",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 2,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 0,
+       "ST": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / Paediatrics",
+      "total": 2,
+      "by_category": {
+       "Unreserved": 2,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 0,
+       "ST": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / PracticeofMedicine",
+      "total": 0,
+      "by_category": {
+       "Unreserved": 0,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 0,
+       "ST": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / Psychiatry",
+      "total": 5,
+      "by_category": {
+       "Unreserved": 5,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 0,
+       "ST": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / REPERTORY",
+      "total": 4,
+      "by_category": {
+       "Unreserved": 4,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 0,
+       "ST": 0
+      },
+      "page": 2
+     },
+     {
+      "label": "Institutional Preference / GTC PATNA . . . / ILMULADVIA",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 0,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 1,
+       "ST": 0
+      },
+      "page": 3
+     },
+     {
+      "label": "Institutional Preference / GTC PATNA . . . / MAHIYATULAMRAZ",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 0,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 1,
+       "ST": 0
+      },
+      "page": 3
+     },
+     {
+      "label": "OpenSeats / GTC PATNA . . . / KULLIYAETIB",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 0,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 1,
+       "ST": 0
+      },
+      "page": 3
+     },
+     {
+      "label": "OpenSeats / GTC PATNA . . . / TAHAFFUZIWASAMAJITIB",
+      "total": 1,
+      "by_category": {
+       "Unreserved": 0,
+       "EWS": 0,
+       "br:BC": 0,
+       "br:EBC": 0,
+       "SC": 1,
+       "ST": 0
+      },
+      "page": 3
      }
     ],
     "from": "table"
    },
    "source": {
-    "notice": "86fde7d6df08bbdb7d431105361eb926e03918dea8a30b92d88ce38f62682bf4",
-    "url": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R4.pdf",
-    "title": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
+    "notice": "fe978eab033186d39e961dfb06e1e96d5565dba70affb4f1a44381eda70b695e",
+    "url": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R5.pdf",
+    "title": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II",
     "kind": "advertisement"
    },
-   "alternatives": 12
+   "alternatives": 13
   },
   "fee": {
    "value": [
@@ -116,50 +246,50 @@
     }
    },
    "payment_deadline": {
-    "date": "2026-12-09",
+    "date": "2026-12-26",
     "source": {
-     "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
-     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
-     "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
-     "kind": "schedule",
-     "page": 6
-    },
-    "alternatives": 4
-   },
-   "registration_deadline": {
-    "date": "2026-12-09",
-    "source": {
-     "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
-     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
-     "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
-     "kind": "schedule",
-     "page": 6
-    },
-    "alternatives": 10
-   },
-   "registration_open": {
-    "date": "2026-12-07",
-    "source": {
-     "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
-     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
-     "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+     "notice": "0a50aaf63dcfda60f1cf9ab6701c9fc9173c92da924b9bd52a43ef5350f4feff",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_22.pdf",
+     "title": "Schedule for Stray Vacancy Round-II Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/22 Dated 24.12.2026)",
      "kind": "schedule",
      "page": 6
     },
     "alternatives": 5
+   },
+   "registration_deadline": {
+    "date": "2026-12-26",
+    "source": {
+     "notice": "0a50aaf63dcfda60f1cf9ab6701c9fc9173c92da924b9bd52a43ef5350f4feff",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_22.pdf",
+     "title": "Schedule for Stray Vacancy Round-II Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/22 Dated 24.12.2026)",
+     "kind": "schedule",
+     "page": 5
+    },
+    "alternatives": 11
+   },
+   "registration_open": {
+    "date": "2026-12-25",
+    "source": {
+     "notice": "0a50aaf63dcfda60f1cf9ab6701c9fc9173c92da924b9bd52a43ef5350f4feff",
+     "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_22.pdf",
+     "title": "Schedule for Stray Vacancy Round-II Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/22 Dated 24.12.2026)",
+     "kind": "schedule",
+     "page": 6
+    },
+    "alternatives": 6
    }
   },
   "apply": {
    "value": {
-    "from": "2026-12-07",
-    "until": "2026-12-09"
+    "from": "2026-12-25",
+    "until": "2026-12-26"
    },
    "source": {
-    "notice": "48b9126f344b38fc1d33bfe21f4cb48d1d6200d3bd5f26f5cf9098db150703be",
-    "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
-    "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+    "notice": "0a50aaf63dcfda60f1cf9ab6701c9fc9173c92da924b9bd52a43ef5350f4feff",
+    "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_22.pdf",
+    "title": "Schedule for Stray Vacancy Round-II Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/22 Dated 24.12.2026)",
     "kind": "schedule",
-    "page": 6
+    "page": 5
    }
   },
   "exam_date": {
@@ -180,7 +310,7 @@
     "title": "Notice for filling online application form and choice filling for Special Stray Vacancy Round-2 of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/21 Dated 08.12.2026)",
     "kind": "advertisement"
    },
-   "alternatives": 16
+   "alternatives": 17
   },
   "eligibility": {
    "value": {

@@ -1,0 +1,192 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "fe978eab033186d39e961dfb06e1e96d5565dba70affb4f1a44381eda70b695e",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R5.pdf",
+  "title": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/home",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "befb3acada425f44ae3fdb23b7e9a11d89ae44b81055aa812ebfeb022179ce03",
+  "bytes": 406333,
+  "pages": 3,
+  "chars": 1642,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-24T14:55:19+05:30"
+ },
+ "kind": "advertisement",
+ "unmapped_classes": [
+  {
+   "label": "RCG",
+   "page": 3
+  },
+  {
+   "label": "DQ",
+   "page": 3
+  }
+ ],
+ "vacancies": {
+  "total": 24,
+  "by_category": {
+   "Unreserved": 20,
+   "SC": 4,
+   "ST": 0,
+   "EWS": 0,
+   "br:EBC": 0,
+   "br:BC": 0
+  },
+  "rows": [
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / HomMateriaMedica",
+    "total": 3,
+    "by_category": {
+     "Unreserved": 3,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / HomPharmacy",
+    "total": 4,
+    "by_category": {
+     "Unreserved": 4,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / ORGANONOFMEDICINE",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 2,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / Paediatrics",
+    "total": 2,
+    "by_category": {
+     "Unreserved": 2,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / PracticeofMedicine",
+    "total": 0,
+    "by_category": {
+     "Unreserved": 0,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / Psychiatry",
+    "total": 5,
+    "by_category": {
+     "Unreserved": 5,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "OpenSeats / G .D Memorial Homeopathic Medical . College & Hospital Patna , / REPERTORY",
+    "total": 4,
+    "by_category": {
+     "Unreserved": 4,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 0,
+     "ST": 0
+    },
+    "page": 2
+   },
+   {
+    "label": "Institutional Preference / GTC PATNA . . . / ILMULADVIA",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 0,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 1,
+     "ST": 0
+    },
+    "page": 3
+   },
+   {
+    "label": "Institutional Preference / GTC PATNA . . . / MAHIYATULAMRAZ",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 0,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 1,
+     "ST": 0
+    },
+    "page": 3
+   },
+   {
+    "label": "OpenSeats / GTC PATNA . . . / KULLIYAETIB",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 0,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 1,
+     "ST": 0
+    },
+    "page": 3
+   },
+   {
+    "label": "OpenSeats / GTC PATNA . . . / TAHAFFUZIWASAMAJITIB",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 0,
+     "EWS": 0,
+     "br:BC": 0,
+     "br:EBC": 0,
+     "SC": 1,
+     "ST": 0
+    },
+    "page": 3
+   }
+  ],
+  "from": "table"
+ },
+ "summary": {
+  "vacancies": 24
+ }
+}
