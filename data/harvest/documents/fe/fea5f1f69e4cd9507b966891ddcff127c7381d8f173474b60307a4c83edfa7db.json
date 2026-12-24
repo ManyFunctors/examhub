@@ -1,0 +1,49 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "fea5f1f69e4cd9507b966891ddcff127c7381d8f173474b60307a4c83edfa7db",
+  "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+  "title": "23 Dec 26 Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+  "body": "in-ibps",
+  "exam": "in-ibps-clerk",
+  "feed": "in-ibps/crp-updates",
+  "published": "2026-12-23",
+  "doc_type": "corrigendum"
+ },
+ "document": {
+  "sha256": "a69692a3b8b6f13f7b62dd613c4bd57531c9c7303aa1900206ab53f3a92d742d",
+  "bytes": 234832,
+  "pages": 1,
+  "chars": 1131,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-24T11:06:35+05:30"
+ },
+ "kind": "corrigendum",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-23",
+   "evidence": "remain unchanged. Mumbai Director",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "remain unchanged. Mumbai Director",
+   "key": "exam_date",
+   "date": "2026-12-23",
+   "page": 1
+  }
+ ],
+ "links": {
+  "apply": [
+   "http://www.ibps.in/",
+   "https://cgrs.ibps.in/",
+   "https://www.ibps.in"
+  ]
+ },
+ "summary": {
+  "exam_date": "2026-12-23"
+ }
+}
