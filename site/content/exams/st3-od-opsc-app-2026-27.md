@@ -344,11 +344,12 @@ link_apply         = 'https://opsc.gov.in/Public/Pages/View_Content.aspx?id=KzBC
   document_published = 'unknown'
   document_url       = 'https://opscechayan.in/'
   document_archive   = 'http://web.archive.org/web/20240111080835/http://opscechayan.in/'
+  document_title     = 'link View Your Marks'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:54+05:30
+provenance_last_checked = 2026-12-24T06:56:44+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

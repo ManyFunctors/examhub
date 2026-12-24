@@ -328,7 +328,7 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://www.upsc.gov.in/'
+link_official_page = 'https://upsconline.nic.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
@@ -351,14 +351,14 @@ link_apply         = 'unknown'
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://upsconline.nic.in/'
-  document_archive   = 'http://web.archive.org/web/20260814111538/https://upsconline.nic.in/'
-  document_title     = 'Apply Now open_in_new'
+  document_url       = 'https://www.upsc.gov.in/'
+  document_archive   = 'not_archived'
+  document_title     = 'Examination'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-12-09T11:13:36+05:30
+provenance_last_checked = 2026-12-24T06:56:45+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

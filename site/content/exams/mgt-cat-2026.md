@@ -336,7 +336,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://iimcat.ac.in/'
-link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html'
+link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/32842/101395/Registration.html'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -369,6 +369,13 @@ link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/32842/101262
   document_title     = 'CAT 2026 Press Release 26-07-2026'
   document_url       = 'https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Press_Release_26-07-2026.pdf'
   document_archive   = 'http://web.archive.org/web/20261101030517/https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Press_Release_26-07-2026.pdf'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

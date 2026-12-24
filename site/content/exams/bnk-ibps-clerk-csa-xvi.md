@@ -349,6 +349,22 @@ link_apply         = 'unknown'
   document_title     = '29 Sep 26 Updated Vacancies as on 29.09.2026 for Common Recruitment Process for CRP-CSA-XVI'
 
   [[links.documents]]
+  document_type      = 'corrigendum'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = '23 Dec 26 Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI'
+  document_url       = 'https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
+  document_type      = 'corrigendum'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = '23 Dec 26 Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI'
+  document_url       = 'https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf'
+  document_archive   = 'not_archived'
+
+  [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
@@ -358,7 +374,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T15:40:46+05:30
+provenance_last_checked = 2026-12-24T06:56:36+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'
