@@ -1,0 +1,31 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "1424aba8d5ec192d113ac0576869ee42eeab224f33279871c04bb6b641e5cbc9",
+  "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-082026-Research-Officer-Main_BPSC-20261225-db7yp4.pdf",
+  "title": "Important Notice Advertisement",
+  "body": "br-bpsc",
+  "exam": "br-bpsc-other",
+  "feed": "br-bpsc/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "3a54403c8070c936e290432240da006bbe77b57e1bc7e34d24955f379f4caca0",
+  "bytes": 1927960,
+  "pages": 4,
+  "chars": 10419,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-25T11:01:28+05:30"
+ },
+ "kind": "advertisement",
+ "links": {
+  "other": [
+   "https://www.bpsc.bihar.gov.in",
+   "https://www.bpsc.bihar.eov.in"
+  ]
+ },
+ "warnings": [
+  "text layer is Hindi in a legacy font and unreadable: 3 of 4 pages (from page 1); an English edition of the notice is needed to read it"
+ ]
+}
