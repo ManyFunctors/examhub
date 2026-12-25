@@ -1,0 +1,103 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "87da1c8e95d18dbc8e5a416ac5e2a715936d2e42dd7a5f8ee9bc9780de778540",
+  "url": "https://jkhighcourt.nic.in/upload/recruitment/notice_23122026.pdf",
+  "title": "EXAMINATION FOR DIRECT RECRUITMENT TO THE CADRE OF DISTRICT JUDGE (ENTRY LEVEL) OF THE WEST BENGAL JUDICIAL SERVICE FROM MEMBERS OF THE BAR AND/OR ELIGIBLE JUDICIAL OFFICERS FOR THE YEAR 2025.",
+  "body": "jk-hc",
+  "exam": "jk-hc-staff",
+  "feed": "jk-hc/notifications",
+  "published": "2026-12-23",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "2266859e91c33dbff692895564a393f8db770f5f88ae1193a191c3bb8bec457b",
+  "bytes": 743703,
+  "pages": 9,
+  "chars": 21875,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-25T08:11:51+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "5851-RG",
+ "vacancies": {
+  "total": 11,
+  "evidence": "NUMBER OF VACANCIES: 11 (eleven)",
+  "page": 1,
+  "from": "text"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 3000,
+   "raw": "Each application must be accompanied by (a) Application Fee of Rs. 3000/- (Rupees Three Thousand Only) Rs. 1500/- (Rupees One Thousand Five Hundred Only) for SC/ST candidates only by Bank Draft which must be purchased on or after the date…",
+   "page": 6
+  },
+  {
+   "categories": [
+    "SC",
+    "ST",
+    "Unreserved"
+   ],
+   "amount": 1500,
+   "raw": "Each application must be accompanied by (a) Application Fee of Rs. 3000/- (Rupees Three Thousand Only) Rs. 1500/- (Rupees One Thousand Five Hundred Only) for SC/ST candidates only by Bank Draft which must be purchased on or after the date…",
+   "page": 6
+  }
+ ],
+ "age": {
+  "relaxations": [
+   {
+    "categories": [
+     "SC",
+     "ST"
+    ],
+    "years": 3,
+    "raw": "(b) must be a holder of Degree in Law (c) he/she has attained the age of 35 years and has not attained the age of 45 years (relaxation of 3 years on upper age for the candidates belonging to the…",
+    "page": 3
+   }
+  ]
+ },
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "The High Court reserves the right to relax above eligibility criteria and qualifying marks in each subject or aggregate, if required",
+    "page": 3
+   },
+   {
+    "text": "(b) must be a holder of Degree in Law (c) he/she has attained the age of 35 years and has not attained the age of 45 years (relaxation of 3 years on upper age for the candidates belonging to the Scheduled Castes and the Scheduled Tribes) on the date of application",
+    "page": 3
+   }
+  ]
+ },
+ "selection": [
+  "Written examination",
+  "Interview"
+ ],
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 1
+  },
+  "duration": {
+   "value": "The duration of the preliminary test will be 01 (one) hour",
+   "page": 1
+  }
+ },
+ "summary": {
+  "vacancies": 11,
+  "fee": {
+   "min": 1500,
+   "max": 3000
+  },
+  "education": [
+   "Graduate"
+  ],
+  "selection": "Written examination → Interview"
+ }
+}
