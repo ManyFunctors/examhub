@@ -299,15 +299,15 @@ training_offered_for          = 'unknown'
 
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
-link_official_page = 'https://hppsc.hp.gov.in/Home/HomeWhatsNew'
+link_official_page = 'https://hppsc.hp.gov.in/'
 link_apply         = 'unknown'
 
   [[links.documents]]
   document_type      = 'other'
   document_stage     = 'all'
   document_published = 'unknown'
-  document_url       = 'https://hppsc.hp.gov.in/'
-  document_archive   = 'http://web.archive.org/web/20261017053309/https://hppsc.hp.gov.in/'
+  document_url       = 'https://hppsc.hp.gov.in/Home/HomeWhatsNew'
+  document_archive   = 'http://web.archive.org/web/20261015082641/https://hppsc.hp.gov.in/Home/HomeWhatsNew'
 
   [[links.documents]]
   document_type      = 'other'
@@ -319,7 +319,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-22T14:28:53+05:30
+provenance_last_checked = 2026-12-25T06:44:32+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'

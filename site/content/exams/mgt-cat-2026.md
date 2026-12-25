@@ -375,7 +375,7 @@ link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/32842/101395
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260915165349/https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
