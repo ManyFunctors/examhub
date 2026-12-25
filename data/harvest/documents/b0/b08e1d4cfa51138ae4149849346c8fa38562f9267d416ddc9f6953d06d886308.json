@@ -1,0 +1,50 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "b08e1d4cfa51138ae4149849346c8fa38562f9267d416ddc9f6953d06d886308",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_26.pdf",
+  "title": "Schedule for Stray Vacancy Round-II Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[UNANI])-2026/26 Dated 24.12.2026)",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/notice-board",
+  "published": "2026-12-24",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "2eda7f7f3638438bbef8ad98d0bedccf9fb70638db54579bc63c54fe1c0f5ea1",
+  "bytes": 187731,
+  "pages": 6,
+  "chars": 30172,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-25T13:44:15+05:30"
+ },
+ "kind": "schedule",
+ "advertisement_no": "BCECEB",
+ "dates": {
+  "registration_deadline": {
+   "date": "2026-12-26",
+   "evidence": "Last date of Online Registration ........................................................................... : 26.12.2026 (10.00 pm) iv",
+   "page": 5,
+   "from": "text"
+  },
+  "registration_open": {
+   "date": "2026-12-25",
+   "evidence": "Consent for Stray Vacancy Round-(II) with Payment (if any) from such candidates who have already duly submitted the Application Form earlier ......... : 25.12.2026 to 26.12.2026 (11.59 pm) vi",
+   "page": 5,
+   "from": "text"
+  },
+  "payment_deadline": {
+   "date": "2026-12-26",
+   "evidence": "Consent for Stray Vacancy Round-(II) with Payment (if any) from such candidates who have already duly submitted the Application Form earlier ......... : 25.12.2026 to 26.12.2026 (11.59 pm) vi",
+   "page": 5,
+   "from": "text"
+  }
+ },
+ "summary": {
+  "apply": {
+   "from": "2026-12-25",
+   "until": "2026-12-26"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "a9d84d08c3260102f6c84a06d82159ea51bb49479c603bae343be05604344f85",
+  "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_27.pdf",
+  "title": "Notice for Schedule of Stray Vacancy Round-II Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/27 Dated 24.12.2026)",
+  "body": "br-bceceb",
+  "exam": "br-pgmac",
+  "feed": "br-bceceb/notice-board",
+  "published": "2026-12-24",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "1d030521fb986392d76b1e54234bb51fd0745a9f28f554e0255cf889cba31aa9",
+  "bytes": 57809,
+  "pages": 1,
+  "chars": 2960,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-25T13:44:10+05:30"
+ },
+ "kind": "schedule",
+ "advertisement_no": "BCECEB",
+ "dates": {
+  "registration_open": {
+   "date": "2026-12-25",
+   "evidence": "The online Consent / Registration and submission of Application will start from 25.12.2026 and close on",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "summary": {
+  "apply": {
+   "from": "2026-12-25"
+  }
+ }
+}
