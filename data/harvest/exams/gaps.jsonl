@@ -904,7 +904,7 @@
 {"cycle": null, "documents": 0, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "tn-paramedical-admission"}
 {"cycle": null, "documents": 0, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "tn-set"}
 {"cycle": "2026", "documents": 1, "gaps": ["exam_date"], "id": "tn-tancet"}
-{"cycle": null, "documents": 118, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "tn-tnea"}
+{"cycle": null, "documents": 120, "gaps": ["apply", "exam_date", "fee", "eligibility", "exam_pattern"], "id": "tn-tnea"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "tn-tnpsc-ae"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "tn-tnpsc-cese"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "tn-tnpsc-cts"}
@@ -944,7 +944,7 @@
 {"cycle": "2026", "documents": 2, "gaps": ["exam_date"], "id": "uk-ubse-class-10"}
 {"cycle": "2027", "documents": 15, "gaps": ["exam_date"], "id": "uk-ubse-class-12"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ubter-recruitment"}
-{"cycle": "2026", "documents": 3, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukmssb-recruitment"}
+{"cycle": "2026", "documents": 4, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukmssb-recruitment"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukpsc-ae"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukpsc-judicial"}
 {"cycle": null, "documents": 0, "gaps": ["vacancies", "apply", "exam_date", "fee", "age", "pay", "eligibility", "selection"], "id": "uk-ukpsc-lecturer"}
