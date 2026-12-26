@@ -5,8 +5,8 @@
  "body": "br-bceceb",
  "purpose": "admission",
  "cycle": "2026",
- "documents": 60,
- "documents_in_cycle": 60,
+ "documents": 61,
+ "documents_in_cycle": 61,
  "fields": {
   "vacancies": {
    "value": {
@@ -254,7 +254,7 @@
      "kind": "schedule",
      "page": 6
     },
-    "alternatives": 7
+    "alternatives": 8
    },
    "registration_deadline": {
     "date": "2026-12-26",
@@ -265,7 +265,7 @@
      "kind": "schedule",
      "page": 5
     },
-    "alternatives": 13
+    "alternatives": 14
    },
    "registration_open": {
     "date": "2026-12-25",
@@ -276,7 +276,7 @@
      "kind": "schedule",
      "page": 6
     },
-    "alternatives": 11
+    "alternatives": 12
    }
   },
   "apply": {
