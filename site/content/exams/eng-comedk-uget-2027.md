@@ -305,7 +305,7 @@ link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/1022/97617/l
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261220184704/https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf'
   document_title     = 'for Notification of COMEDK UGET 2027 Exam Date'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
