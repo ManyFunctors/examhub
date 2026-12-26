@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "775c5cc60f5c27140283939a0a1efa380177781bf865360e97dd0a863d602ffe",
   "url": "https://mpsc.meghalaya.gov.in/notify/Notice30Oct2026b.pdf",
@@ -16,13 +16,12 @@
   "pages": 1,
   "chars": 0,
   "ocr": true,
-  "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-11-02T07:36:55+05:30"
+  "fetched": "2026-12-27T03:54:58+05:30"
  },
  "kind": "notice",
  "warnings": [
-  "page 1: OCR failed (no result after 300s)",
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }

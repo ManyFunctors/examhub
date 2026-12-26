@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "6d0db717fdaf04289ce469ec894ce50deaa221a049241d3142a87e42abe00ce8",
   "url": "https://cohsem.nic.in/docs/Notice/Offline_Enrol2027.pdf",
@@ -15,13 +15,12 @@
   "pages": 1,
   "chars": 0,
   "ocr": true,
-  "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-11-06T08:25:03+05:30"
+  "fetched": "2026-12-27T03:54:56+05:30"
  },
  "kind": "notice",
  "warnings": [
-  "page 1: OCR failed (no result after 300s)",
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }
