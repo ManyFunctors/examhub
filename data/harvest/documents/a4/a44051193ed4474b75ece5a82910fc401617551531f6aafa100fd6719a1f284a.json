@@ -1,9 +1,9 @@
 {
- "schema": 2,
+ "schema": 6,
  "notice": {
   "id": "a44051193ed4474b75ece5a82910fc401617551531f6aafa100fd6719a1f284a",
   "url": "https://jceceb.jharkhand.gov.in/con_notice/813.pdf",
-  "title": "6 Advt. No. 112 dated-26.10.2026 Important information regarding Special Round of online counselling-2026 for admission in All India seats in M.B.B.S. & B.D.S. courses View",
+  "title": "23 Advt. No. 112 dated-26.10.2026 Important information regarding Special Round of online counselling-2026 for admission in All India seats in M.B.B.S. & B.D.S. courses View",
   "body": "jh-jceceb",
   "exam": "jh-pgmat-counselling",
   "feed": "jh-jceceb/counselling-notices",
@@ -16,13 +16,12 @@
   "pages": 1,
   "chars": 0,
   "ocr": true,
-  "ocr_engine": "pytesseract",
   "indic_share": 0.0,
-  "fetched": "2026-11-02T07:37:04+05:30"
+  "fetched": "2026-12-27T10:28:08+05:30"
  },
  "kind": "advertisement",
  "warnings": [
-  "page 1: OCR failed (no result after 300s)",
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
   "read by OCR: numbers and names may be misread; check against the PDF"
  ]
 }
