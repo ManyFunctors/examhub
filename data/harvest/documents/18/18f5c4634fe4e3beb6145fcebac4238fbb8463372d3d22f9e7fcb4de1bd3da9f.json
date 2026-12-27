@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "18f5c4634fe4e3beb6145fcebac4238fbb8463372d3d22f9e7fcb4de1bd3da9f",
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_Notification_No_01_2022.pdf",
+  "title": "01 of 2022--(27/01/2022)",
+  "body": "jk-jkssb",
+  "exam": "jk-jkssb-other",
+  "feed": "jk-jkssb/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "b90ed0cbc736cb13f78ca93d21cc5f1e0e13f92b7d073aad13d028b5587c4987",
+  "bytes": 9716800,
+  "pages": 22,
+  "chars": 42,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-28T04:45:40+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
