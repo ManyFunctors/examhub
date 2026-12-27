@@ -306,7 +306,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-10-19T02:42:53+05:30
-provenance_last_checked = 2026-12-24T06:36:40+05:30
+provenance_last_checked = 2026-12-27T05:48:14+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'posts.vacancies_total'
