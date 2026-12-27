@@ -108,12 +108,12 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://gsssb.gujarat.gov.in/", "refs": ["body:gj-gsssb"], "since": "2026-10-17T11:55:07+05:30", "state": "error"}
 {"final_url": "https://gujacpc.admissions.nic.in/", "id": "https://gujacpc.admissions.nic.in/", "refs": ["body:gj-acpc"], "since": "2026-10-17T11:38:14+05:30", "state": "ok", "status": 200, "title": "Admission Committee for Professional Courses (ACPC) | India"}
 {"final_url": "https://gujarathighcourt.nic.in/", "id": "https://gujarathighcourt.nic.in/", "refs": ["body:gj-hc"], "since": "2026-10-17T11:37:49+05:30", "state": "ok", "status": 200, "title": "High Court of Gujarat"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hal-india.co.in/", "refs": ["body:in-hal"], "since": "2026-12-26T10:00:20+05:30", "state": "error"}
+{"final_url": "https://hal-india.co.in/", "id": "https://hal-india.co.in/", "refs": ["body:in-hal"], "since": "2026-12-27T09:20:54+05:30", "state": "ok", "status": 200, "title": "HAL – Hindustan Aeronautics Limited"}
 {"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://haryanapolice.gov.in/", "refs": ["body:hr-police"], "since": "2026-10-27T06:27:01+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hckrecruitment.keralacourts.in/", "refs": ["body:kl-hc"], "since": "2026-12-08T15:38:36+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hckrecruitment.keralacourts.in/hckrecruitment/", "refs": ["body:kl-hc"], "since": "2026-12-07T11:10:39+05:30", "state": "error"}
 {"final_url": "https://hcmimphal.nic.in/", "id": "https://hcmimphal.nic.in/", "refs": ["body:mn-hc"], "since": "2026-10-17T11:37:58+05:30", "state": "ok", "status": 200, "title": "High Court of Manipur at Imphal"}
-{"final_url": "https://hcraj.nic.in/hcraj/", "id": "https://hcraj.nic.in/", "refs": ["body:rj-hc"], "since": "2026-10-17T11:54:39+05:30", "state": "ok", "status": 200, "title": "Rajasthan High Court ~"}
+{"final_url": "https://hcraj.nic.in/hcraj/", "id": "https://hcraj.nic.in/", "refs": ["body:rj-hc"], "since": "2026-10-17T11:54:39+05:30", "state": "ok", "status": 200, "title": "Rajasthan High Court ^"}
 {"final_url": "https://highcourt.cg.gov.in/", "id": "https://highcourt.cg.gov.in/", "refs": ["body:cg-hc"], "since": "2026-10-17T11:38:05+05:30", "state": "ok", "status": 200, "title": "High Court of Chhattisgarh"}
 {"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://highcourtchd.gov.in/", "refs": ["body:ch-phhc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
 {"final_url": "https://highcourtofuttarakhand.gov.in/", "id": "https://highcourtofuttarakhand.gov.in/", "refs": ["body:uk-hc"], "since": "2026-10-17T11:38:10+05:30", "state": "ok", "status": 200, "title": "Homepage | High Court of Uttarakhand | at Nainital | India"}
@@ -124,7 +124,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hpsc.gov.in/", "refs": ["body:hr-hpsc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
 {"final_url": "https://hssc.gov.in/", "id": "https://hssc.gov.in/", "refs": ["body:hr-hssc"], "since": "2026-10-17T11:38:20+05:30", "state": "ok", "status": 200, "title": "Haryana Staff Selection Commission"}
 {"final_url": "https://hudco.org.in/", "id": "https://hudco.org.in/", "refs": ["body:in-hudco"], "since": "2026-10-17T11:38:19+05:30", "state": "ok", "status": 200, "title": ""}
-{"error": "DownloadTimeoutError: Getting https://hurl.net.in/ took longer than 30.0 seconds.", "id": "https://hurl.net.in/", "refs": ["body:in-hindustan-urvarak"], "since": "2026-12-26T10:00:38+05:30", "state": "error"}
+{"final_url": "https://hurl.net.in/", "id": "https://hurl.net.in/", "refs": ["body:in-hindustan-urvarak"], "since": "2026-12-26T10:00:38+05:30", "state": "error", "status": 500, "title": "Server Error (500)"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://iapt.org.in/", "refs": ["body:in-iapt"], "since": "2026-12-13T17:40:37+05:30", "state": "error"}
 {"final_url": "https://icar.org.in/", "id": "https://icar.org.in/", "refs": ["body:in-icar"], "since": "2026-10-17T11:38:27+05:30", "state": "ok", "status": 200, "title": "Home | Indian Council of Agricultural Research Krishi Bhavan"}
 {"final_url": "https://icmai.in/", "id": "https://icmai.in/", "refs": ["body:in-icmai"], "since": "2026-10-17T11:38:24+05:30", "state": "ok", "status": 200, "title": "ICMAI - The Institute of Cost Accountants of India"}
@@ -183,7 +183,7 @@
 {"final_url": "https://megpolice.gov.in/", "id": "https://megpolice.gov.in/", "refs": ["body:ml-police"], "since": "2026-10-17T11:40:56+05:30", "state": "ok", "status": 200, "title": "Official Website of Meghalaya Police, Government of Meghalaya, India"}
 {"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://mes.gov.in/", "refs": ["body:in-mes"], "since": "2026-10-17T11:55:15+05:30", "state": "error"}
 {"final_url": "https://mhsrb.telangana.gov.in/", "id": "https://mhsrb.telangana.gov.in/", "refs": ["body:tg-mhsrb"], "since": "2026-10-17T11:40:56+05:30", "state": "ok", "status": 200, "title": "MHSRB"}
-{"final_url": "https://midhani-india.in/", "id": "https://midhani-india.in/", "refs": ["body:in-midhani"], "since": "2026-10-24T06:05:37+05:30", "state": "ok", "status": 200, "title": "Mishra Dhatu Nigam Limited – MIDHANI"}
+{"final_url": "https://midhani-india.in/", "id": "https://midhani-india.in/", "refs": ["body:in-midhani"], "since": "2026-12-27T09:39:19+05:30", "state": "blocked", "status": 503, "title": ""}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://mpbse.nic.in/", "refs": ["body:mp-mpbse"], "since": "2026-12-25T10:09:49+05:30", "state": "error"}
 {"final_url": "https://mphc.gov.in/", "id": "https://mphc.gov.in/", "refs": ["body:mp-hc"], "since": "2026-12-20T08:26:08+05:30", "state": "ok", "status": 200, "title": "Home - High Court of Madhya Pradesh"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://mppsc.mp.gov.in/", "refs": ["body:mp-mppsc"], "since": "2026-10-17T11:55:45+05:30", "state": "error"}
@@ -263,7 +263,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://rrb.indianrailways.gov.in", "refs": ["body:in-rrb-bilaspur"], "since": "2026-10-17T11:59:16+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://rrbajmer.gov.in/", "refs": ["body:in-rrb-ajmer"], "since": "2026-10-17T11:56:34+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://rssb.rajasthan.gov.in/", "refs": ["body:rj-rssb"], "since": "2026-10-17T11:56:35+05:30", "state": "error"}
-{"final_url": "https://ruhsraj.org/", "id": "https://ruhsraj.org/", "refs": ["body:rj-ruhs"], "since": "2026-12-04T19:10:18+05:30", "state": "ok", "status": 200, "title": "RUHS-RAJASTHAN UNIVERSITY OF HEALTH SCIENCE"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://ruhsraj.org/", "refs": ["body:rj-ruhs"], "since": "2026-12-27T09:40:30+05:30", "state": "error"}
 {"final_url": "https://sailcareers.com/", "id": "https://sailcareers.com/", "refs": ["body:in-sail"], "since": "2026-10-17T11:44:42+05:30", "state": "ok", "status": 200, "title": "SAIL: Career Page"}
 {"final_url": "https://sainikschoolsociety.in/", "id": "https://sainikschoolsociety.in/", "refs": ["body:in-sainik-schools"], "since": "2026-10-17T11:44:49+05:30", "state": "ok", "status": 200, "title": "SAINIK SCHOOLS SOCIETY, MINISTRY OF DEFENCE, DELHI"}
 {"final_url": "https://sansad.in/phistory", "id": "https://sansad.in/", "refs": ["body:in-parliament"], "since": "2026-10-17T11:56:08+05:30", "state": "ok", "status": 200, "title": "Digital Sansad"}
@@ -365,7 +365,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.forests.tn.gov.in/", "refs": ["body:tn-forest"], "since": "2026-10-17T11:57:30+05:30", "state": "error"}
 {"final_url": "https://www.freejobalert.com/", "id": "https://www.freejobalert.com/", "refs": ["body:in-freejobalert"], "since": "2026-10-23T06:21:16+05:30", "state": "ok", "status": 200, "title": "Free Job Alert 2026: Latest Govt Jobs & Sarkari Naukri | FreeJobAlert.Com"}
 {"final_url": "https://www.gailonline.com/", "id": "https://www.gailonline.com/", "refs": ["body:in-gail"], "since": "2026-12-25T10:02:18+05:30", "state": "ok", "status": 200, "title": "GAIL India Limited"}
-{"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://www.gbshse.info/", "refs": ["body:ga-gbshse"], "since": "2026-12-14T18:10:21+05:30", "state": "error"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.gbshse.info/", "refs": ["body:ga-gbshse"], "since": "2026-12-14T18:10:21+05:30", "state": "error"}
 {"final_url": "https://www.gicre.in/en/", "id": "https://www.gicre.in/", "refs": ["body:in-gic-re"], "since": "2026-10-17T11:57:05+05:30", "state": "ok", "status": 200, "title": "Home | General Insurance Corporation of India"}
 {"final_url": "https://www.gseb.org/", "id": "https://www.gseb.org/", "refs": ["body:gj-gseb"], "since": "2026-12-12T19:38:43+05:30", "state": "ok", "status": 200, "title": "Gujarat Secondary and Higher Secondary Education Board, Gandhinagar"}
 {"final_url": "https://gsi.gov.in:443/", "id": "https://www.gsi.gov.in/", "refs": ["body:in-gsi"], "since": "2026-10-17T11:57:06+05:30", "state": "ok", "status": 200, "title": "GSI - Geological Survey of India | Ministry of Mines, Govt. of India"}
@@ -391,7 +391,7 @@
 {"final_url": "https://www.incometaxindia.gov.in/", "id": "https://www.incometaxindia.gov.in/", "refs": ["body:in-cbdt"], "since": "2026-10-17T11:49:47+05:30", "state": "blocked", "status": 403, "title": "Access Denied"}
 {"final_url": "https://www.indiannursingcouncil.org/", "id": "https://www.indiannursingcouncil.org/", "refs": ["body:in-inc"], "since": "2026-10-27T06:21:08+05:30", "state": "ok", "status": 200, "title": "Indian Nursing Council"}
 {"final_url": "https://www.indiapost.gov.in/", "id": "https://www.indiapost.gov.in/", "refs": ["body:in-india-post"], "since": "2026-12-26T09:53:57+05:30", "state": "ok", "status": 200, "title": "India Post"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.insuranceinstituteofindia.com/", "refs": ["body:in-iii"], "since": "2026-12-26T10:02:48+05:30", "state": "error"}
+{"final_url": "https://www.insuranceinstituteofindia.com/", "id": "https://www.insuranceinstituteofindia.com/", "refs": ["body:in-iii"], "since": "2026-12-27T09:33:10+05:30", "state": "ok", "status": 200, "title": "Home - - Insurance Institute Of India"}
 {"final_url": "https://www.iob.bank.in/en/", "id": "https://www.iob.bank.in/", "refs": ["body:in-iob"], "since": "2026-10-17T11:57:09+05:30", "state": "ok", "status": 200, "title": "Indian Overseas Bank: Personal Banking | One Stop Banking Solution - IOB"}
 {"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: www.ippbonline.com.", "id": "https://www.ippbonline.com/", "refs": ["body:in-ippb"], "since": "2026-10-17T11:57:08+05:30", "state": "error"}
 {"final_url": "https://www.ircon.org/", "id": "https://www.ircon.org/", "refs": ["body:in-ircon"], "since": "2026-10-17T11:49:53+05:30", "state": "ok", "status": 200, "title": "Home: - Official Website of IRCON International Limited"}
@@ -410,7 +410,7 @@
 {"final_url": "https://www.mea.gov.in/", "id": "https://www.mea.gov.in/", "refs": ["body:in-mea"], "since": "2026-12-24T10:10:55+05:30", "state": "blocked", "status": 403, "title": "ERROR: The request could not be satisfied"}
 {"final_url": "https://www.meconlimited.co.in/", "id": "https://www.meconlimited.co.in/", "refs": ["body:in-mecon"], "since": "2026-12-19T09:09:06+05:30", "state": "ok", "status": 200, "title": "MECON Limited"}
 {"final_url": "https://www.mha.gov.in/", "id": "https://www.mha.gov.in/", "refs": ["body:in-mha"], "since": "2026-10-17T11:58:08+05:30", "state": "ok", "status": 200, "title": "Home | Ministry of Home Affairs"}
-{"error": "DownloadTimeoutError: Getting https://www.mhc.tn.gov.in/ took longer than 30.0 seconds.", "id": "https://www.mhc.tn.gov.in/", "refs": ["body:tn-mhc"], "since": "2026-10-17T11:57:39+05:30", "state": "error"}
+{"final_url": "https://www.mhc.tn.gov.in/recruitment/login", "id": "https://www.mhc.tn.gov.in/", "refs": ["body:tn-mhc"], "since": "2026-12-27T09:42:05+05:30", "state": "ok", "status": 200, "title": "MHC-RECRUITMENT"}
 {"final_url": "https://www.mod.gov.in/", "id": "https://www.mod.gov.in/", "refs": ["body:in-mod"], "since": "2026-10-17T11:50:05+05:30", "state": "ok", "status": 200, "title": ""}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.mrb.tn.gov.in/", "refs": ["body:tn-mrb"], "since": "2026-10-27T06:30:01+05:30", "state": "error"}
 {"final_url": "https://www.mscepune.in/", "id": "https://www.mscepune.in/", "refs": ["body:mh-msce"], "since": "2026-10-17T11:50:07+05:30", "state": "ok", "status": 200, "title": "महाराष्ट्र राज्य परीक्षा परिषद"}
@@ -441,7 +441,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.punjabpolice.gov.in/", "refs": ["body:pb-police"], "since": "2026-10-17T11:57:43+05:30", "state": "error"}
 {"final_url": "https://www.rashtriyamilitaryschools.edu.in/", "id": "https://www.rashtriyamilitaryschools.edu.in/", "refs": ["body:in-rms"], "since": "2026-12-18T09:07:44+05:30", "state": "ok", "status": 200, "title": "RASHTRIYA MILITARY SCHOOLS-INDIA"}
 {"final_url": "https://www.rbi.org.in/", "id": "https://www.rbi.org.in/", "refs": ["body:in-rbi"], "since": "2026-12-12T19:40:47+05:30", "state": "ok", "status": 200, "title": "Home | Official website of Reserve Bank of India"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.rcfltd.com/", "refs": ["body:in-rcf"], "since": "2026-12-26T10:03:12+05:30", "state": "error"}
+{"final_url": "https://www.rcfltd.com/", "id": "https://www.rcfltd.com/", "refs": ["body:in-rcf"], "since": "2026-12-27T09:34:50+05:30", "state": "ok", "status": 200, "title": "Rashtriya Chemicals and Fertilizers Limited"}
 {"final_url": "https://www.rites.com/", "id": "https://www.rites.com/", "refs": ["body:in-rites"], "since": "2026-10-17T11:51:17+05:30", "state": "ok", "status": 200, "title": "RITES || THE INFRASTRUCTURE PEOPLE"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.rrbahmedabad.gov.in/", "refs": ["body:in-rrb-ahmedabad"], "since": "2026-10-17T11:57:45+05:30", "state": "error"}
 {"final_url": "https://www.rrbald.gov.in/", "id": "https://www.rrbald.gov.in/", "refs": ["body:in-rrb-prayagraj"], "since": "2026-10-17T11:51:21+05:30", "state": "not_found", "status": 404, "title": "Not Found"}
