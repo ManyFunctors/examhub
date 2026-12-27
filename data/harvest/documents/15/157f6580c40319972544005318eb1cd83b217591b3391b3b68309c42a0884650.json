@@ -1,0 +1,40 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "157f6580c40319972544005318eb1cd83b217591b3391b3b68309c42a0884650",
+  "url": "https://www.mhc.tn.gov.in/recruitment/docs/not_01_2021_appl.pdf",
+  "title": "APPLICATION FOR THE POSTS OF JUDICIAL AND NON JUDICIAL MEMBER IN TAMIL NADU STATE CONSUMER DISPUTES REDRESSAL COMMISSION.(English)",
+  "body": "tn-mhc",
+  "exam": "tn-mhc-staff",
+  "feed": "tn-mhc/recruitment-archives",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "61954d2f2a7108e5aa29fd8e0aaef3b53c9f70669bb8c90fabb57cf31b70360c",
+  "bytes": 234094,
+  "pages": 4,
+  "chars": 2452,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-27T20:27:38+05:30"
+ },
+ "kind": "notice",
+ "advertisement_no": "01/2021",
+ "dates": {
+  "age_as_on": {
+   "date": "2021-07-01",
+   "evidence": "(4) Date of Birth & Age (as on 1.7.2021) :",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "age": {
+  "as_on": "2021-07-01"
+ },
+ "exam": {
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ }
+}

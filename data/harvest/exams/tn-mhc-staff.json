@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "exam": "tn-mhc-staff",
+ "name": "Madras HC Staff Recruitment (Clerk, Stenographer, Typist, Peon, and district courts)",
+ "body": "tn-mhc",
+ "purpose": "recruitment",
+ "cycle": "2021",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "age_as_on": {
+    "date": "2021-07-01",
+    "source": {
+     "notice": "157f6580c40319972544005318eb1cd83b217591b3391b3b68309c42a0884650",
+     "url": "https://www.mhc.tn.gov.in/recruitment/docs/not_01_2021_appl.pdf",
+     "title": "APPLICATION FOR THE POSTS OF JUDICIAL AND NON JUDICIAL MEMBER IN TAMIL NADU STATE CONSUMER DISPUTES REDRESSAL COMMISSION.(English)",
+     "kind": "notice",
+     "page": 1
+    }
+   }
+  },
+  "advertisement_no": {
+   "value": "01/2021",
+   "source": {
+    "notice": "157f6580c40319972544005318eb1cd83b217591b3391b3b68309c42a0884650",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/not_01_2021_appl.pdf",
+    "title": "APPLICATION FOR THE POSTS OF JUDICIAL AND NON JUDICIAL MEMBER IN TAMIL NADU STATE CONSUMER DISPUTES REDRESSAL COMMISSION.(English)",
+    "kind": "notice"
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "apply",
+  "exam_date",
+  "fee",
+  "age",
+  "pay",
+  "eligibility",
+  "selection"
+ ],
+ "older_documents": 0
+}
