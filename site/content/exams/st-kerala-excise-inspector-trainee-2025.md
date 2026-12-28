@@ -305,7 +305,7 @@ link_apply         = 'https://keralapsc.gov.in/'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261227033322/https://keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf'
   document_title     = 'scrolling date change'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
