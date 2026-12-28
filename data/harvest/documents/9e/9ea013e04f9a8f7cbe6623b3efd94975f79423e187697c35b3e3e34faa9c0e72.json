@@ -1,0 +1,60 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "9ea013e04f9a8f7cbe6623b3efd94975f79423e187697c35b3e3e34faa9c0e72",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/20261228372764667.pdf",
+  "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) – 2027-reg.",
+  "body": "in-nta",
+  "exam": "in-cmat",
+  "feed": "in-nta/cmat",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "c9aca2d9f5231324b5fe2d7d04b62198ac70db5cc0ff041dbdfed4557f42de3a",
+  "bytes": 326562,
+  "pages": 2,
+  "chars": 3868,
+  "ocr": false,
+  "indic_share": 0.03,
+  "fetched": "2026-12-29T02:36:26+05:30"
+ },
+ "kind": "brochure",
+ "dates": {
+  "correction_window": {
+   "date": "2026-12-31",
+   "evidence": "Duration for Correction in Particulars Fields for Corrections CMAT-2027",
+   "page": 1,
+   "from": "table"
+  },
+  "exam_date": {
+   "date": "2027-02-11",
+   "evidence": "National Testing Agency will conduct the Common Management Admission Test (CMAT) - 2027 on 11 February 2027 in Computer Based Test (CBT) mode at various examination centres across the country",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Duration for Correction in Particulars Fields for Corrections CMAT-2027",
+   "key": "correction_window",
+   "date": "2026-12-31",
+   "page": 1
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://cmat.nta.nic.in/",
+   "https://nta.ac.in/",
+   "https://nta.gov.in/"
+  ]
+ },
+ "summary": {
+  "exam_date": "2027-02-11"
+ }
+}

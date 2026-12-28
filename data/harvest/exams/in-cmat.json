@@ -5,9 +5,43 @@
  "body": "in-nta",
  "purpose": "admission",
  "cycle": "2027",
- "documents": 23,
- "documents_in_cycle": 2,
+ "documents": 25,
+ "documents_in_cycle": 4,
  "fields": {
+  "dates": {
+   "correction_window": {
+    "date": "2026-12-31",
+    "source": {
+     "notice": "9ea013e04f9a8f7cbe6623b3efd94975f79423e187697c35b3e3e34faa9c0e72",
+     "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/20261228372764667.pdf",
+     "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) – 2027-reg.",
+     "kind": "brochure",
+     "page": 1
+    },
+    "alternatives": 1
+   },
+   "exam_date": {
+    "date": "2027-02-11",
+    "source": {
+     "notice": "9ea013e04f9a8f7cbe6623b3efd94975f79423e187697c35b3e3e34faa9c0e72",
+     "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/20261228372764667.pdf",
+     "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) – 2027-reg.",
+     "kind": "brochure",
+     "page": 1
+    },
+    "alternatives": 1
+   }
+  },
+  "exam_date": {
+   "value": "2027-02-11",
+   "source": {
+    "notice": "9ea013e04f9a8f7cbe6623b3efd94975f79423e187697c35b3e3e34faa9c0e72",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/20261228372764667.pdf",
+    "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) – 2027-reg.",
+    "kind": "brochure",
+    "page": 1
+   }
+  },
   "eligibility": {
    "value": {
     "education_levels": [
@@ -53,7 +87,6 @@
  },
  "gaps": [
   "apply",
-  "exam_date",
   "fee",
   "exam_pattern"
  ],

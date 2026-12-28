@@ -1,0 +1,157 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "8fdef90e98dd9f307f6b198359b5dcb175561b52a91c3af07696a1fd44ba9e3e",
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf",
+  "title": "16 of 2026 -- (28/12/2026)",
+  "body": "jk-jkssb",
+  "exam": "jk-jkssb-other",
+  "feed": "jk-jkssb/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "10e3ad362bdf879e86f3e05de3e358931a98914ca3e3381b9d3f3fb380228a1c",
+  "bytes": 882328,
+  "pages": 16,
+  "chars": 34874,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-29T02:36:24+05:30"
+ },
+ "kind": "result",
+ "advertisement_no": "tification",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-03-16",
+   "evidence": "The candidate(s) seeking to apply for the advertised posts shall be Domicile(s) of the Union Territory of Jammu & Kashmir and must possess a valid Domicile Certificate issued by the Competent Authority on the prescribed format on or before ",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 1111,
+  "by_category": {
+   "Unreserved": 445,
+   "OBC": 89,
+   "SC": 89,
+   "EWS": 110,
+   "jk:RBA": 111,
+   "jk:ALC/IB": 45
+  },
+  "rows": [
+   {
+    "label": "Home Department / DirectorGeneralof Police / Level -2 (19900 - 63200) / Constable(Armed) / UT / 1 Academic . Qualification: Matriculation . 2 PhysicalStandardTest . &PhysicalEndurance Test: MentionedinAnnexure“B” / Thecriteria forselection ismentioned in Annexure “C”",
+    "total": 998,
+    "by_category": {
+     "Unreserved": 399,
+     "SC": 80,
+     "OBC": 80,
+     "jk:ALC/IB": 40,
+     "jk:RBA": 100,
+     "EWS": 99
+    },
+    "page": 14
+   },
+   {
+    "label": "Home Department / DirectorGeneralof Police / Level -2 (19900 - 63200) / Constable(SDRF) / UT / 1 Academic . Qualification: Matriculation . 2 PhysicalStandardTest . &PhysicalEndurance Test: MentionedinAnnexure“B”",
+    "total": 113,
+    "by_category": {
+     "Unreserved": 46,
+     "SC": 9,
+     "OBC": 9,
+     "jk:ALC/IB": 5,
+     "jk:RBA": 11,
+     "EWS": 11
+    },
+    "page": 14
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "SC",
+    "EWS"
+   ],
+   "amount": 700,
+   "raw": "a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 600,
+   "raw": "a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 700,
+   "raw": "FEE PAYABLE: RS.700/- (RUPEES SEVEN HUNDRED ONLY)",
+   "page": 12
+  },
+  {
+   "categories": [
+    "SC",
+    "EWS"
+   ],
+   "amount": 600,
+   "raw": "IN CASE OF CANDIDATES BELONGING TO SC, ST-1, ST-2 & EWS CATEGORIES, THE FEE PAYABLE SHALL BE RS.600/- (RUPEES SIX HUNDRED ONLY)",
+   "page": 12
+  }
+ ],
+ "pay": [
+  {
+   "levels": [
+    2
+   ],
+   "text": "Pay Level 2",
+   "evidence": "Director General of Police Level-2 (19900- 63200) Constable (Armed) UT 399 80 100 100 80 40 100 99 998",
+   "page": 14
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "d) In case of candidates claiming possession of equivalent educational qualification (where it is applicable/required), it shall be mandatory to produce relevant Equivalence Certificate or seek equivalence from the concerned competent authorities as and when required by the Board",
+    "page": 3
+   }
+  ]
+ },
+ "selection": [
+  "Physical test"
+ ],
+ "exam": {
+  "negative_marking": {
+   "value": "One-fourth of the marks assigned for each wrong answer",
+   "page": 5
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.jkssb.nic.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 1111,
+  "apply": {
+   "until": "2027-03-16"
+  },
+  "fee": {
+   "min": 600,
+   "max": 700
+  },
+  "pay": "Pay Level 2",
+  "education": [
+   "Graduate"
+  ],
+  "selection": "Physical test"
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "9f5918cbeef848179b2c273308c6d7bafd2cbc16358639e5b452eb56c0ba55f6",
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+  "title": "15 of 2026 -- (28/12/2026)",
+  "body": "jk-jkssb",
+  "exam": "jk-jkssb-other",
+  "feed": "jk-jkssb/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "04fa020e85ed6971f51fe29e38614df42ec0d8370ba748985be823ae04df8785",
+  "bytes": 882753,
+  "pages": 16,
+  "chars": 34946,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-29T02:36:28+05:30"
+ },
+ "kind": "result",
+ "advertisement_no": "tification",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-03-09",
+   "evidence": "The candidate(s) seeking to apply for the advertised posts shall be Domicile(s) of the Union Territory of Jammu & Kashmir and must possess a valid Domicile Certificate issued by the Competent Authority on the prescribed format on or before ",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 1346,
+  "by_category": {
+   "Unreserved": 539,
+   "OBC": 107,
+   "SC": 109,
+   "EWS": 134,
+   "jk:RBA": 134
+  },
+  "rows": [
+   {
+    "label": "Home Department / Director General of Police / Level -2 (19900 - 63200) / Constable Executive Police / Division Jammu / 1 Academic . / The criteria for selection is mentioned in Annexure “C”",
+    "total": 1204,
+    "by_category": {
+     "Unreserved": 482,
+     "SC": 97,
+     "OBC": 96,
+     "jk:RBA": 120,
+     "EWS": 120
+    },
+    "page": 14
+   },
+   {
+    "label": "Home Department / Director General of Police / Level -2 (19900 - 63200) / Constable Executive Police / Division Kashmir / The criteria for selection is mentioned in Annexure “C”",
+    "total": 142,
+    "by_category": {
+     "Unreserved": 57,
+     "SC": 12,
+     "OBC": 11,
+     "jk:RBA": 14,
+     "EWS": 14
+    },
+    "page": 14
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "SC",
+    "EWS"
+   ],
+   "amount": 700,
+   "raw": "a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 600,
+   "raw": "a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 700,
+   "raw": "FEE PAYABLE: RS.700/- (RUPEES SEVEN HUNDRED ONLY)",
+   "page": 12
+  },
+  {
+   "categories": [
+    "SC",
+    "EWS"
+   ],
+   "amount": 600,
+   "raw": "IN CASE OF CANDIDATES BELONGING TO SC, ST-1, ST-2 & EWS CATEGORIES, THE FEE PAYABLE SHALL BE RS.600/- (RUPEES SIX HUNDRED ONLY)",
+   "page": 12
+  }
+ ],
+ "pay": [
+  {
+   "levels": [
+    2
+   ],
+   "text": "Pay Level 2",
+   "evidence": "Level-2 (19900- 63200)",
+   "page": 14
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "d) In case of candidates claiming possession of equivalent educational qualification (where it is applicable/required), it shall be mandatory to produce relevant Equivalence Certificate or seek equivalence from the concerned competent authorities as and when required by the Board",
+    "page": 3
+   }
+  ]
+ },
+ "selection": [
+  "Physical test"
+ ],
+ "exam": {
+  "negative_marking": {
+   "value": "One-fourth of the marks assigned for each wrong answer",
+   "page": 5
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.jkssb.nic.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 1346,
+  "apply": {
+   "until": "2027-03-09"
+  },
+  "fee": {
+   "min": 600,
+   "max": 700
+  },
+  "pay": "Pay Level 2",
+  "education": [
+   "Graduate"
+  ],
+  "selection": "Physical test"
+ }
+}
