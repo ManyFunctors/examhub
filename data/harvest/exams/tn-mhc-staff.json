@@ -4,41 +4,273 @@
  "name": "Madras HC Staff Recruitment (Clerk, Stenographer, Typist, Peon, and district courts)",
  "body": "tn-mhc",
  "purpose": "recruitment",
- "cycle": "2021",
- "documents": 1,
- "documents_in_cycle": 1,
+ "cycle": "2026",
+ "documents": 3,
+ "documents_in_cycle": 2,
  "fields": {
+  "vacancies": {
+   "value": {
+    "total": 143,
+    "rows": [
+     {
+      "label": "1 . / Junior Transcriptor / Pay Level - 5 : Rs .29 ,200 92 ,300 –",
+      "total": 113,
+      "page": 4
+     },
+     {
+      "label": "2 . / Transport Assistant / Chauffeur / Pay Level – 5 : Rs .29 ,200 92 ,300 –",
+      "total": 25,
+      "page": 4
+     },
+     {
+      "label": "3 . / Photocopier Operator / Pay Level - 4 : Rs .25 ,500 81 ,100 –",
+      "total": 4,
+      "page": 4
+     },
+     {
+      "label": "4 . / Bearer / Pay Level - 3 : Rs .21 ,700 69 ,100 –",
+      "total": 1,
+      "page": 4
+     }
+    ],
+    "from": "table"
+   },
+   "source": {
+    "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+    "kind": "advertisement"
+   }
+  },
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "tn:SC(A)",
+      "Destitute Widow",
+      "Widow"
+     ],
+     "except": true,
+     "amount": 8000,
+     "raw": "candidates belonging to other States/Union Territories i.e. except the State of Tamil Nadu and Union Territory of Puducherry, who have applied by citing their communal status in their respective States / Union Territories and without…",
+     "page": 3
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 4000,
+     "raw": "candidates belonging to other States/Union Territories i.e. except the State of Tamil Nadu and Union Territory of Puducherry, who have applied by citing their communal status in their respective States / Union Territories and without…",
+     "page": 3
+    },
+    {
+     "categories": [
+      "All candidates"
+     ],
+     "amount": 8000,
+     "raw": "candidates belonging to other States/Union Territories i.e. except the State of Tamil Nadu and Union Territory of Puducherry, who have applied by citing their communal status in their respective States / Union Territories and without…",
+     "page": 3
+    }
+   ],
+   "source": {
+    "notice": "98204e0f36a889b42f83eabd8d891b3d378311676904142fed6096a952425711",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/COMMON INSTRUCTION TO THE CANDIDATES-Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "\"Common Instructions to the candidates for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator)(iii) Transport Assistant / Chauffeur (Driver) and (iv) Bearer (Notification No.212/2026 dated 27.12.2026) in the Madras High Court Service\". [27thDecember 2026]",
+    "kind": "advertisement",
+    "page": 3
+   },
+   "alternatives": 1
+  },
+  "age": {
+   "value": {
+    "limits": [
+     {
+      "max": 48,
+      "evidence": "(b) The maximum age limit 48 years for those who do not belong to SC, SC(A), ST, MBC/DC, BC and BCM as on 01.07.2026",
+      "page": 6
+     },
+     {
+      "max": 45,
+      "evidence": "(d) Meritorious Sportspersons:- As per G.O. (Ms.) No.43, Youth Welfare and Sports Development (S1) Department, dated 28.11.2019, read with G.O. (Ms.) No.6, Youth Welfare and Sports Development (S1) Department, dated 20.02.2019, three…",
+      "page": 7
+     }
+    ],
+    "as_on": "2026-07-01"
+   },
+   "source": {
+    "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+    "kind": "advertisement",
+    "page": 6
+   }
+  },
   "dates": {
    "age_as_on": {
-    "date": "2021-07-01",
+    "date": "2026-07-01",
     "source": {
-     "notice": "157f6580c40319972544005318eb1cd83b217591b3391b3b68309c42a0884650",
-     "url": "https://www.mhc.tn.gov.in/recruitment/docs/not_01_2021_appl.pdf",
-     "title": "APPLICATION FOR THE POSTS OF JUDICIAL AND NON JUDICIAL MEMBER IN TAMIL NADU STATE CONSUMER DISPUTES REDRESSAL COMMISSION.(English)",
-     "kind": "notice",
+     "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+     "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+     "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+     "kind": "advertisement",
+     "page": 5
+    }
+   },
+   "payment_deadline": {
+    "date": "2027-01-28",
+    "source": {
+     "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+     "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+     "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+     "kind": "advertisement",
+     "page": 1
+    }
+   },
+   "registration_deadline": {
+    "date": "2027-01-27",
+    "source": {
+     "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+     "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+     "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+     "kind": "advertisement",
      "page": 1
     }
    }
   },
-  "advertisement_no": {
-   "value": "01/2021",
+  "apply": {
+   "value": {
+    "from": null,
+    "until": "2027-01-27"
+   },
    "source": {
-    "notice": "157f6580c40319972544005318eb1cd83b217591b3391b3b68309c42a0884650",
-    "url": "https://www.mhc.tn.gov.in/recruitment/docs/not_01_2021_appl.pdf",
-    "title": "APPLICATION FOR THE POSTS OF JUDICIAL AND NON JUDICIAL MEMBER IN TAMIL NADU STATE CONSUMER DISPUTES REDRESSAL COMMISSION.(English)",
-    "kind": "notice"
+    "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+    "kind": "advertisement",
+    "page": 1
+   }
+  },
+  "advertisement_no": {
+   "value": "212",
+   "source": {
+    "notice": "98204e0f36a889b42f83eabd8d891b3d378311676904142fed6096a952425711",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/COMMON INSTRUCTION TO THE CANDIDATES-Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "\"Common Instructions to the candidates for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator)(iii) Transport Assistant / Chauffeur (Driver) and (iv) Bearer (Notification No.212/2026 dated 27.12.2026) in the Madras High Court Service\". [27thDecember 2026]",
+    "kind": "advertisement"
+   },
+   "alternatives": 1
+  },
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Graduate"
+    ],
+    "clauses": [
+     {
+      "text": "(e) All the educational and technical qualifications possessed by the applicants, apart from the required qualification (including the educational qualifications for which he/ she has appeared, but not passed/ awaiting result) as on the date of Notification shall be furnished in the online…",
+      "page": 11
+     }
+    ]
+   },
+   "source": {
+    "notice": "98204e0f36a889b42f83eabd8d891b3d378311676904142fed6096a952425711",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/COMMON INSTRUCTION TO THE CANDIDATES-Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "\"Common Instructions to the candidates for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator)(iii) Transport Assistant / Chauffeur (Driver) and (iv) Bearer (Notification No.212/2026 dated 27.12.2026) in the Madras High Court Service\". [27thDecember 2026]",
+    "kind": "advertisement"
+   },
+   "alternatives": 1
+  },
+  "exam_pattern": {
+   "value": [
+    {
+     "paper": "PART -A: Tamil Eligibility Test [Refer G O Ms No 133 Human . . . . , Resources (M) Department dated , 01 12 2021 ] . . . FOR PERSONS WITH DISABILITIES: Onlyforthepersonswithdisabilities , who opt for 'General English' in Common Written Examination the , syllabuswillbeinEnglish .",
+     "page": 10,
+     "questions": 50,
+     "marks": 50,
+     "duration": "150 Minutes"
+    },
+    {
+     "paper": "PART -B: General Knowledge and Aptitude .",
+     "page": 10,
+     "questions": 75,
+     "marks": 75
+    },
+    {
+     "paper": "PART -B:",
+     "page": 11
+    },
+    {
+     "paper": "PART -A: Tamil Eligibility Test [Refer G O Ms No 133 Human . . . . , Resources (M) Department dated , 01 12 2021 ] . . . FOR PERSONS WITH DISABILITIES: Onlyforthepersonswithdisabilities , who opt for 'General English' in Written Examination the syllabus , will beinEnglish .",
+     "page": 11,
+     "questions": 50,
+     "marks": 50,
+     "duration": "150 Minutes"
+    },
+    {
+     "paper": "PART -B: General Knowledge Dri ving , Theoryand Traffic Rules .",
+     "page": 11,
+     "questions": 75,
+     "marks": 75
+    },
+    {
+     "paper": "PART -A: Tamil Eligibility Test [Refer G O Ms No 133 Human . . . . , Resources (M) Department dated , 01 12 2021 ] . . . FOR PERSONS WITH DISABILITIES: Onlyforthepersonswithdisabilities , who opt for 'General English' in Written Examination the syllabus , will beinEnglish .",
+     "page": 12,
+     "questions": 25,
+     "marks": 25,
+     "duration": "90 Minutes"
+    },
+    {
+     "paper": "PART -B: Basic knowledge with respect to Hotel management/ catering technology .",
+     "page": 12,
+     "questions": 50,
+     "marks": 50
+    }
+   ],
+   "source": {
+    "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+    "kind": "advertisement"
+   }
+  },
+  "pay": {
+   "value": [
+    {
+     "levels": [
+      5
+     ],
+     "text": "Pay Level 5",
+     "evidence": "Junior Transcriptor Pay Level - 5 :",
+     "page": 4
+    },
+    {
+     "levels": [
+      4
+     ],
+     "text": "Pay Level 4",
+     "evidence": "Photocopier Operator Pay Level - 4 :",
+     "page": 4
+    },
+    {
+     "levels": [
+      3
+     ],
+     "text": "Pay Level 3",
+     "evidence": "Bearer Pay Level - 3 :",
+     "page": 4
+    }
+   ],
+   "source": {
+    "notice": "daed687cf97903271534e7a5ad1e1904505e68751e103887acf3a2787688f3bc",
+    "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+    "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur (Driver) (iv) Bearer in the Madras High Court Service. [27th December 2026]",
+    "kind": "advertisement"
    }
   }
  },
  "gaps": [
-  "vacancies",
-  "apply",
   "exam_date",
-  "fee",
-  "age",
-  "pay",
-  "eligibility",
   "selection"
  ],
- "older_documents": 0
+ "older_documents": 1
 }

@@ -1,0 +1,85 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "98204e0f36a889b42f83eabd8d891b3d378311676904142fed6096a952425711",
+  "url": "https://www.mhc.tn.gov.in/recruitment/docs/COMMON INSTRUCTION TO THE CANDIDATES-Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+  "title": "\"Common Instructions to the candidates for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator)(iii) Transport Assistant / Chauffeur (Driver) and (iv) Bearer (Notification No.212/2026 dated 27.12.2026) in the Madras High Court Service\". [27thDecember 2026]",
+  "body": "tn-mhc",
+  "exam": "tn-mhc-staff",
+  "feed": "tn-mhc/recruitment",
+  "published": "2026-12-27",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "bf44066e91d884362cd9d1b94c052b75f5dd4535dad819734896e4cc21c35264",
+  "bytes": 706601,
+  "pages": 25,
+  "chars": 55693,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-28T10:49:28+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "212",
+ "fees": [
+  {
+   "categories": [
+    "tn:SC(A)",
+    "Destitute Widow",
+    "Widow"
+   ],
+   "except": true,
+   "amount": 8000,
+   "raw": "candidates belonging to other States/Union Territories i.e. except the State of Tamil Nadu and Union Territory of Puducherry, who have applied by citing their communal status in their respective States / Union Territories and without…",
+   "page": 3
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 4000,
+   "raw": "candidates belonging to other States/Union Territories i.e. except the State of Tamil Nadu and Union Territory of Puducherry, who have applied by citing their communal status in their respective States / Union Territories and without…",
+   "page": 3
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 8000,
+   "raw": "candidates belonging to other States/Union Territories i.e. except the State of Tamil Nadu and Union Territory of Puducherry, who have applied by citing their communal status in their respective States / Union Territories and without…",
+   "page": 3
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "(e) All the educational and technical qualifications possessed by the applicants, apart from the required qualification (including the educational qualifications for which he/ she has appeared, but not passed/ awaiting result) as on the date of Notification shall be furnished in the online…",
+    "page": 11
+   }
+  ]
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 16
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.mhc.tn.gov.in/",
+   "http://www.mhc.tn.gov.in/"
+  ]
+ },
+ "summary": {
+  "fee": {
+   "min": 4000,
+   "max": 8000
+  },
+  "education": [
+   "Graduate"
+  ]
+ }
+}
