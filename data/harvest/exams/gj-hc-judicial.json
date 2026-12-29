@@ -5,9 +5,19 @@
  "body": "gj-hc",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 38,
- "documents_in_cycle": 4,
- "fields": {},
+ "documents": 39,
+ "documents_in_cycle": 5,
+ "fields": {
+  "advertisement_no": {
+   "value": "LD/MSM/e-file/12/2026",
+   "source": {
+    "notice": "c3d0e5fef613e0b51945b565d77e432fcf219feed3d965142e0a63ac663daf8b",
+    "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notification - Transfer and Posting of Judicial Officers (District Judge cadre) Gujarat High Court 29122026.pdf",
+    "title": "Notification - Transfer and Posting of Judicial Officers (District Judge cadre) Gujarat High Court 29122026",
+    "kind": "notice"
+   }
+  }
+ },
  "gaps": [
   "vacancies",
   "apply",

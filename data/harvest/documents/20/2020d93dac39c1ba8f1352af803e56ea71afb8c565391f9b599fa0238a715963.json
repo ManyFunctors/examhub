@@ -1,0 +1,74 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "2020d93dac39c1ba8f1352af803e56ea71afb8c565391f9b599fa0238a715963",
+  "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612291318106404.pdf",
+  "title": "Standard Operating Procedure (SOP) for All India Sainik Schools Admission Counselling (AISSAC) – 2027",
+  "body": "in-nta",
+  "exam": "in-aissee",
+  "feed": "in-nta/aissee",
+  "doc_type": "counselling"
+ },
+ "document": {
+  "sha256": "374dd8d29d904c9162b88ec648b8a3d9307223bc85823737f41668da8502dd41",
+  "bytes": 538230,
+  "pages": 32,
+  "chars": 72022,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-29T17:17:05+05:30"
+ },
+ "kind": "notice",
+ "vacancies": {
+  "total": 10,
+  "evidence": "13.4 In Class VI of each Sainik School, 10% of the total vacancies or 10 seats, (whichever is more), are reserved for girl candidates",
+  "page": 7,
+  "from": "text"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 100,
+   "raw": "41.1.2 The school may charge a fee of Rs.100/- (Rs.50/- from SC/ST candidates) for holding a Review Medical Board",
+   "page": 22
+  },
+  {
+   "categories": [
+    "SC",
+    "ST"
+   ],
+   "amount": 50,
+   "raw": "41.1.2 The school may charge a fee of Rs.100/- (Rs.50/- from SC/ST candidates) for holding a Review Medical Board",
+   "page": 22
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "The allocated seat will be confirmed or cancelled based on the validity of the document(s) produced in response to the query(ies) and the candidate meeting the eligibility criteria",
+    "page": 22
+   }
+  ]
+ },
+ "links": {
+  "other": [
+   "https://pesa.ncog.gov.in/sainikschoolecounselling",
+   "https://sainikschoolssociety.bisag-n.gov.in/sainikschoolecounselling/"
+  ]
+ },
+ "summary": {
+  "vacancies": 10,
+  "fee": {
+   "min": 50,
+   "max": 100
+  },
+  "education": [
+   "Graduate"
+  ]
+ }
+}
