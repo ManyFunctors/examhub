@@ -1,0 +1,157 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "bf85a348276b0d830d7b2b5104b50c9df6ff5204c759a9b0de456386ce1af76f",
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf",
+  "title": "17 of 2026 -- (28/12/2026)",
+  "body": "jk-jkssb",
+  "exam": "jk-jkssb-other",
+  "feed": "jk-jkssb/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "a6d4a9e1193d521122eff832d136bdedb8f61d795d74be562f910dac3c595288",
+  "bytes": 887139,
+  "pages": 17,
+  "chars": 35321,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-29T09:12:41+05:30"
+ },
+ "kind": "result",
+ "advertisement_no": "tification",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-02-28",
+   "evidence": "The candidate(s) seeking to apply for the advertised posts shall be Domicile(s) of the Union Territory of Jammu & Kashmir and must possess a valid Domicile Certificate issued by the Competent Authority on the prescribed format on or before ",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 187,
+  "by_category": {
+   "Unreserved": 74,
+   "OBC": 16,
+   "SC": 15,
+   "EWS": 18,
+   "jk:RBA": 19,
+   "jk:ALC/IB": 7
+  },
+  "rows": [
+   {
+    "label": "Home Department / DirectorGeneralof Police / Level -2 (19900 - 63200) / Constable (Telecommunication) / UT / 1 AcademicQualification: . 10+2(withScience) 2 PhysicalStandardTest& . PhysicalEnduranceTest: MentionedinAnnexure“B” / Thecriteria forselection ismentioned in Annexure “C”",
+    "total": 179,
+    "by_category": {
+     "Unreserved": 71,
+     "SC": 14,
+     "OBC": 15,
+     "jk:ALC/IB": 7,
+     "jk:RBA": 18,
+     "EWS": 18
+    },
+    "page": 14
+   },
+   {
+    "label": "Home Department / DirectorGeneralof Police / Level -2 (19900 - 63200) / Constable(Photographer) / UT / Thecriteria forselection ismentioned in Annexure “C”",
+    "total": 8,
+    "by_category": {
+     "Unreserved": 3,
+     "SC": 1,
+     "OBC": 1,
+     "jk:ALC/IB": 0,
+     "jk:RBA": 1,
+     "EWS": 0
+    },
+    "page": 14
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "SC",
+    "EWS"
+   ],
+   "amount": 700,
+   "raw": "a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 600,
+   "raw": "a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 700,
+   "raw": "FEE PAYABLE: RS.700/- (RUPEES SEVEN HUNDRED ONLY)",
+   "page": 12
+  },
+  {
+   "categories": [
+    "SC",
+    "EWS"
+   ],
+   "amount": 600,
+   "raw": "IN CASE OF CANDIDATES BELONGING TO SC, ST-1, ST-2 & EWS CATEGORIES, THE FEE PAYABLE SHALL BE RS.600/- (RUPEES SIX HUNDRED ONLY)",
+   "page": 12
+  }
+ ],
+ "pay": [
+  {
+   "levels": [
+    2
+   ],
+   "text": "Pay Level 2",
+   "evidence": "Level-2 (19900- 63200)",
+   "page": 14
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "d) In case of candidates claiming possession of equivalent educational qualification (where it is applicable/required), it shall be mandatory to produce relevant Equivalence Certificate or seek equivalence from the concerned competent authorities as and when required by the Board",
+    "page": 3
+   }
+  ]
+ },
+ "selection": [
+  "Physical test"
+ ],
+ "exam": {
+  "negative_marking": {
+   "value": "One-fourth of the marks assigned for each wrong answer",
+   "page": 5
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.jkssb.nic.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 187,
+  "apply": {
+   "until": "2027-02-28"
+  },
+  "fee": {
+   "min": 600,
+   "max": 700
+  },
+  "pay": "Pay Level 2",
+  "education": [
+   "Graduate"
+  ],
+  "selection": "Physical test"
+ }
+}

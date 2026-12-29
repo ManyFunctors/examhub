@@ -1,0 +1,59 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "aa7d398643ec38febad371a7616a5f648e6ffee70f511bc88d3d8669cf7d4896",
+  "url": "https://keralapsc.gov.in/sites/default/files/2026-12/RL_230_2025_TrainingInstr_Dman_Civil_NCA_ST.pdf",
+  "title": "Featured Latest, Statewide, 2026 TRAINING INSTRUCTOR (DRAFTSMAN-CIVIL) (FIRST NCA- SCHEDULED TRIBE) (Category No. 230/2025) in SCHEDULED CASTES DEVELOPMENT DEPARTMENT Ranked List No. : 978/2026/SS IV with effect from 28.12.2026. TRAINING INSTRUCTOR (DRAFTSMAN-CIVIL) (FIRST NCA- SCHEDULED TRIBE) (Category No. 230/2025) in SCHEDULED CASTES DEVELOPMENT DEPARTMENT Download 28-12-2026",
+  "body": "kl-kpsc",
+  "exam": "kl-kpsc-other",
+  "feed": "kl-kpsc/ranked-lists",
+  "published": "2026-12-28",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "66e386cf47f06d5bbcbbb935dcf41aa8773743ef477b5d53fb160245afbfae5d",
+  "bytes": 111457,
+  "pages": 3,
+  "chars": 6283,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-29T09:12:40+05:30"
+ },
+ "kind": "schedule",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-01-11",
+   "evidence": "A period of 15 (Fifteen) days time to apply for rechecking of Answer Scripts will be allowed to candidates with effect from the date on which the Ranked List is uploaded in the website of the Commission.(ie on or before 11.01.2027)",
+   "page": 2,
+   "from": "text"
+  },
+  "exam_date": {
+   "date": "2026-06-30",
+   "evidence": "STATEWIDE No.978/2026/SS IV NOTE (6) :- The A part and B part of OMR scripts will be destroyed after completing 6 months period from the date of finalisation of last Ranked List included in the common examination held on 30.06.2026",
+   "page": 3,
+   "from": "text"
+  }
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 2
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.kerala",
+   "https://www.keralapsc.gov.in"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2027-01-11"
+  },
+  "exam_date": "2026-06-30"
+ }
+}
