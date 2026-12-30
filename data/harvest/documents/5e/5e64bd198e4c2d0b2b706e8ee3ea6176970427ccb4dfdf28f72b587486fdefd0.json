@@ -1,0 +1,217 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "5e64bd198e4c2d0b2b706e8ee3ea6176970427ccb4dfdf28f72b587486fdefd0",
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+  "title": "18 of 2026 -- (30/12/2026)",
+  "body": "jk-jkssb",
+  "exam": "jk-jkssb-other",
+  "feed": "jk-jkssb/advertisements",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "ed920f04e848678bfae5588fc38fe87e91fc63c5ef6de8541e8a6cd41e1b6948",
+  "bytes": 1194439,
+  "pages": 31,
+  "chars": 55111,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2026-12-30T20:34:03+05:30"
+ },
+ "kind": "result",
+ "advertisement_no": "tification",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-03-23",
+   "evidence": "The candidate(s) seeking to apply for the advertised posts shall be the Domicile(s) of the Union Territory of Jammu & Kashmir and must possess a valid Domicile Certificate issued by the Competent Authority on the prescribed format on or bef",
+   "page": 2,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 2,
+  "by_category": {
+   "Unreserved": 2,
+   "OBC": 0,
+   "SC": 0,
+   "EWS": 0,
+   "jk:RBA": 0,
+   "jk:ALC/IB": 0
+  },
+  "rows": [
+   {
+    "label": "Home / DirectorSainik WelfareJ&K / Level -4 (25500 - 81100) / Junior Assistant / Udhampur / i)ShoulddeemedtobeGraduatefromDefence forces/Anyrecognised Universitywith knowledgeoftypeWritinghaving notlessthan 35 wordsspeedperminute . ii) Should be an Ex-Servicemen retired in the rankofJCO/NCO . iii)Shouldbearanexemplarycharacteratthe timeofretirementfromdefenceservices . iv)Shouldqualifyentrancetestasper prescribedsyllabus / TheExamination schemeshallcomprise of02stages: StageI:OMRbased writtenExamination comprisingof80Marks StageII:SkillTest(Type Test)comprisingof20 Marks .",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 0,
+     "OBC": 0,
+     "jk:ALC/IB": 0,
+     "jk:RBA": 0,
+     "EWS": 0
+    },
+    "page": 15
+   },
+   {
+    "label": "Home / DirectorSainik WelfareJ&K / Level -4 (25500 - 81100) / Junior Assistant / Doda / i)ShoulddeemedtobeGraduatefromDefence / TheExamination schemeshallcomprise of02stages: StageI:OMRbased writtenExamination comprisingof80Marks StageII:SkillTest(Type Test)comprisingof20 Marks .",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1,
+     "SC": 0,
+     "OBC": 0,
+     "jk:ALC/IB": 0,
+     "jk:RBA": 0,
+     "EWS": 0
+    },
+    "page": 15
+   }
+  ],
+  "from": "table"
+ },
+ "fees": [
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 700,
+   "raw": "a) i) For Posts involving two stage examination:- Fee payable: Rs. 700/-(Rupees Seven Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "SC",
+    "EWS",
+    "PwBD"
+   ],
+   "amount": 600,
+   "raw": "In case of candidates belonging to SC, ST-1, ST-2, EWS and PwBD category, the fee payable shall be Rs. 600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "All candidates"
+   ],
+   "amount": 600,
+   "raw": "ii) For Posts involving single stage examination:- Fee payable: Rs. 600/-(Rupees Six Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "SC",
+    "EWS",
+    "PwBD"
+   ],
+   "amount": 500,
+   "raw": "In case of candidates belonging to SC, ST-1, ST-2, EWS and PwBD category, the fee payable shall be Rs. 500/-(Rupees Five Hundred only)",
+   "page": 5
+  },
+  {
+   "categories": [
+    "SC",
+    "PwBD",
+    "EWS"
+   ],
+   "amount": 500,
+   "raw": "IN CASE OF CANDIDATES BELONGING TO SC, ST-1, ST-2, PWBD & EWS CATEGORIES, THE FEE PAYABLE SHALL BE RS.500/- (RUPEES FIVE HUNDRED ONLY)",
+   "page": 13
+  }
+ ],
+ "pay": [
+  {
+   "levels": [
+    4
+   ],
+   "text": "Pay Level 4",
+   "evidence": "Department Department/Sub Department- Appointing Authority Pay Scale of the Post Name of the post Cadre of the post OM SC ST1 ST2 OBC ALC/ IB RBA EWS Total Qualification prescribed Criteria for Selection 351 Home Director Sainik Welfare J&K Level-4 (25500- 81100) Junior Assistant Udhampur 1 0 0 0…",
+   "page": 15
+  },
+  {
+   "levels": [
+    2
+   ],
+   "text": "Pay Level 2",
+   "evidence": "354 Home Director Sainik Welfare J&K Level-2 (19900- 63200) Welfare Organiser Srinagar 1 1 0 0 0 0 0 0 2 i) Should deemed to be Graduate from Defence forces /Any recognised University with knowledge of type Writing having not less than 35 words speed per minute",
+   "page": 16
+  }
+ ],
+ "eligibility": {
+  "education_levels": [
+   "Graduate"
+  ],
+  "clauses": [
+   {
+    "text": "d) In case of candidates claiming possession of equivalent educational qualification (where it is applicable/required), it shall be mandatory to produce relevant Equivalence Certificate or seek equivalence from the concerned competent authorities as and when required by the Board",
+    "page": 3
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 16
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 17
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 17
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 18
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 18
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 19
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 19
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 20
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 20
+   },
+   {
+    "text": "iv) Should have six months certificate course in Computer application from recognised institute",
+    "page": 21
+   }
+  ]
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 15
+  },
+  "negative_marking": {
+   "value": "One-fourth of the marks assigned for each wrong answer",
+   "page": 6
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.jkssb.nic.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 2,
+  "apply": {
+   "until": "2027-03-23"
+  },
+  "fee": {
+   "min": 500,
+   "max": 700
+  },
+  "pay": "Pay Level 4",
+  "education": [
+   "Graduate"
+  ]
+ }
+}

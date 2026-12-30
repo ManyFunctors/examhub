@@ -5,8 +5,8 @@
  "body": "jk-jkssb",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 10,
- "documents_in_cycle": 9,
+ "documents": 11,
+ "documents_in_cycle": 10,
  "fields": {
   "vacancies": {
    "value": {
@@ -90,26 +90,26 @@
   },
   "dates": {
    "registration_deadline": {
-    "date": "2027-02-28",
+    "date": "2027-03-23",
     "source": {
-     "notice": "bf85a348276b0d830d7b2b5104b50c9df6ff5204c759a9b0de456386ce1af76f",
-     "url": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf",
-     "title": "17 of 2026 -- (28/12/2026)",
+     "notice": "5e64bd198e4c2d0b2b706e8ee3ea6176970427ccb4dfdf28f72b587486fdefd0",
+     "url": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+     "title": "18 of 2026 -- (30/12/2026)",
      "kind": "result",
      "page": 2
     },
-    "alternatives": 8
+    "alternatives": 9
    }
   },
   "apply": {
    "value": {
     "from": null,
-    "until": "2027-02-28"
+    "until": "2027-03-23"
    },
    "source": {
-    "notice": "bf85a348276b0d830d7b2b5104b50c9df6ff5204c759a9b0de456386ce1af76f",
-    "url": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf",
-    "title": "17 of 2026 -- (28/12/2026)",
+    "notice": "5e64bd198e4c2d0b2b706e8ee3ea6176970427ccb4dfdf28f72b587486fdefd0",
+    "url": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+    "title": "18 of 2026 -- (30/12/2026)",
     "kind": "result",
     "page": 2
    }
@@ -122,7 +122,7 @@
     "title": "12 of 2026 -- (02/12/2026)",
     "kind": "advertisement"
    },
-   "alternatives": 8
+   "alternatives": 9
   },
   "eligibility": {
    "value": {
