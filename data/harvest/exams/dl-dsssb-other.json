@@ -5,10 +5,230 @@
  "body": "dl-dsssb",
  "purpose": "recruitment",
  "cycle": "2026",
- "documents": 13,
- "documents_in_cycle": 1,
+ "documents": 14,
+ "documents_in_cycle": 2,
  "fields": {
+  "vacancies": {
+   "value": {
+    "total": 293,
+    "rows": [
+     {
+      "label": "26 / Assistant Teacher (Nursery) / Directorate ofEducation / --",
+      "total": 93,
+      "page": 1
+     },
+     {
+      "label": "26 / PostGraduate Teacher (Computer Science) / Directorate ofEducation / --",
+      "total": 7,
+      "page": 1
+     },
+     {
+      "label": "26 / MusicTeacher / Directorate ofEducation / --",
+      "total": 23,
+      "page": 1
+     },
+     {
+      "label": "26 / Librarian / Directorate ofEducation / --",
+      "total": 96,
+      "page": 1
+     },
+     {
+      "label": "26 / Drawing Teacher / Directorate ofEducation / --",
+      "total": 63,
+      "page": 1
+     },
+     {
+      "label": "26 / Labour Welfare Superintendent / Municipal Corporations ofDelhi / --",
+      "total": 10,
+      "page": 1
+     },
+     {
+      "label": "26 / Junior Engineer (Horticulture) / Netaji Subhas University of Technology / --",
+      "total": 1,
+      "page": 1
+     }
+    ],
+    "from": "table"
+   },
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement"
+   }
+  },
+  "fee": {
+   "value": [
+    {
+     "categories": [
+      "Women",
+      "PwBD",
+      "Ex-Servicemen"
+     ],
+     "amount": 0,
+     "raw": "(i) Women candidates and candidates belonging to Schedule Caste, Schedule Tribe, PwBD (Person with Benchmark Disability) & Ex-Serviceman category are exempted from paying application fees",
+     "page": 23
+    }
+   ],
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement",
+    "page": 23
+   }
+  },
+  "age": {
+   "value": {
+    "limits": [
+     {
+      "max": 30,
+      "evidence": "Desirable:- NIL Experience:- Essential:- NIL Desirable:- NIL Pay Scale:- ₹ 9300 – 34,800/- plus Grade Pay 4200 (Pay Band – 2), Group: ‘B’, General Central Service, Non-Gazetted Non-Ministerial Age Limit:- Not exceeding 30 years",
+      "page": 4
+     },
+     {
+      "min": 18,
+      "evidence": "(The minimum age for the post has been prescribed as 18 years by user department)",
+      "page": 4
+     },
+     {
+      "min": 21,
+      "evidence": "(The minimum age for the post has been prescribed as 21 years by user department)",
+      "page": 5
+     },
+     {
+      "max": 32,
+      "evidence": "Desirable:- NIL Experience:- Essential:- NIL Desirable:- NIL Pay Scale:- ₹ 9300 – 34800/-, PB-02 + Grade Pay Rs.4600/- , Group ‘B’, General Central Civil Service, Non-Gazetted, Non-Ministerial Age Limit:- Below 32 years",
+      "page": 6
+     },
+     {
+      "min": 18,
+      "max": 27,
+      "evidence": "Desirable:- NIL Experience:- Essential:- NIL Desirable:- NIL Pay Scale:- ₹ 9,300 – 34,800/- (Pay Band – 2), Grade Pay - ₹4200, Group: ‘B’, Non-Ministerial, Technical, Non-gazetted, Non-executive, Non-teaching Age Limit:- 18 - 27 years",
+      "page": 9
+     },
+     {
+      "max": 27,
+      "evidence": "Experience:- Essential:- NIL Desirable:- NIL Pay Scale:- Level – 5 (₹31,900 - ₹92,300/-), Group: ‘C’, Non-Technical, Non-Gazetted Age Limit:- Not exceeding 27 years",
+      "page": 21
+     }
+    ],
+    "as_on": "2027-02-05",
+    "relaxations": [
+     {
+      "for": "Age Limit:-",
+      "years": 30,
+      "raw": "Age Limit:-   Notexceeding30years . (Theminimumagefortheposthasbeenprescribedas18yearsbyuserdepartment) Age Relaxation will be given as per Para -7 (Tabulated - Category-wise) of this Advertisement . ",
+      "page": 7
+     },
+     {
+      "categories": [
+       "Unreserved",
+       "OBC",
+       "SC",
+       "ST",
+       "EWS",
+       "PwBD"
+      ],
+      "for": "UR / OBC / SC / ST / EWS / TOTAL / PwBD*(incl) .",
+      "raw": "UR OBC SC ST EWS TOTAL PwBD*(incl) .   ",
+      "page": 7
+     },
+     {
+      "for": "Age Limit:-",
+      "years": 30,
+      "raw": "Age Limit:-   Notexceeding30years . (Theminimumagefortheposthasbeenprescribedas18yearsbyuserdepartment) Age Relaxation will be given as per Para -7 (Tabulated - Category-wise) of this Advertisement . ",
+      "page": 11
+     },
+     {
+      "categories": [
+       "Unreserved",
+       "OBC",
+       "SC",
+       "ST",
+       "EWS",
+       "PwBD"
+      ],
+      "for": "UR / OBC / SC / ST / EWS / TOTAL / PwBD*(incl) .",
+      "raw": "UR OBC SC ST EWS TOTAL PwBD*(incl) .   ",
+      "page": 11
+     },
+     {
+      "categories": [
+       "PwBD",
+       "SC",
+       "ST"
+      ],
+      "for": "4 . / PwBD+SC/ST(ForGroupB& C)",
+      "years": 15,
+      "raw": "4 . PwBD+SC/ST(ForGroupB& C) 15years",
+      "page": 34
+     },
+     {
+      "categories": [
+       "PwBD",
+       "OBC"
+      ],
+      "for": "5 . / PwBD + OBC (For Group B & C)",
+      "years": 13,
+      "raw": "5 . PwBD + OBC (For Group B & C) 13years",
+      "page": 34
+     },
+     {
+      "categories": [
+       "Ex-Servicemen"
+      ],
+      "for": "7 . / Ex-Servicemen (Group B & C (Non-Gazetted) )",
+      "years": 3,
+      "raw": "7 . Ex-Servicemen (Group B & C (Non-Gazetted) ) PeriodofMilitaryserviceplus3years (Maximumupto55years)",
+      "page": 34
+     },
+     {
+      "for": "8 . / MeritoriousSportsPersons (OnlyforGroup‘C’posts)",
+      "years": 5,
+      "raw": "8 . MeritoriousSportsPersons (OnlyforGroup‘C’posts) Upto05years (10yearsfor SC/ST and 08years for OBCcandidates)",
+      "page": 34
+     },
+     {
+      "categories": [
+       "PwBD"
+      ],
+      "for": "9 . / Disabled Defence services personnel (OnlyforGroup‘C’posts)",
+      "years": 45,
+      "raw": "9 . Disabled Defence services personnel (OnlyforGroup‘C’posts) 45years(50yearsofSC/ST 48yearsforOBC) ,",
+      "page": 34
+     },
+     {
+      "categories": [
+       "Widow",
+       "Divorcee",
+       "Women"
+      ],
+      "for": "10 . / Widows/ divorced women/ women judicially separated and who are not re-married (OnlyforGroup‘C’posts)",
+      "raw": "10 . Widows/ divorced women/ women judicially separated and who are not re-married (OnlyforGroup‘C’posts) Up tothe age of 35 years (up to40yrs for SC/ST & 38forOBC)",
+      "page": 34
+     }
+    ]
+   },
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement",
+    "page": 4
+   }
+  },
   "dates": {
+   "age_as_on": {
+    "date": "2027-02-05",
+    "source": {
+     "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+     "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+     "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+     "kind": "advertisement",
+     "page": 33
+    }
+   },
    "exam_date": {
     "date": "2026-07-02",
     "source": {
@@ -18,6 +238,39 @@
      "kind": "corrigendum",
      "page": 1
     }
+   },
+   "registration_deadline": {
+    "date": "2027-02-05",
+    "source": {
+     "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+     "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+     "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+     "kind": "advertisement",
+     "page": 33
+    }
+   },
+   "registration_open": {
+    "date": "2027-01-07",
+    "source": {
+     "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+     "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+     "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+     "kind": "advertisement",
+     "page": 1
+    }
+   }
+  },
+  "apply": {
+   "value": {
+    "from": "2027-01-07",
+    "until": "2027-02-05"
+   },
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement",
+    "page": 33
    }
   },
   "exam_date": {
@@ -31,34 +284,209 @@
    }
   },
   "advertisement_no": {
-   "value": "04124",
+   "value": "07/2026",
    "source": {
-    "notice": "634c1de85fa800d3eed1c985bfb0f898860dd7873fbf8a93b551c73ef8b5530d",
-    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/docs_0001.pdf",
-    "title": "11 NOTICE NO: 205 POST: TRANSLATOR (HINDI) POST CODE- 07/24 LEGISLATIVE ASSEMBLY SECRETARIAT Download",
-    "kind": "corrigendum"
-   }
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement"
+   },
+   "alternatives": 1
   },
   "apply_links": {
    "value": [
-    "https://www.dsssbonline.nic"
+    "https://dsssbonline.nic.in/"
    ],
    "source": {
-    "notice": "634c1de85fa800d3eed1c985bfb0f898860dd7873fbf8a93b551c73ef8b5530d",
-    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/docs_0001.pdf",
-    "title": "11 NOTICE NO: 205 POST: TRANSLATOR (HINDI) POST CODE- 07/24 LEGISLATIVE ASSEMBLY SECRETARIAT Download",
-    "kind": "corrigendum"
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement"
+   },
+   "alternatives": 1
+  },
+  "eligibility": {
+   "value": {
+    "education_levels": [
+     "Doctorate",
+     "Graduate",
+     "Diploma / ITI",
+     "Class 12",
+     "Class 10"
+    ],
+    "clauses": [
+     {
+      "text": "ADVERTISEMENT NO. 07/2026 The details regarding name of the post(s), post code(s), number of vacancies, educational qualifications (essential/desirable), experience required (essential/desirable), pay scale, age limit etc. as per the Recruitment Rules / Requisitions provided by the User/Indenting…",
+      "page": 4
+     },
+     {
+      "text": "Desirable:- NIL Experience:- Essential:- As mentioned in Essential Educational Qualification Column",
+      "page": 5
+     },
+     {
+      "text": "Educational Qualification:- Essential:- B.A",
+      "page": 6
+     },
+     {
+      "text": "Desirable:- NIL Experience:- Essential:- As mentioned in Essential Educational Qualification Column",
+      "page": 7
+     },
+     {
+      "text": "Educational Qualification:- Essential:- Five Years Diploma In Drawing/Painting/Sculpture/Graphic Art from a University/Institute recognized by the Government of India OR Master’s Degree in Drawing and Painting/Fine Art from a recognized University",
+      "page": 7
+     },
+     {
+      "text": "OR Bachelor’s Degree in Drawing/Painting/Fine Art plus Two years full time Diploma in Painting/Fine Art from a recognized University/Institution",
+      "page": 8
+     },
+     {
+      "text": "Degree in Law of a recognised University or equivalent",
+      "page": 9
+     },
+     {
+      "text": "Experience:- Essential:- NIL Desirable:- As mentioned in desirable educational qualification column",
+      "page": 9
+     },
+     {
+      "text": "Educational Qualification:- Essential:- Degree in B.Sc. (Agriculture) or B.Sc. (Horticulture)",
+      "page": 9
+     },
+     {
+      "text": "Bachelors or Masters or Doctorate Degree in Food Technology or Dairy Technology or Bio Technology or Oil Technology or Agricultural Science or Veterinary science or Bio-chemistry or Micro-biology or Chemistry or Medicine from a recognized university, or any other equivalent/recognized…",
+      "page": 10
+     },
+     {
+      "text": "Holds a Master’s Degree in Chemistry or Bio-Chemistry or Micro- Biology or Dairy Chemistry or Food Technology, Food and Nutrition or hold bachelor of Technology in Dairy/Oil or holds degree in Veterinary Sciences from a University established in India by law or is an associate of the Institution…",
+      "page": 11
+     },
+     {
+      "text": "Desirable:- NIL Experience:- Essential:- As mentioned in Essential Educational Qualification Column",
+      "page": 13
+     },
+     {
+      "text": "Educational Qualification:- Essential:- Master’s degree in science from recognized university/institution",
+      "page": 14
+     },
+     {
+      "text": "Degree in science from recognized university/institution",
+      "page": 15
+     },
+     {
+      "text": "Graduate degree in any discipline from a recognized university",
+      "page": 16
+     },
+     {
+      "text": "Graduate degree in dance from a recognized University",
+      "page": 17
+     },
+     {
+      "text": "Experience:- Essential:- NIL Desirable:- As mentioned in desirable educational qualification column",
+      "page": 18
+     },
+     {
+      "text": "Educational Qualification:- Essential:- (i) 12th pass from a recognized board / university with math as one of the subject",
+      "page": 19
+     },
+     {
+      "text": "Educational Qualification:- Essential:- A (i) B.Sc in Nursing From recognized university or institute",
+      "page": 20
+     },
+     {
+      "text": "Desirable:- NIL Experience:- Essential:- As mentioned in essential educational qualification column, wherever applicable Desirable:- NIL Pay Scale:- Pay Level – 7, ₹44,900/- – ₹1,42,400/-, Group: ‘B’, Non-Ministerial, Non-Gazetted Age Limit:- Not exceeding 30 years",
+      "page": 21
+     },
+     {
+      "text": "Educational Qualification:- Essential:- i) Matriculation (with science of a recognized university/board) ii) National Trade Certificate of ITI in Electrician Trade",
+      "page": 22
+     },
+     {
+      "text": "(iv) The educational qualification, age, experience etc. as stipulated in advertisement shall be determined as on 05/02/2027 i.e. crucial date / cut-off date",
+      "page": 23
+     },
+     {
+      "text": "(i) Candidate must go through the requirements of essential educational qualification, age, experience, PwBD suitability etc. and satisfy himself/herself that he/she is eligible for the post",
+      "page": 35
+     }
+    ]
+   },
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement"
+   }
+  },
+  "selection": {
+   "value": [
+    "Computer-based test"
+   ],
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement"
+   }
+  },
+  "pay": {
+   "value": [
+    {
+     "low": 9300,
+     "high": 34800,
+     "text": "₹9,300–34,800",
+     "evidence": "Desirable:- NIL Experience:- Essential:- NIL Desirable:- NIL Pay Scale:- ₹ 9300 – 34,800/- plus Grade Pay 4200 (Pay Band – 2), Group: ‘B’, General Central Service, Non-Gazetted Non-Ministerial Age Limit:- Not exceeding 30 years",
+     "page": 4
+    },
+    {
+     "low": 47600,
+     "high": 151100,
+     "text": "₹47,600–151,100",
+     "evidence": "Desirable:- NIL Pay Scale:- ₹ 47,600 – 1,51,100/- (Pay Level – 8), Group: ‘B’, General Central Service, Non-Gazetted Non-Ministerial Age Limit:- Not exceeding 30 years",
+     "page": 5
+    },
+    {
+     "low": 44900,
+     "high": 142400,
+     "text": "₹44,900–142,400",
+     "evidence": "Pay Scale:- ₹ 44,900 – 1,42,400/- (Pay Level – 7), Group: ‘B’, Non-Gazetted, Non-Ministerial, Non- Teaching Age Limit:- Not exceeding 30 years",
+     "page": 9
+    },
+    {
+     "low": 35400,
+     "high": 112400,
+     "text": "₹35,400–112,400",
+     "evidence": "Desirable:- NIL Experience:- Essential:- NIL Desirable:- NIL Pay Scale:- ₹ 35,400 – 1,12,400/- (Pay Level – 6), Group: ‘B’, General Central Service, Non- Ministerial, Non-Gazetted Age Limit:- Not exceeding 30 years",
+     "page": 10
+    },
+    {
+     "low": 31900,
+     "high": 92300,
+     "text": "₹31,900–92,300",
+     "evidence": "Desirable:- NIL Pay Scale:- Level – 5 (₹31,900 - ₹92,300/-), Group: ‘C’, Technical, Non-Gazetted Age Limit:- 18 - 27 years",
+     "page": 13
+    },
+    {
+     "low": 25500,
+     "high": 81100,
+     "text": "₹25,500–81,100",
+     "evidence": "Desirable:- NIL Pay Scale:- Level – 4 (₹25,500 - ₹81,100/-), Group: ‘C’, Non-Gazetted Age Limit:- Between 18 - 27 years",
+     "page": 15
+    },
+    {
+     "low": 19900,
+     "high": 63200,
+     "text": "₹19,900–63,200",
+     "evidence": "Pay Scale:- ₹ 19,900 – 63,200/- (Level – 2), Group: ‘C’, Non-Gazetted, Non-Ministerial, Technical, Non-Executive, Non-Teaching Age Limit:- Between 18 to 27 years",
+     "page": 19
+    }
+   ],
+   "source": {
+    "notice": "58432ff7aec31ba95012eeec8d5360a7787dc08086ca680d7e1f158078db55ff",
+    "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+    "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 | Download",
+    "kind": "advertisement"
    }
   }
  },
- "gaps": [
-  "vacancies",
-  "apply",
-  "fee",
-  "age",
-  "pay",
-  "eligibility",
-  "selection"
- ],
+ "gaps": [],
  "older_documents": 12
 }
