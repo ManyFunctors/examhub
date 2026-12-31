@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "exam": "up-allahabad-hc-staff",
+ "name": "Allahabad HC Staff Recruitment (Clerk, Stenographer, Typist, Peon, and district courts)",
+ "body": "up-allahabad-hc",
+ "purpose": "recruitment",
+ "cycle": "2026",
+ "documents": 1,
+ "documents_in_cycle": 1,
+ "fields": {
+  "dates": {
+   "exam_date": {
+    "date": "2026-11-17",
+    "source": {
+     "notice": "822ed63a15d27029c39414aa28530fe6ec3858294ee9cab81377451a20e31b8c",
+     "url": "https://www.allahabadhighcourt.in/event/event_28046_31-12-2026.pdf",
+     "title": "Notice regarding Stage-II Examination for the Private Secretary Grade-I Recruitment Examination - 2026",
+     "kind": "advertisement",
+     "page": 1
+    }
+   }
+  },
+  "exam_date": {
+   "value": "2026-11-17",
+   "source": {
+    "notice": "822ed63a15d27029c39414aa28530fe6ec3858294ee9cab81377451a20e31b8c",
+    "url": "https://www.allahabadhighcourt.in/event/event_28046_31-12-2026.pdf",
+    "title": "Notice regarding Stage-II Examination for the Private Secretary Grade-I Recruitment Examination - 2026",
+    "kind": "advertisement",
+    "page": 1
+   }
+  }
+ },
+ "gaps": [
+  "vacancies",
+  "apply",
+  "fee",
+  "age",
+  "pay",
+  "eligibility",
+  "selection"
+ ],
+ "older_documents": 0
+}
