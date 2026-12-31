@@ -362,7 +362,7 @@ link_apply         = 'unknown'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20261222051842/https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf'
   document_title     = 'Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to…'
 
   [[links.documents]]

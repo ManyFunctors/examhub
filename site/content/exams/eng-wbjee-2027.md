@@ -296,7 +296,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://wbjeeb.nic.in/'
-link_apply         = 'https://wbscc.wb.gov.in/Applicant_Registration'
+link_apply         = 'https://admissions.nic.in/WBJEEB/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcz3fPDbeWea+jnUXIPZfJDAVmT2huNM0Dk/Y8BFv1+JK6lvCz6kGPTafZ5Ra3GTNJA=='
 
   [[links.documents]]
   document_type      = 'other'
@@ -304,6 +304,13 @@ link_apply         = 'https://wbscc.wb.gov.in/Applicant_Registration'
   document_published = 'unknown'
   document_url       = 'https://wbjeeb.in/'
   document_archive   = 'http://web.archive.org/web/20261011111038/https://wbjeeb.in/'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://wbscc.wb.gov.in/Applicant_Registration'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
