@@ -1,0 +1,53 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "4f4f4ad77db5f4155d05f8f40e4950e5fecc872483f06464737ee023f9905916",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612311271073850.pdf",
+  "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) – 2027 (Session 1) examination -reg.",
+  "body": "in-nta",
+  "exam": "in-jee-main",
+  "feed": "in-nta/jeemain",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "f154929f5718bd24b21352586ee0e2220a69e00a1920d48121027a9ab464611b",
+  "bytes": 323272,
+  "pages": 1,
+  "chars": 2180,
+  "ocr": false,
+  "indic_share": 0.06,
+  "fetched": "2026-12-31T22:20:12+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-31",
+   "evidence": "Fifth Floor, Government of India Press Building, Minto Road, New Delhi – 110002 फ़ोन/Telephone: 011-40759000 िेबसाइट/Website: https://jeemain.nta.nic.in/ ई-मेल/e",
+   "page": 1,
+   "from": "table"
+  }
+ },
+ "schedule": [
+  {
+   "event": "Fifth Floor, Government of India Press Building, Minto Road, New Delhi – 110002 फ़ोन/Telephone: 011-40759000 िेबसाइट/Website: https://jeemain.nta.nic.in/ ई-मेल/e",
+   "key": "exam_date",
+   "date": "2026-12-31",
+   "page": 1
+  }
+ ],
+ "exam": {
+  "mode": {
+   "value": "Online (CBT)",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://jeemain.nta.nic.in/",
+   "https://nta.gov.in/"
+  ]
+ },
+ "summary": {
+  "exam_date": "2026-12-31"
+ }
+}

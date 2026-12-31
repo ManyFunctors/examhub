@@ -1,0 +1,26 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "6580a705fc6aa889e6480f9d26a3305516144211b2852631dbc7aa042bef90e2",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/20261231874113077.pdf",
+  "title": "Schedule of Joint Entrance Examination (Main) 2027 – (Session 1)-reg.",
+  "body": "in-nta",
+  "exam": "in-jee-main",
+  "feed": "in-nta/jeemain",
+  "doc_type": "schedule"
+ },
+ "document": {
+  "sha256": "290f0f284eb9dd0feb109afec54fd9d3e905d892825f001b9f3d03d6725fd413",
+  "bytes": 382677,
+  "pages": 1,
+  "chars": 0,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-31T22:20:15+05:30"
+ },
+ "kind": "schedule",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}

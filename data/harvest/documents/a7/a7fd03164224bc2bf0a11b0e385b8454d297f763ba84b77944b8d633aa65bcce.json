@@ -1,0 +1,27 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "a7fd03164224bc2bf0a11b0e385b8454d297f763ba84b77944b8d633aa65bcce",
+  "url": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
+  "title": "picture_as_pdf View PDF",
+  "body": "od-opsc",
+  "exam": "od-opsc-other",
+  "feed": "od-opsc/home",
+  "published": "2026-12-31",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "b6863d79dc12c6d2f0c7d8d21da129b02fa474291195aaaf45c8232dcb663e8e",
+  "bytes": 20833121,
+  "pages": 46,
+  "chars": 90,
+  "ocr": true,
+  "indic_share": 0.0,
+  "fetched": "2026-12-31T22:20:15+05:30"
+ },
+ "kind": "notice",
+ "warnings": [
+  "no usable text layer (0 chars) and OCR is disabled: nothing can be extracted from this document",
+  "read by OCR: numbers and names may be misread; check against the PDF"
+ ]
+}
