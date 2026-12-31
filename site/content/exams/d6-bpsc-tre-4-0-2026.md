@@ -310,10 +310,18 @@ link_apply         = 'https://bpsconline.bihar.gov.in/'
   document_url       = 'https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-142026-TRE-4.0_BPSC-20260818-jwk5si.pdf'
   document_archive   = 'http://web.archive.org/web/20261030034354/https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-142026-TRE-4.0_BPSC-20260818-jwk5si.pdf'
 
+  [[links.documents]]
+  document_type      = 'calendar'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_title     = 'Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO'
+  document_url       = 'https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf'
+  document_archive   = 'not_archived'
+
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2026-09-27T19:36:16+05:30
-provenance_last_checked = 2026-10-23T02:51:08+05:30
+provenance_last_checked = 2026-12-31T07:01:36+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.application'
