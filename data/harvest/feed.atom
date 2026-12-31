@@ -2,7 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2026-12-31T02:43:20+05:30</updated>
+  <updated>2026-12-31T07:20:09+05:30</updated>
+  <entry>
+    <id>urn:sha256:88fbf0116bf39bc83238e96bde5e11d720dbf2e77a12889e1f830ba2a85c7f4e</id>
+    <title>31/12/2026 MPPSC Assistant Director Gramodyog (Handloom) – 5 Posts Graduate 20/2026 08-05-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430"/>
+    <updated>2026-12-31T07:20:09+05:30</updated>
+    <category term="mp-mppsc-other"/>
+    <summary>mp-mppsc-other · notification · mp-mppsc-other/2026</summary>
+  </entry>
   <entry>
     <id>urn:sha256:e8a9736ab3cce2ca38663da74a8b3c2d6d54fc769e3ccb5ce8e81511bfc28ca0</id>
     <title>30.11.2026</title>
@@ -1830,7 +1838,7 @@
   <entry>
     <id>urn:sha256:6d40b9de6e65ec3619283de6ada1dba8032c2ba71e2cbeab1d35b54197418900</id>
     <title>Appointment for the post of Junior Judicial Assistant(24-12-2026) PDF</title>
-    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjMyfDE3OTg2Njg1OTQ%3D.c92e6ca11e3fae9c2f789f553699bfc24a87c28f857a37dcfc5e2202580ffa9a"/>
+    <link href="https://highcourt.cg.gov.in/recruit/recruit/view_file_recruitment.php?token=MjMyfDE3OTg2ODUxOTk%3D.d24c21cb163958f089b64dfa4878eddeb364a593dc093a74869da98db7f80dc1"/>
     <updated>2026-12-24T22:15:40+05:30</updated>
     <category term="cg-hc-staff"/>
     <summary>cg-hc-staff · notification · cg-hc-staff/2026</summary>
@@ -2148,6 +2156,14 @@
     <summary>in-rites-recruitment · notification · in-rites-recruitment/2019</summary>
   </entry>
   <entry>
+    <id>urn:sha256:14fe5284de9b4f72a5237d487e365875422756b24ebad57b606b270de3b935a4</id>
+    <title>B.PHARM (LATERAL ENTRY) 2026-CANDIDATES CAN DOWNLOAD ADMIT CARD</title>
+    <link href="https://cee.kerala.gov.in/bpharmleonline2026/"/>
+    <updated>2026-12-24T14:54:25+05:30</updated>
+    <category term="kl-lateral-entry"/>
+    <summary>kl-lateral-entry · admit_card · kl-lateral-entry/2026</summary>
+  </entry>
+  <entry>
     <id>urn:sha256:0a50aaf63dcfda60f1cf9ab6701c9fc9173c92da924b9bd52a43ef5350f4feff</id>
     <title>Schedule for Stray Vacancy Round-II Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/22 Dated 24.12.2026)</title>
     <link href="https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_22.pdf"/>
@@ -2386,21 +2402,5 @@
     <updated>2026-12-23T23:12:41+05:30</updated>
     <category term="in-rec-recruitment"/>
     <summary>in-rec-recruitment · notification · in-rec-recruitment/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:447bea95ae91887b5bfb8209bbec4a612c0e831523408165b5cabf9e07927e26</id>
-    <title>10 Notice for release of marks and calling of e-dossiers for the post of Programmer under Post Code 29/25 in Delhi Urban Shelter Improvement Board. Download</title>
-    <link href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/result231226.pdf"/>
-    <updated>2026-12-23T23:12:41+05:30</updated>
-    <category term="dl-dsssb-other"/>
-    <summary>dl-dsssb-other · other</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:43fd9b6a905495cc9b9ea99ce3088ec7d7514a9814207daca3e1d3d2ea8ecbde</id>
-    <title>Vacancy Circular - Head Clerk on deputation (PDF, opens in the document viewer)</title>
-    <link href="https://gssc.goa.gov.in/docs/whats-new/vacancy-circular-head-clerk-on-deputation.pdf"/>
-    <updated>2026-12-23T23:12:41+05:30</updated>
-    <category term="ga-gssc-recruitment"/>
-    <summary>ga-gssc-recruitment · notification</summary>
   </entry>
 </feed>
