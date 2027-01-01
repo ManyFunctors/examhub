@@ -4,113 +4,10 @@
  "name": "NGEL Direct Recruitment (non-GATE posts)",
  "body": "in-ntpc-green",
  "purpose": "recruitment",
- "cycle": "2026",
+ "cycle": "2026-11",
  "documents": 13,
  "documents_in_cycle": 2,
  "fields": {
-  "vacancies": {
-   "value": {
-    "total": 114,
-    "by_category": {
-     "Unreserved": 49,
-     "OBC": 30,
-     "SC": 16,
-     "ST": 8,
-     "EWS": 11
-    },
-    "rows": [
-     {
-      "label": "Assistant Engineer RE (Asset – Management/Operation&Maintenance)",
-      "total": 100,
-      "by_category": {
-       "Unreserved": 41,
-       "SC": 15,
-       "ST": 7,
-       "OBC": 27,
-       "EWS": 10
-      },
-      "page": 1
-     },
-     {
-      "label": "DeputyGeneralManager-RE",
-      "total": 14,
-      "by_category": {
-       "Unreserved": 8,
-       "SC": 1,
-       "ST": 1,
-       "OBC": 3,
-       "EWS": 1
-      },
-      "page": 2
-     }
-    ],
-    "from": "table"
-   },
-   "source": {
-    "notice": "34fd7b8ca922f7dc6bd9e100aedaaf4a221de43142d34ea768815afdbc067840",
-    "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
-    "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
-    "kind": "advertisement"
-   }
-  },
-  "age": {
-   "value": {
-    "limits": [
-     {
-      "max": 40,
-      "evidence": "Upper Age Limit: 40 years",
-      "page": 1
-     },
-     {
-      "max": 44,
-      "evidence": "Upper Age Limit: 44 years",
-      "page": 1
-     }
-    ],
-    "relaxations": [
-     {
-      "categories": [
-       "SC",
-       "ST",
-       "OBC",
-       "PwBD"
-      ],
-      "years": 5,
-      "raw": "Candidates claiming to belong to any particular category should necessarily have the applicable year’s valid EWS/OBC/SC/ST/Disability certificate, as the case may be, from the Competent Authority…",
-      "page": 2
-     },
-     {
-      "categories": [
-       "SC",
-       "ST",
-       "OBC",
-       "PwBD"
-      ],
-      "years": 3,
-      "raw": "Candidates claiming to belong to any particular category should necessarily have the applicable year’s valid EWS/OBC/SC/ST/Disability certificate, as the case may be, from the Competent Authority…",
-      "page": 2
-     },
-     {
-      "categories": [
-       "SC",
-       "ST",
-       "OBC",
-       "PwBD"
-      ],
-      "years": 10,
-      "raw": "Candidates claiming to belong to any particular category should necessarily have the applicable year’s valid EWS/OBC/SC/ST/Disability certificate, as the case may be, from the Competent Authority…",
-      "page": 2
-     }
-    ]
-   },
-   "source": {
-    "notice": "34fd7b8ca922f7dc6bd9e100aedaaf4a221de43142d34ea768815afdbc067840",
-    "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
-    "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
-    "kind": "advertisement",
-    "page": 1
-   }
-  },
   "dates": {
    "exam_date": {
     "date": "2026-11-30",
@@ -121,39 +18,6 @@
      "kind": "advertisement",
      "page": 1
     }
-   },
-   "registration_deadline": {
-    "date": "2026-07-31",
-    "source": {
-     "notice": "34fd7b8ca922f7dc6bd9e100aedaaf4a221de43142d34ea768815afdbc067840",
-     "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
-     "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
-     "kind": "advertisement",
-     "page": 4
-    }
-   },
-   "registration_open": {
-    "date": "2026-07-11",
-    "source": {
-     "notice": "34fd7b8ca922f7dc6bd9e100aedaaf4a221de43142d34ea768815afdbc067840",
-     "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
-     "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
-     "kind": "advertisement",
-     "page": 4
-    }
-   }
-  },
-  "apply": {
-   "value": {
-    "from": "2026-07-11",
-    "until": "2026-07-31"
-   },
-   "source": {
-    "notice": "34fd7b8ca922f7dc6bd9e100aedaaf4a221de43142d34ea768815afdbc067840",
-    "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
-    "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
-    "kind": "advertisement",
-    "page": 4
    }
   },
   "exam_date": {
@@ -173,18 +37,8 @@
     "url": "https://ngel.in/public/career/1/b6c8293702/34bc050c04.pdf",
     "title": "Advertisement Mock Test Link",
     "kind": "advertisement"
-   }
-  },
-  "apply_links": {
-   "value": [
-    "https://ngel.in/career"
-   ],
-   "source": {
-    "notice": "34fd7b8ca922f7dc6bd9e100aedaaf4a221de43142d34ea768815afdbc067840",
-    "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
-    "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
-    "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "eligibility": {
    "value": {
@@ -228,7 +82,9 @@
     "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
     "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1,
+   "carried_from": "2026"
   },
   "selection": {
    "value": [
@@ -241,7 +97,9 @@
     "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
     "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1,
+   "carried_from": "2026"
   },
   "pay": {
    "value": [
@@ -274,11 +132,16 @@
     "url": "https://ngel.in/public/career/1/f61734f728/f61734f728.pdf",
     "title": "Advertisement Application Link Instructions for the Applicants NGEL Medical Norms and Standards of Medical Fitness",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1,
+   "carried_from": "2026"
   }
  },
  "gaps": [
-  "fee"
+  "vacancies",
+  "apply",
+  "fee",
+  "age"
  ],
  "older_documents": 11
 }

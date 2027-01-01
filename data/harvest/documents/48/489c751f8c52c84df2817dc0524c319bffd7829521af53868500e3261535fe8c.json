@@ -1,0 +1,53 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "489c751f8c52c84df2817dc0524c319bffd7829521af53868500e3261535fe8c",
+  "url": "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2001-01-2027.pdf",
+  "title": "01 Jan 2027 Police Recruitment — Press Release",
+  "body": "tg-tgprb",
+  "exam": "tg-tgprb-constable",
+  "feed": "tg-tgprb/home",
+  "doc_type": "press_release"
+ },
+ "document": {
+  "sha256": "06653b4e8ca68a6fb36a09e36ff21eb3079e8fb350459a4208fe2192c6b8920d",
+  "bytes": 398103,
+  "pages": 3,
+  "chars": 4912,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2027-01-02T00:00:06+05:30"
+ },
+ "kind": "advertisement",
+ "dates": {
+  "exam_date": {
+   "date": "2026-12-20",
+   "evidence": "Preliminary Key Released Preliminary Written Test (P W T), the first part of the 3-Stage Filtration Process for the Recruitment to the Posts of SCT PCs Civil and / or equivalent Posts whose 7,112 vacancies were notified by the Telangana Sta",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "vacancies": {
+  "total": 7112,
+  "evidence": "Preliminary Key Released Preliminary Written Test (P W T), the first part of the 3-Stage Filtration Process for the Recruitment to the Posts of SCT PCs Civil and / or equivalent Posts whose 7,112 vacancies were notified by the Telangana Sta",
+  "page": 1,
+  "from": "text"
+ },
+ "eligibility": {
+  "clauses": [
+   {
+    "text": "The P W T Question Paper is based on the Syllabus and Pre-requisite Minimum Qualifications of the Candidates and is set by respective Subject Experts by following the customary procedure of strict confidentiality",
+    "page": 2
+   }
+  ]
+ },
+ "links": {
+  "other": [
+   "https://www.tgprb.in"
+  ]
+ },
+ "summary": {
+  "vacancies": 7112,
+  "exam_date": "2026-12-20"
+ }
+}
