@@ -316,7 +316,7 @@ link_apply         = 'https://bpsconline.bihar.gov.in/'
   document_published = 'unknown'
   document_title     = 'Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO'
   document_url       = 'https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf'
-  document_archive   = 'not_archived'
+  document_archive   = 'https://web.archive.org/web/20261231043121/https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

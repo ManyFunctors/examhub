@@ -310,7 +310,7 @@ link_apply         = 'https://admissions.nic.in/WBJEEB/Applicant/Root/Home.aspx?
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://wbscc.wb.gov.in/Applicant_Registration'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20241226104322/https://wbscc.wb.gov.in/Applicant_Registration'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

@@ -310,7 +310,7 @@ link_apply         = 'https://www.amu.ac.in/login'
   document_stage     = 'all'
   document_published = 'unknown'
   document_url       = 'https://www.amucontrollerexams.com/notices'
-  document_archive   = 'not_archived'
+  document_archive   = 'http://web.archive.org/web/20260810143641/http://amucontrollerexams.com/notices'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
