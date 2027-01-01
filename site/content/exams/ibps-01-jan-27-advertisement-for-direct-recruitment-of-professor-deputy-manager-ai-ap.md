@@ -65,7 +65,7 @@ city_slip_separate = 'unknown'
   changed_from = 'none'
 
   [dates.fee_payment]
-  from         = 'unknown'
+  from         = 2027-01-01
   to           = 2027-01-14
   status       = 'tentative'
   change       = 'none'
@@ -308,7 +308,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2027-01-01T07:21:46+05:30
-provenance_last_checked = 2027-01-01T07:27:07+05:30
+provenance_last_checked = 2027-01-01T09:16:04+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'eligibility.age.age_as_of'
