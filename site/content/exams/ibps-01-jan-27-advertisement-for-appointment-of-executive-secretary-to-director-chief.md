@@ -306,7 +306,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2027-01-01T07:22:31+05:30
-provenance_last_checked = 2027-01-01T07:27:07+05:30
+provenance_last_checked = 2027-01-01T09:17:02+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'eligibility.age.age_as_of'
