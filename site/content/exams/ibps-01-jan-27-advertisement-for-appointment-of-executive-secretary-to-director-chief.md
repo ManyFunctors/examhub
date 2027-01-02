@@ -301,12 +301,12 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_url       = 'https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf'
   document_archive   = 'not_archived'
-  document_title     = 'ADVERTISEMENT FOR EXEC SECT CH HINDI OFFICER ON CONTRACT 2'
+  document_title     = '01 Jan 27 Advertisement for appointment of Executive Secretary to Director & Chief Hindi Officer on…'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2027-01-01T07:22:31+05:30
-provenance_last_checked = 2027-01-01T18:08:11+05:30
+provenance_last_checked = 2027-01-02T07:33:59+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'eligibility.age.age_as_of'

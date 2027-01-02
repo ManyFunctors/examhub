@@ -298,7 +298,7 @@ training_offered_for          = 'unknown'
 # ═══ links ═══════════════════════════════════════════════════════════
 [links]
 link_official_page = 'https://www.comedk.org/'
-link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/1022/97617/login.html'
+link_apply         = 'unknown'
 
   [[links.documents]]
   document_type      = 'notification'
@@ -307,6 +307,13 @@ link_apply         = 'https://cdn.digialm.com/EForms/configuredHtml/1022/97617/l
   document_url       = 'https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf'
   document_archive   = 'http://web.archive.org/web/20261220184704/https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf'
   document_title     = 'for Notification of COMEDK UGET 2027 Exam Date'
+
+  [[links.documents]]
+  document_type      = 'other'
+  document_stage     = 'all'
+  document_published = 'unknown'
+  document_url       = 'https://cdn.digialm.com/EForms/configuredHtml/1022/97617/login.html'
+  document_archive   = 'not_archived'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]

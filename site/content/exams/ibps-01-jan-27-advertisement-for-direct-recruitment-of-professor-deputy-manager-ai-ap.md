@@ -303,12 +303,12 @@ link_apply         = 'unknown'
   document_published = 'unknown'
   document_url       = 'https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf'
   document_archive   = 'not_archived'
-  document_title     = '1.ADVERTISEMENT FOR PROFESSOR AND DM AI APPLICATION DEVELOPER'
+  document_title     = 'AI Application Developer on Regular Basis in IBPS'
 
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2027-01-01T07:21:46+05:30
-provenance_last_checked = 2027-01-01T09:16:04+05:30
+provenance_last_checked = 2027-01-02T07:33:59+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'eligibility.age.age_as_of'
