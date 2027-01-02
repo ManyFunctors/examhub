@@ -2,100 +2,244 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ExamHub: new official exam notices</title>
   <id>urn:examhub:notices</id>
-  <updated>2027-01-02T11:32:39+05:30</updated>
+  <updated>2027-01-02T17:23:59+05:30</updated>
   <entry>
-    <id>urn:sha256:e03b61bfe0287ff002aab849cc80f6867b9ddcc519bc5be56bbf5a551e0414d7</id>
-    <title>General — Academic Differently Abled</title>
-    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-ACADEMIC-DAP-PROVISIONAL-ALLOTMENTS.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:ddb1e48547f71d8d2761bc71d8cb643f21e85428ccbd4abd0d3788b26db920ad</id>
+    <id>urn:sha256:edacc9fed206332c1c7b308e1c5b7ca0dd0f1f64226178d557fd6a5d5d458209</id>
     <title>Round 2 — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
     <category term="tn-tnea"/>
     <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
-    <id>urn:sha256:d9097b13bd2ca2f2802172d7101ef15279a6413272b285c59e3e8918110e4581</id>
-    <title>Round 3 — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:d366fdc59c9f541d2b76840ffd437abacb6d3ae89d4a29e3e281208a88c74d99</id>
-    <title>Round 2 — General Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:c8be723f07862b718b03c9749b28f6de7565fb7367b0fc7198c9db8f9799a39b</id>
-    <title>Round 1 — General Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:c5337f16c94c12aa48dab23fea61a0cd85fe447ee6da5190a9e63ba10347fc92</id>
-    <title>Round 1 — Govt. Quota (7.5%) Vocational</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GOVT-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:bd2c612dada187a2d13c08a273c184abd25126f852c7688c0e324c36389d99ca</id>
-    <title>SCA to SC — General Vocational</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:b393be97d3ca91f1d1b7f05c452c6bfe64cf4ab250f7a571d167fc5cecd5bcff</id>
+    <id>urn:sha256:ea1d7de5cb5e353c0b1b3a0960a344a027956904e735741a32bcea82a726200d</id>
     <title>SCA to SC — General Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
     <category term="tn-tnea"/>
     <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
-    <id>urn:sha256:af15f9fe9489593e991c4d762e9e91e061fe4803e0f9296258f41ee4e4252c73</id>
-    <title>Govt. Quota (7.5%) — Academic Ex-Servicemen</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-ACADEMIC-EXSERVICEMEN-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
+    <id>urn:sha256:d38a712f6e0025fb12a7b87402a4cbd13587ababc04c1e90a79cf4f39fb7ba84</id>
+    <title>Govt. Quota (7.5%) — Vocational Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
     <category term="tn-tnea"/>
     <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
-    <id>urn:sha256:a50c14b8251804e6e7a54de32acae6afb525f03b7edebe0b97cc8f1c9b717445</id>
-    <title>Round 1 — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
+    <id>urn:sha256:d2e52cd988ae0e04af5165a17d681fae3615e945e1ac036786e4ca2bd9385363</id>
+    <title>02/01/2027 CBMR Project Research Scientist-I (PRS-I) Non-Medical – 1 Posts Post Graduate, B.Tech/B.E NK/ICMR374/JAN2027/PRS-I 07-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/cbmr-project-research-scientist-i-prs-i-non-medical-recruitment-2027-3095995"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-icmr-recruitment"/>
+    <summary>in-icmr-recruitment · notification · in-icmr-recruitment/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:ce0fd6a1cc5ba86635f222babfc5e461a2cbc950c92f10ad231dbfd465a48821</id>
+    <title>02/01/2027 RRB Isolated Get Details</title>
+    <link href="https://www.freejobalert.com/articles/rrb-isolated-categories-city-intimation-slip-2027-3096053"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-rrb-ministerial-isolated"/>
+    <summary>in-rrb-ministerial-isolated · other · in-rrb-ministerial-isolated/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:cabab2f838a24fb62716ccf53f9be340ef0dca501dabbd55468063b0c42a752f</id>
+    <title>02/01/2027 ESIC Hospital Kota Specialist, Senior Resident – 16 Posts DNB, MBBS, PG Diploma 623/admin/interview/SR/kota I/4803521/2026 12-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/esic-hospital-kota-recruitment-2027-walkin-for-16-specialist-senior-resident-posts-3096040"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-esic-recruitment"/>
+    <summary>in-esic-recruitment · walk_in · in-esic-recruitment/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:c845f22e1e5bde830cdd1d703773c76413a586437679a9327faba0a528b8f4b7</id>
+    <title>02/01/2027 EPI Senior Manager, Manager and More – 5 Posts B.Tech/B.E, MBA/PGDM, CA, ICWA HRM/REC/02/2027 19-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/epi-recruitment-2027-senior-manager-and-manager-3096010"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-rec-recruitment"/>
+    <summary>in-rec-recruitment · notification · in-rec-recruitment/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:c34154c44fab7c392c5de6bf5121cd537d0df5a2d715bdcdd03323bab0a51784</id>
+    <title>General — Academic Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-ACADEMIC-DAP-PROVISIONAL-ALLOTMENTS.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
     <category term="tn-tnea"/>
     <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
-    <id>urn:sha256:a15080d76e415f67391860690c145d646e31ea32dc7542b9a2f95abd28435cd5</id>
+    <id>urn:sha256:b883a5498784f1bde30461b4f4fecf42d381c242f2ae2ca761bb22d4e104b4dc</id>
+    <title>Round 3 — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:b5c6de1d2b27656dc15291cca0eb8f2580a0bf735ed01731ada926f11e47ad27</id>
     <title>General — Sports</title>
-    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-SPORTS-PERSON-PROVISIONAL-ALLOTMENTS.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-SPORTS-PERSON-PROVISIONAL-ALLOTMENTS.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
     <category term="tn-tnea"/>
     <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
-    <id>urn:sha256:8d36b0fe7d4090fcabb043abfa0f47d8ee1309857656b38b398ca63e6074eb09</id>
+    <id>urn:sha256:b37ab6b201795cbd9efa97de1a5f38d6803622f0da263f88a7241f0484ede79c</id>
+    <title>Round 3 — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:af7707d55fe622a6bd4dadaeefeac7eba7a5f5828120ba1fde899f3e2afd4b87</id>
+    <title>Notice Regarding Recruitment of District Judges through Limited Departmental Competitive Examination (LDCE) in pursuance to Advertisement Notification No. 2279 of 2026/RG dated 01.10.2026, for filling up of 11 posts.</title>
+    <link href="https://jkhighcourt.nic.in/upload/notices/noti_01_02012027.pdf"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="jk-hc-staff"/>
+    <summary>jk-hc-staff · notification · jk-hc-staff/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:aaa176eb2c6b5f03a4742828a4ad78ce60e3f773480c42da780ecc371f84dcf9</id>
+    <title>Round 2 — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-2-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:a47f13122045068314084de7ed8fa3212715c75d3bedd2d2beb257abb25f5e14</id>
+    <title>Round 1 — Govt. Quota (7.5%) Vocational</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GOVT-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:9865ccd5284091dfceb7901ab700326cb21edaa2b89d19abc4a24e3178a8478f</id>
+    <title>Round 1 — General Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:834838bfc3834712b2ee2bed2a5106a75db7b2eec2d9c670c51a55e604b4aec4</id>
+    <title>General — Vocational Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENTS.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:7f3ac9bec650273b0af1a8cfe221c09eef449176506de17c398266035b7d8657</id>
+    <title>Round 1 — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:7601ff2f31adc72726f4e54f1bad119a43e9f227167924594d15ff381da72543</id>
+    <title>Opportunity for candidates not allotted their first or second preferred Examination City to select another Examination City – Joint Entrance Examination (Main) – 2027 (Session 1) – reg. Read More</title>
+    <link href="https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-jee-main"/>
+    <summary>in-jee-main · admit_card · in-jee-main/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:6ca90bb077e4d3e5218c72c753ab81f169870fd634f8f2d0a368bd9e1cae633a</id>
+    <title>Govt. Quota (7.5%) — Sports</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-SPORTS-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:5d258d7f542bb4fc06fd6051b503de823f3a9d3643b527db339fdae16573178b</id>
+    <title>Govt. Quota (7.5%) — Academic Differently Abled</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-ACADEMIC-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:4b12648f6fb4ac38a875861a9b61a8901e1d30e42518889caf2222febd7e1055</id>
+    <title>Opportunity for candidates not allotted their first or second preferred Examination City to select another Examination City – Joint Entrance Examination (Main) – 2027 (Session 1) – reg.</title>
+    <link href="https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2027/01/20270102685787604.pdf"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-jee-main"/>
+    <summary>in-jee-main · admit_card · in-jee-main/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:47d138b3930a1f8df902f527fd1db77f8980ee0d1a3edd1e10c294cc40a455a5</id>
+    <title>02/01/2027 UPSSSC Assistant Deputy Controller – 105 Posts Graduate 01-Pariksha/2027 05-02-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/upsssc-assistant-deputy-controller-recruitment-2027-3096018"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="up-upsssc-other"/>
+    <summary>up-upsssc-other · notification · up-upsssc-other/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:470a931bb144fe97fc98b5006a5a59915a3d21e3f4382c60932281f89f1ef907</id>
+    <title>SCA to SC — General Vocational</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:4055ab5450c86fa3ae1fc842edfd71107b3fb7f25e53fd6e00eb95837880bb17</id>
     <title>Round 1 — General Vocational</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-1-GENERAL-VOCATIONAL-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:3bd4e9d7fef5092b5edcac31ad58ba3df0c5f0f7c4bfa833655f2264c7bb509d</id>
+    <title>General — Academic Ex-Servicemen</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-ACADEMIC-WARD-OF-EXSERVICEMEN-PROVISIONAL-ALLOTMENTS.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:3ad9fb873cc9162505a370a6efccf42546c24ea3533c2c106c01473c6eacd5db</id>
+    <title>02/01/2027 JIPMER Project Associate, Project Research Scientist and More – 3 Posts B.Sc, M.Sc, M.Phil/Ph.D, MLT JIP/Patho/Diamonds/Recruit-6 15-01-2027 Get Details</title>
+    <link href="https://www.freejobalert.com/articles/jipmer-recruitment-2027-project-associate-3096026"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="in-jipmer-recruitment"/>
+    <summary>in-jipmer-recruitment · notification · in-jipmer-recruitment/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:1b8f6c4e49a4cb23c2d6838fb9a6e944465691337a3b7b09d9419c0722abdee7</id>
+    <title>General — Vocational Ex-Servicemen</title>
+    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-VOCATIONAL-WARD-OF-EXSERVICEMEN-PROVISIONAL-ALLOTMENTS.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:1b6518f02a983a7937bef1e4649071e782e0524da619bc74b2e6d8107725b1cf</id>
+    <title>1 RESULT NOTICE NO. 1685 Combined Examination Post Code: 832/24 Post Name- PGT (Geography) Male &amp; Female in DoE Download</title>
+    <link href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/cc-2_0001.pdf"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="dl-dsssb-combined"/>
+    <summary>dl-dsssb-combined · result</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:025ebc0ed28b1a948b90c005d201ce057b0d9ed4479cb44c54c2b95df3bdf916</id>
+    <title>SCA to SC — Govt. Quota (7.5%) Academic</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
+    <category term="tn-tnea"/>
+    <summary>tn-tnea · counselling</summary>
+  </entry>
+  <entry>
+    <id>urn:sha256:02507af281da5eeb220789bae4552920903a43c722c750951e694b953d450cfb</id>
+    <title>Govt. Quota (7.5%) — Academic Ex-Servicemen</title>
+    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-ACADEMIC-EXSERVICEMEN-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798890756451"/>
+    <updated>2027-01-02T17:23:59+05:30</updated>
     <category term="tn-tnea"/>
     <summary>tn-tnea · counselling</summary>
   </entry>
@@ -108,14 +252,6 @@
     <summary>in-jipmer-recruitment · other · in-jipmer-recruitment/2027</summary>
   </entry>
   <entry>
-    <id>urn:sha256:88afb7f1d4204e33531e452760944eb75a1bf60fd252ed43936004405cb0a350</id>
-    <title>SCA to SC — Govt. Quota (7.5%) Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-SCA-TO-SC-GOVT-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:86ce9ee6f486f4a6b9320fd6f71b9b254059a63a9a9da1f8c1a2270a6068b668</id>
     <title>UPSC Geo Scientist Admit Card 2027</title>
     <link href="https://www.freejobalert.com/articles/upsc-geo-scientist-admit-card-2027-3095980"/>
@@ -124,68 +260,12 @@
     <summary>in-upsc-geo-scientist · admit_card · in-upsc-geo-scientist/2027</summary>
   </entry>
   <entry>
-    <id>urn:sha256:7cf381dc253692e23ef283eed008d1c444b0b42298ba5abaee310c2830e30aaf</id>
-    <title>Govt. Quota (7.5%) — Sports</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-SPORTS-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:690a5664b10a9c2aca2b0e1d8a0341f1bed2ae4fa8a6264b3c43759f60b9f476</id>
     <title>02/01/2027 HSSC Sub-Inspector (Male) – 374 Posts Graduate 09/2027 25-01-2027 Get Details</title>
     <link href="https://www.freejobalert.com/articles/hssc-si-recruitment-2027-3095985"/>
     <updated>2027-01-02T11:32:39+05:30</updated>
     <category term="hr-hssc-other"/>
     <summary>hr-hssc-other · notification · hr-hssc-other/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:3aa54e30c22642124868776bf418cae9e48da92ccfc497968ca0f085d7881a39</id>
-    <title>General — Academic Ex-Servicemen</title>
-    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-ACADEMIC-WARD-OF-EXSERVICEMEN-PROVISIONAL-ALLOTMENTS.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:376443d0b7a7bf589367380f5dfba2107d9e2b0cbe84a477baa7e5ccd1199444</id>
-    <title>Round 3 — General Academic</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-ROUND-3-GENERAL-ACADEMIC-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:14ac82501a6fb18d51e38e9bf13a82bb265a1ab3c4b76ed9cb00f8549156087d</id>
-    <title>General — Vocational Differently Abled</title>
-    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENTS.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:0b6c348744ffdefdd9ec8bce2861bfae49825a3bc5fffa36ce2590c9141adb7d</id>
-    <title>Govt. Quota (7.5%) — Vocational Differently Abled</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-VOCATIONAL-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:06c9abcca65c5747bd1191b552812a95ddafe0f1ecd065aad76d716cbb0267ac</id>
-    <title>General — Vocational Ex-Servicemen</title>
-    <link href="https://static.tneaonline.org/docs/TNEA2026-GENERAL-VOCATIONAL-WARD-OF-EXSERVICEMEN-PROVISIONAL-ALLOTMENTS.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:02a17c3733e91f908a2d8e37b6e6c64b21a43d34e463b33e53c9b507966a41d6</id>
-    <title>Govt. Quota (7.5%) — Academic Differently Abled</title>
-    <link href="https://static.tneaonline.org/docs/TNEA-2026-GOVT-ACADEMIC-DAP-PROVISIONAL-ALLOTMENT-LIST.pdf?t=1798869678970"/>
-    <updated>2027-01-02T11:32:39+05:30</updated>
-    <category term="tn-tnea"/>
-    <summary>tn-tnea · counselling</summary>
   </entry>
   <entry>
     <id>urn:sha256:fa19df6c80067ffada2eba297743c3ea8ab82b2c4bf268aada76004efd69d444</id>
@@ -748,14 +828,6 @@
     <summary>hr-hpsc-other · application_status · hr-hpsc-other/2022</summary>
   </entry>
   <entry>
-    <id>urn:sha256:fb1a1bd580f5fdb6d0d21420461ae63f489f2e5830e8160a61d65dc749c2c073</id>
-    <title>3 RESULT NOTICE NO. 1685 Combined Examination Post Code: 832/24 Post Name- PGT (Geography) Male &amp; Female in DoE Download</title>
-    <link href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/832-24_result_0001.pdf"/>
-    <updated>2027-01-01T23:59:19+05:30</updated>
-    <category term="dl-dsssb-combined"/>
-    <summary>dl-dsssb-combined · result</summary>
-  </entry>
-  <entry>
     <id>urn:sha256:ed24294f0fe63aa6db134c23a9b7a18ba4e11af2de8f3ceda664f5abb878ac6e</id>
     <title>01/01/2027 DFCCIL Retired Railway Employee (Mechanical Department) – 4 Posts 02/2027 19-01-2027 Get Details</title>
     <link href="https://www.freejobalert.com/articles/dfccil-recruitment-2027-retired-railway-employee-mechanical-department-3095881"/>
@@ -773,7 +845,7 @@
   </entry>
   <entry>
     <id>urn:sha256:c9a4d87289b7aac80046204b51b35de8d9efcafe44442330139eb36850d1ed1a</id>
-    <title>2 Rejection Notice No. 1684 Post Name: PGT (Geography) Male &amp; Female in DoE under Post Code 832/24 Download</title>
+    <title>3 Rejection Notice No. 1684 Post Name: PGT (Geography) Male &amp; Female in DoE under Post Code 832/24 Download</title>
     <link href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/832-24_rejection_0001.pdf"/>
     <updated>2027-01-01T23:59:19+05:30</updated>
     <category term="dl-dsssb-other"/>
@@ -805,7 +877,7 @@
   </entry>
   <entry>
     <id>urn:sha256:9e9e7d99b7a05a00c10199b655ee4cf53b56e95fd2850a5a6a4bf240b7f32f99</id>
-    <title>1 SUPPLEMENTARY RESULT NOTICE NO.1688. GRADE IV (DASS) (POST CODE-61/2015) IN SERVICES DEPARTMENT, GNCTD Download</title>
+    <title>2 SUPPLEMENTARY RESULT NOTICE NO.1688. GRADE IV (DASS) (POST CODE-61/2015) IN SERVICES DEPARTMENT, GNCTD Download</title>
     <link href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/61-15_supplementary_0001.pdf"/>
     <updated>2027-01-01T23:59:19+05:30</updated>
     <category term="dl-dsssb-other"/>
@@ -2330,77 +2402,5 @@
     <updated>2026-12-29T02:35:07+05:30</updated>
     <category term="in-niacl-assistant"/>
     <summary>in-niacl-assistant · result</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:5de1e817d13518be9505f5bb8cda0b20082e2971c63ce22eddbbb136aef4605b</id>
-    <title>18 Notice No. 218 : Result of Physical Endurance Test (PET) and shortlisting of candidates for calling of e-dossiers for the Post of Assistant Superintendent under Post Code 32/25 in Delhi Prisons. Download</title>
-    <link href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/result_upload.pdf"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="dl-dsssb-other"/>
-    <summary>dl-dsssb-other · result</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:5c9309d9c102a161a9c59cae082a37a02526b01ab18f239612056b8051aa8c20</id>
-    <title>28/12/2026 FSSAI Joint Director, Senior Manager and More – 34 Posts Other DEP-05/2026 22-01-2027 Get Details</title>
-    <link href="https://www.freejobalert.com/articles/fssai-recruitment-2026-apply-offline-for-34-joint-director-senior-manager-and-more-posts-3094622"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="in-fssai-recruitment"/>
-    <summary>in-fssai-recruitment · notification · in-fssai-recruitment/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:5538324c44a57c7a819efeb3e147a0f58060b7a71ab0c46f5b8f621bbb0d0abd</id>
-    <title>28/12/2026 RRC SWR Sports Quota Group C &amp; Group D – 46 Posts Graduate, ITI SWR/RRC/563/CS/SportsQuota(OA)/26-27 31-01-2027 Get Details</title>
-    <link href="https://www.freejobalert.com/articles/rrc-swr-sports-quota-recruitment-2027-3094624"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="in-rrc-sports-quota"/>
-    <summary>in-rrc-sports-quota · notification · in-rrc-sports-quota/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:53e472f23eb8aa75c468238917538f72ee1992dac3a136501285852030793e71</id>
-    <title>Corrigendum to Direct Recruitment Notification – Amendment to Physical Efficiency Test and Written Examination Syllabus for SI (Telecom), dated 8th December, 2026</title>
-    <link href="https://manipurpolice.gov.in/corrigendum-to-direct-recruitment-notification-amendment-to-physical-efficiency-test-and-written-examination-syllabus-for-si-telecom-dated-8th-december-2026/"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="mn-police-si"/>
-    <summary>mn-police-si · notification · mn-police-si/2026-dec</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:4dc311ffd4ef76d7710e7de06a74bcf282c53c9b0892b0a3bf6b4b44df5b9279</id>
-    <title>TRAINING INSTRUCTOR (DRAFTSMAN-CIVIL) (FIRST NCA- SCHEDULED TRIBE) (Category No. 230/2025) in SCHEDULED CASTES DEVELOPMENT DEPARTMENT</title>
-    <link href="https://keralapsc.gov.in/index.php/training-instructor-draftsman-civil-first-nca-scheduled-tribe-category-no-2302025-scheduled-castes"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="kl-kpsc-other"/>
-    <summary>kl-kpsc-other · schedule · kl-kpsc-other/2025</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:3f14166dbbb94e5573871c6e24f0802624b5a0015f133d2347c008d5487bd5cb</id>
-    <title>28/12/2026 ICMR Project Research Scientist -III (Medical) – 1 Posts MBBS, MS/MD, BDS, M.Phil/Ph.D, MPH Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25 12-01-2027 Get Details</title>
-    <link href="https://www.freejobalert.com/articles/icmr-project-research-scientist-iii-medical-recruitment-2026-3094605"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="in-icmr-recruitment"/>
-    <summary>in-icmr-recruitment · notification · in-icmr-recruitment/2024</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:3d9466660e0a3f9c258e4f54a0c358e1ac6a5faa08a75f1c60e7eb976fda034b</id>
-    <title>28/12/2026 NALCO Deputy Manager, Manager and More – 51 Posts Graduate, B.Tech/B.E, ICWA, M.E/M.Tech, MBA/PGDM, PG Diploma 10260613 19-01-2027 Get Details</title>
-    <link href="https://www.freejobalert.com/articles/nalco-recruitment-2026-deputy-manager-3094589"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="in-nalco-recruitment"/>
-    <summary>in-nalco-recruitment · notification · in-nalco-recruitment/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:389b257208a28d30ad1adc92775955add787563043ebb1d32b9f8a876e8eee94</id>
-    <title>28.11.2026</title>
-    <link href="https://hcraj.nic.in/hcraj/view.php?file_path=recruitment/can179587511174.pdf"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="rj-hc-staff"/>
-    <summary>rj-hc-staff · other · rj-hc-staff/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:sha256:364f3d24ed70d3ac71703e4d252e144c6dcc23f678cd1cfa6f4aaa1a1697b6fa</id>
-    <title>2026, Idukki Ayah -Various Departments- Cat.no. 117/2025 -in Idukki District Ranked List No. 965/2026/DOJ Dtd 22.12.2026 Ayah -Various Departments- Cat.no. 117/2025 -in Idukki District Download 28-12-2026</title>
-    <link href="https://keralapsc.gov.in/sites/default/files/2026-12/rl_117_2025_06.pdf"/>
-    <updated>2026-12-29T02:35:07+05:30</updated>
-    <category term="kl-kpsc-other"/>
-    <summary>kl-kpsc-other · other · kl-kpsc-other/2026</summary>
   </entry>
 </feed>

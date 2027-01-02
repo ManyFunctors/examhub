@@ -5,8 +5,8 @@
  "body": "hr-hssc",
  "purpose": "recruitment",
  "cycle": "2027",
- "documents": 2,
- "documents_in_cycle": 1,
+ "documents": 4,
+ "documents_in_cycle": 3,
  "fields": {
   "vacancies": {
    "value": {
@@ -98,7 +98,8 @@
     "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
     "title": "Advt. No. 01/2027 2027-01-01",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 1
   },
   "age": {
    "value": {
@@ -123,7 +124,8 @@
     "title": "Advt. No. 01/2027 2027-01-01",
     "kind": "advertisement",
     "page": 27
-   }
+   },
+   "alternatives": 2
   },
   "dates": {
    "age_as_on": {
@@ -134,7 +136,8 @@
      "title": "Advt. No. 01/2027 2027-01-01",
      "kind": "advertisement",
      "page": 1
-    }
+    },
+    "alternatives": 2
    },
    "registration_deadline": {
     "date": "2027-01-11",
@@ -144,7 +147,8 @@
      "title": "Advt. No. 01/2027 2027-01-01",
      "kind": "advertisement",
      "page": 1
-    }
+    },
+    "alternatives": 2
    },
    "registration_open": {
     "date": "2027-01-11",
@@ -154,7 +158,8 @@
      "title": "Advt. No. 01/2027 2027-01-01",
      "kind": "advertisement",
      "page": 1
-    }
+    },
+    "alternatives": 2
    }
   },
   "apply": {
@@ -177,7 +182,8 @@
     "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
     "title": "Advt. No. 01/2027 2027-01-01",
     "kind": "advertisement"
-   }
+   },
+   "alternatives": 2
   },
   "eligibility": {
    "value": {
@@ -312,14 +318,44 @@
     "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
     "title": "Advt. No. 01/2027 2027-01-01",
     "kind": "advertisement"
+   },
+   "alternatives": 2
+  },
+  "selection": {
+   "value": [
+    "Physical test",
+    "Medical examination",
+    "Written examination"
+   ],
+   "source": {
+    "notice": "34ee469de3b2a461cdc26625dc4c6a485d77c1fcd5eec16d40352a85a2a2a326",
+    "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements",
+    "title": "Advt. No. 09/2027 2027-01-01",
+    "kind": "advertisement"
+   }
+  },
+  "pay": {
+   "value": [
+    {
+     "levels": [
+      3
+     ],
+     "text": "Pay Level 3",
+     "evidence": "2.1 Essential Qualification 3 3 CHAPTER 3: Pay Scale 3 4 CHAPTER 4: Age 3 5 CHAPTER 5: Criteria for Selection & Examination 3-5 6 CHAPTER 6: Reservation 6",
+     "page": 1
+    }
+   ],
+   "source": {
+    "notice": "34ee469de3b2a461cdc26625dc4c6a485d77c1fcd5eec16d40352a85a2a2a326",
+    "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements",
+    "title": "Advt. No. 09/2027 2027-01-01",
+    "kind": "advertisement"
    }
   }
  },
  "gaps": [
   "exam_date",
-  "fee",
-  "pay",
-  "selection"
+  "fee"
  ],
  "older_documents": 1
 }

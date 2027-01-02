@@ -1,0 +1,345 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "41c0d0a37f30d6d8ed8938fe9747ee7ff831585dddc32956181f29a64d7d826b",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcdc1cd0043/advertisements",
+  "title": "Advt. No. 02/2027 2027-01-01",
+  "body": "hr-hssc",
+  "exam": "hr-hssc-other",
+  "feed": "hr-hssc/advertisement",
+  "published": "2027-01-01",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "cdd454ff55b3c522e584dde7348a47e539e2f571215a7274df975808d0220da6",
+  "bytes": 8174899,
+  "pages": 95,
+  "chars": 124643,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2027-01-02T17:24:54+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "02/2027",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-01-11",
+   "evidence": "Opening Date for submission of online application",
+   "page": 1,
+   "from": "text"
+  },
+  "registration_open": {
+   "date": "2027-01-11",
+   "evidence": "Opening Date for submission of online application",
+   "page": 1,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2027-01-11",
+   "evidence": "age before the last date | Opening Date for submission of online application",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "unmapped_classes": [
+  {
+   "label": "ESM Gen",
+   "page": 27
+  },
+  {
+   "label": "ESM DSC",
+   "page": 27
+  },
+  {
+   "label": "ESM OSC",
+   "page": 27
+  },
+  {
+   "label": "ESM BCA",
+   "page": 27
+  },
+  {
+   "label": "ESM BCB",
+   "page": 27
+  },
+  {
+   "label": "PWD VH",
+   "page": 27
+  },
+  {
+   "label": "PWD HH",
+   "page": 27
+  },
+  {
+   "label": "PWD OH",
+   "page": 27
+  }
+ ],
+ "vacancies": {
+  "total": 574,
+  "by_category": {
+   "Unreserved": 210,
+   "EWS": 59,
+   "hr:BC-A": 74,
+   "hr:BC-B": 45,
+   "hr:DSC": 52,
+   "hr:OSC": 48,
+   "PwBD": 0
+  },
+  "rows": [
+   {
+    "label": "State Transport / Service Station Incharge / FPL6 -",
+    "total": 28,
+    "by_category": {
+     "Unreserved": 11,
+     "hr:DSC": 2,
+     "hr:OSC": 2,
+     "hr:BC-A": 3,
+     "hr:BC-B": 2,
+     "EWS": 3,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "State Transport / Station Supervisor / FPL6 -",
+    "total": 10,
+    "by_category": {
+     "Unreserved": 4,
+     "hr:DSC": 1,
+     "hr:OSC": 1,
+     "hr:BC-A": 1,
+     "hr:BC-B": 1,
+     "EWS": 1,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "State Transport / Mechanic / FPL4 -",
+    "total": 385,
+    "by_category": {
+     "Unreserved": 138,
+     "hr:DSC": 34,
+     "hr:OSC": 35,
+     "hr:BC-A": 53,
+     "hr:BC-B": 30,
+     "EWS": 39,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "State Transport / Turner / FPL4 -",
+    "total": 26,
+    "by_category": {
+     "Unreserved": 10,
+     "hr:DSC": 3,
+     "hr:OSC": 1,
+     "hr:BC-A": 3,
+     "hr:BC-B": 2,
+     "EWS": 3,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "State Transport / Uphostler / FPL4",
+    "total": 20,
+    "by_category": {
+     "Unreserved": 7,
+     "hr:DSC": 2,
+     "hr:OSC": 1,
+     "hr:BC-A": 2,
+     "hr:BC-B": 2,
+     "EWS": 2,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "State Transport / Battery Attendent / FPL4 -",
+    "total": 51,
+    "by_category": {
+     "Unreserved": 20,
+     "hr:DSC": 5,
+     "hr:OSC": 4,
+     "hr:BC-A": 6,
+     "hr:BC-B": 4,
+     "EWS": 5,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "State Transport / Asstt . Electrician / FPL2 -",
+    "total": 54,
+    "by_category": {
+     "Unreserved": 20,
+     "hr:DSC": 5,
+     "hr:OSC": 4,
+     "hr:BC-A": 6,
+     "hr:BC-B": 4,
+     "EWS": 6,
+     "PwBD": 0
+    },
+    "page": 27
+   }
+  ],
+  "from": "table"
+ },
+ "age": {
+  "limits": [
+   {
+    "min": 18,
+    "max": 42,
+    "evidence": "ii) Age : 18-42 years",
+    "page": 27
+   }
+  ],
+  "as_on": "2027-01-11"
+ },
+ "eligibility": {
+  "education_levels": [
+   "Graduate",
+   "Diploma / ITI",
+   "Class 12",
+   "Class 10"
+  ],
+  "clauses": [
+   {
+    "text": "Important dates for BCA/BCB/EWS Candidates Supporting Certificate must have been issued on or after 01.04.2026 and on or before the closing date",
+    "page": 1
+   },
+   {
+    "text": "10.2: Experience Certificate for Essential Qualification",
+    "page": 1
+   },
+   {
+    "text": "Annexure – II Experience Certificate for Essential Qualification 17",
+    "page": 2
+   },
+   {
+    "text": "Note: (A) In case, the candidate applies on the basis of equivalent qualification(s) for the post(s) where ‘equivalent’ word is mentioned in essential qualification(s), the consideration of the said equivalent qualification(s) of the candidate at the level of Commission will be only provisional…",
+    "page": 3
+   },
+   {
+    "text": "(i) After publication of CET (Marks) in accordance with sub-clause (x) of clause 7 of CET notification dated 31.12.2024 and on receipt of requisitions, the posts available for recruitment shall be advertised by the Commission along with syllabus, procedure/manner of conducting skill and/or written…",
+    "page": 3
+   },
+   {
+    "text": "On receipt of requisitions of the posts of different nomenclature but of similar educational qualifications and pay scales, the Commission shall be competent to hold one common skill and/or written examination with the condition that the distribution/allocation shall be on merit-based option given…",
+    "page": 4
+   },
+   {
+    "text": "A candidate will be considered for a post/Department under General Category, if such a candidate has given his/ her preference for the same and fulfill the essential qualifications for the post/ Department under general category",
+    "page": 6
+   },
+   {
+    "text": "6.16 For recruitment to the post of Police Constables (Home Department), Constables (IRB), Constables (SDRF), Forest Guards (Environment, Forests & Wildlife Department), Wildlife Guard (Environment, Forests & Wildlife Department), Warders (Prisons Department), Mining Guard (Department of Mines and…",
+    "page": 6
+   },
+   {
+    "text": "10.1 For the purpose of age relaxation and essential qualification, the experience will be considered only after acquiring the essential educational qualification and the experience certificate should be issued by competent authority of the concerned Department/ Board/ Corporation/…",
+    "page": 8
+   },
+   {
+    "text": "10.2 For essential qualifications, where there is requirement of experience, the experience from private organizations/institutions may be considered if the service rules so provides",
+    "page": 8
+   },
+   {
+    "text": "Scanned Copy of all the educational qualification certificates from Matriculation onwards (Certificate/ Diploma/ Degree/ Provisional Degree etc.)",
+    "page": 10
+   },
+   {
+    "text": "Scanned Copy of all the educational qualification certificates from Matriculation onwards (Certificate/ Diploma/ Degree / Provisional Degree etc.)",
+    "page": 11
+   },
+   {
+    "text": "Scanned Copy of all the educational qualification certificates from Matriculation onwards (Certificate/ Diploma/ Degree / Provisional Degree etc.)",
+    "page": 12
+   },
+   {
+    "text": "Experience Certificate for Essential Qualification",
+    "page": 17
+   },
+   {
+    "text": "Details of Posts & Qualification:- Essential Qualification for all posts: - i) Hindi or Sanskrit as one of the subject in Matric or Hindi as one of the subject in Higher Education",
+    "page": 27
+   },
+   {
+    "text": "Whereas with a view to secure and sustain the confidence of the public in general and to ensure credible and trustworthy recruitments to Government posts, the Government of Haryana proposes to introduce a Common Eligibility Test to simplify and standardize the recruitment process for Government…",
+    "page": 32
+   },
+   {
+    "text": "(vi) Guards etc. but excluding the teaching posts, where the minimum educational qualification is 10+2/equivalent or Matric with additional qualification, earmarked for direct recruitment in the departments of State Government, Boards, Corporations, statutory bodies or any other agency owned and…",
+    "page": 33
+   },
+   {
+    "text": "(iii) An applicant who does not possess the CET minimum educational qualification specified for CET before the last date of registration for CET on the designated portal but is due to appear for the examination to attain the appropriate educational qualification during the year in which the CET is…",
+    "page": 35
+   },
+   {
+    "text": "Provided that such applicant shall not be eligible to apply for selection against the advertised posts like other eligible candidates of similar category having equal to or lesser CET marks until he acquires the minimum essential educational qualification and/or experience, if any, specified for…",
+    "page": 36
+   },
+   {
+    "text": "Provided that the name of such applicant shall not be considered for skill and/or written examination for the advertised posts until he acquires the minimum essential educational qualification and/or experience, if any, specified for that post by the last date for attaining such minimum…",
+    "page": 39
+   },
+   {
+    "text": "(e) -C posts of Home Department for which Physical Measurement Test/Physical Standard Test is one of the essential qualifications",
+    "page": 41
+   },
+   {
+    "text": "The candidates shall be required to submit all the documents in support of the claim for any vertical or horizontal reservation benefits, educational qualifications and other eligibility conditions alongwith Detailed Application Form for Skill and/or Written Examination afresh, irrespective of the…",
+    "page": 42
+   },
+   {
+    "text": "In case of Group-D posts excluding the posts where minimum educational qualification is below matriculation in the Haryana Group-D employees (Recruitment and Conditions of Service) Act, 2018, the Commission shall on the basis of CET marks shortlist the candidates for selection, recommendation or…",
+    "page": 43
+   },
+   {
+    "text": "12 The Commission may conduct the common skill and/or written examination for the posts having similar educational qualifications and pay scales, though their nomenclature may be different",
+    "page": 44
+   }
+  ]
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 3
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 3
+  },
+  "duration": {
+   "value": "Duration of examination-1 Hour 45 Minutes",
+   "page": 3
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.hssc.gov.in",
+   "https://adv022027.hryssc.com"
+  ]
+ },
+ "summary": {
+  "vacancies": 574,
+  "apply": {
+   "from": "2027-01-11",
+   "until": "2027-01-11"
+  },
+  "age": {
+   "min": 18,
+   "max": 42
+  },
+  "education": [
+   "Graduate",
+   "Diploma / ITI",
+   "Class 12",
+   "Class 10"
+  ]
+ }
+}
