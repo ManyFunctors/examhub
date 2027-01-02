@@ -305,7 +305,7 @@ link_apply         = 'unknown'
 # ═══ provenance (never shown) ════════════════════════════════════════
 [provenance]
 provenance_retrieved    = 2027-01-01T07:21:48+05:30
-provenance_last_checked = 2027-01-01T07:21:48+05:30
+provenance_last_checked = 2027-01-02T07:25:29+05:30
 
   [[provenance.evidence]]
   evidence_field    = 'dates.stages[1].exam'
