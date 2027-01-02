@@ -1,0 +1,331 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "1cd346ae0af89fff5c5747ff7eec5836c0166f7b702e73776e5e09e9f72bcd8a",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+  "title": "Advt. No. 01/2027 2027-01-01",
+  "body": "hr-hssc",
+  "exam": "hr-hssc-other",
+  "feed": "hr-hssc/advertisement",
+  "published": "2027-01-01",
+  "doc_type": "notification"
+ },
+ "document": {
+  "sha256": "47dc711dc42c7d433596c454b61afb00a896279f2f10308f5810a2a2bdfc8649",
+  "bytes": 8316399,
+  "pages": 107,
+  "chars": 163524,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2027-01-02T11:33:30+05:30"
+ },
+ "kind": "advertisement",
+ "advertisement_no": "01/2027",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-01-11",
+   "evidence": "Opening Date for submission of online application",
+   "page": 1,
+   "from": "text"
+  },
+  "registration_open": {
+   "date": "2027-01-11",
+   "evidence": "Opening Date for submission of online application",
+   "page": 1,
+   "from": "text"
+  },
+  "age_as_on": {
+   "date": "2027-01-11",
+   "evidence": "age before the last date | Opening Date for submission of online application",
+   "page": 1,
+   "from": "text"
+  }
+ },
+ "unmapped_classes": [
+  {
+   "label": "ESM - Gen",
+   "page": 27
+  },
+  {
+   "label": "ESM - DSC",
+   "page": 27
+  },
+  {
+   "label": "ESM - OSC",
+   "page": 27
+  },
+  {
+   "label": "ESM - BCA",
+   "page": 27
+  },
+  {
+   "label": "ESM - BCB",
+   "page": 27
+  }
+ ],
+ "vacancies": {
+  "total": 685,
+  "by_category": {
+   "Unreserved": 262,
+   "EWS": 65,
+   "hr:BC-A": 90,
+   "hr:BC-B": 56,
+   "hr:DSC": 61,
+   "hr:OSC": 57,
+   "PwBD": 5
+  },
+  "rows": [
+   {
+    "label": "HSIIDC / Assistant (LawnTennis) / FPL6 - / -",
+    "total": 1,
+    "by_category": {
+     "Unreserved": 1,
+     "hr:DSC": 0,
+     "hr:OSC": 0,
+     "hr:BC-A": 0,
+     "hr:BC-B": 0,
+     "EWS": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "Women&Child Development , Deptt . / Supervisor Female (Matriculate) / FPL6 -",
+    "total": 101,
+    "by_category": {
+     "Unreserved": 50,
+     "hr:DSC": 7,
+     "hr:OSC": 8,
+     "hr:BC-A": 11,
+     "hr:BC-B": 9,
+     "EWS": 8,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "PCCFWildlife / WildlifeGuards / FPL3 -",
+    "total": 56,
+    "by_category": {
+     "Unreserved": 24,
+     "hr:DSC": 6,
+     "hr:OSC": 3,
+     "hr:BC-A": 5,
+     "hr:BC-B": 4,
+     "EWS": 5,
+     "PwBD": 0
+    },
+    "page": 27
+   },
+   {
+    "label": "Food& Supplies Deptt , . / Sub -Inspector Food&Supplies / FPL2 -",
+    "total": 135,
+    "by_category": {
+     "Unreserved": 46,
+     "hr:DSC": 13,
+     "hr:OSC": 11,
+     "hr:BC-A": 19,
+     "hr:BC-B": 12,
+     "EWS": 13,
+     "PwBD": 1
+    },
+    "page": 27
+   },
+   {
+    "label": "Registrar Cooperative Societies / Sub -Inspector / FPL2 -",
+    "total": 392,
+    "by_category": {
+     "Unreserved": 141,
+     "hr:DSC": 35,
+     "hr:OSC": 35,
+     "hr:BC-A": 55,
+     "hr:BC-B": 31,
+     "EWS": 39,
+     "PwBD": 4
+    },
+    "page": 27
+   }
+  ],
+  "from": "table"
+ },
+ "age": {
+  "limits": [
+   {
+    "min": 18,
+    "max": 42,
+    "evidence": "ii) Age : 18-42 years",
+    "page": 27
+   },
+   {
+    "max": 22,
+    "evidence": "Essential Qualification for the post of Cat No. 1 to 5 1 (i) 10+2, (ii) Age:- not exceeding 22 years Position holder in Junior State Championship or State School Games or Semi-finalist in Jr",
+    "page": 27
+   }
+  ],
+  "as_on": "2027-01-11"
+ },
+ "eligibility": {
+  "education_levels": [
+   "Postgraduate",
+   "Graduate",
+   "Diploma / ITI",
+   "Class 12",
+   "Class 10"
+  ],
+  "clauses": [
+   {
+    "text": "Important dates for BCA/BCB/EWS Candidates Supporting Certificate must have been issued on or after 01.04.2026 and on or before the closing date",
+    "page": 1
+   },
+   {
+    "text": "10.2: Experience Certificate for Essential Qualification",
+    "page": 1
+   },
+   {
+    "text": "Annexure – II Experience Certificate for Essential Qualification 17",
+    "page": 2
+   },
+   {
+    "text": "Note: (A) In case, the candidate applies on the basis of equivalent qualification(s) for the post(s) where ‘equivalent’ word is mentioned in essential qualification(s), the consideration of the said equivalent qualification(s) of the candidate at the level of Commission will be only provisional…",
+    "page": 3
+   },
+   {
+    "text": "notification dated 31.12.2024 and on receipt of requisitions, the posts available for recruitment shall be advertised by the Commission along with syllabus, procedure/manner of conducting skill and/or written examination for the advertised posts and last date for attaining minimum educational…",
+    "page": 4
+   },
+   {
+    "text": "On receipt of requisitions of the posts of different nomenclature but of similar educational qualifications and pay scales, the Commission shall be competent to hold one common skill and/or written examination with the condition that the distribution/allocation shall be on merit-based option given…",
+    "page": 4
+   },
+   {
+    "text": "A candidate will be considered for a post/Department under General Category, if such a candidate has given his/ her preference for the same and fulfill the essential qualifications for the post/ Department under general category",
+    "page": 6
+   },
+   {
+    "text": "6.16 For recruitment to the post of Police Constables (Home Department), Constables (IRB), Constables (SDRF), Forest Guards (Environment, Forests & Wildlife Department), Wildlife Guard (Environment, Forests & Wildlife Department), Warders (Prisons Department), Mining Guard (Department of Mines and…",
+    "page": 6
+   },
+   {
+    "text": "10.1 For the purpose of age relaxation and essential qualification, the experience will be considered only after acquiring the essential educational qualification and the experience certificate should be issued by competent authority of the concerned Department/ Board/ Corporation/…",
+    "page": 8
+   },
+   {
+    "text": "10.2 For essential qualifications, where there is requirement of experience, the experience from private organizations/institutions may be considered if the service rules so provides",
+    "page": 8
+   },
+   {
+    "text": "Scanned Copy of all the educational qualification certificates from Matriculation onwards (Certificate/ Diploma/ Degree/ Provisional Degree etc.)",
+    "page": 10
+   },
+   {
+    "text": "Scanned Copy of all the educational qualification certificates from Matriculation onwards (Certificate/ Diploma/ Degree / Provisional Degree etc.)",
+    "page": 11
+   },
+   {
+    "text": "Scanned Copy of all the educational qualification certificates from Matriculation onwards (Certificate/ Diploma/ Degree / Provisional Degree etc.)",
+    "page": 12
+   },
+   {
+    "text": "Experience Certificate for Essential Qualification",
+    "page": 17
+   },
+   {
+    "text": "Details of Posts & Qualification:- Essential Qualification for all posts: - i) Hindi or Sanskrit as one of the subject in Matric or Hindi as one of the subject in Higher Education",
+    "page": 27
+   },
+   {
+    "text": "Essential Qualification for the post of Cat No. 6 to 43 6 B.A./B.Com. or equivalent from a recognized university",
+    "page": 30
+   },
+   {
+    "text": "13 Graduate of recognised university or must have passed an equivalent examination",
+    "page": 31
+   },
+   {
+    "text": "(iii) Should have basic knowledge of Computer 43 Graduate with 50% marks from a recognized University or its equivalent with six-month certificate in computer from a recognized institution",
+    "page": 32
+   },
+   {
+    "text": "Essential Qualification for the post of Cat No. 44 to 47 44 (i) Post Graduate in Library Science/Information Science from a recognized University (ii) Should have working knowledge of commonly used library software",
+    "page": 33
+   },
+   {
+    "text": "NOTE- The questions in Parts A, B, D, E & F will be of a level commensurate with the essential qualification viz",
+    "page": 40
+   },
+   {
+    "text": "Whereas with a view to secure and sustain the confidence of the public in general and to ensure credible and trustworthy recruitments to Government posts, the Government of Haryana proposes to introduce a Common Eligibility Test to simplify and standardize the recruitment process for Government…",
+    "page": 44
+   },
+   {
+    "text": "(vi) Guards etc. but excluding the teaching posts, where the minimum educational qualification is 10+2/equivalent or Matric with additional qualification, earmarked for direct recruitment in the departments of State Government, Boards, Corporations, statutory bodies or any other agency owned and…",
+    "page": 45
+   },
+   {
+    "text": "(iii) An applicant who does not possess the CET minimum educational qualification specified for CET before the last date of registration for CET on the designated portal but is due to appear for the examination to attain the appropriate educational qualification during the year in which the CET is…",
+    "page": 47
+   },
+   {
+    "text": "Provided that such applicant shall not be eligible to apply for selection against the advertised posts like other eligible candidates of similar category having equal to or lesser CET marks until he acquires the minimum essential educational qualification and/or experience, if any, specified for…",
+    "page": 48
+   },
+   {
+    "text": "Provided that the name of such applicant shall not be considered for skill and/or written examination for the advertised posts until he acquires the minimum essential educational qualification and/or experience, if any, specified for that post by the last date for attaining such minimum…",
+    "page": 51
+   },
+   {
+    "text": "(e) -C posts of Home Department for which Physical Measurement Test/Physical Standard Test is one of the essential qualifications",
+    "page": 53
+   },
+   {
+    "text": "The candidates shall be required to submit all the documents in support of the claim for any vertical or horizontal reservation benefits, educational qualifications and other eligibility conditions alongwith Detailed Application Form for Skill and/or Written Examination afresh, irrespective of the…",
+    "page": 54
+   },
+   {
+    "text": "In case of Group-D posts excluding the posts where minimum educational qualification is below matriculation in the Haryana Group-D employees (Recruitment and Conditions of Service) Act, 2018, the Commission shall on the basis of CET marks shortlist the candidates for selection, recommendation or…",
+    "page": 55
+   },
+   {
+    "text": "12 The Commission may conduct the common skill and/or written examination for the posts having similar educational qualifications and pay scales, though their nomenclature may be different",
+    "page": 56
+   }
+  ]
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 3
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  },
+  "duration": {
+   "value": "Duration of examination-1 Hour 45 Minutes",
+   "page": 3
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.hssc.gov.in",
+   "https://adv012027.hryssc.com"
+  ]
+ },
+ "summary": {
+  "vacancies": 685,
+  "apply": {
+   "from": "2027-01-11",
+   "until": "2027-01-11"
+  },
+  "age": {
+   "min": 18,
+   "max": 42
+  },
+  "education": [
+   "Postgraduate",
+   "Graduate",
+   "Diploma / ITI",
+   "Class 12",
+   "Class 10"
+  ]
+ }
+}
