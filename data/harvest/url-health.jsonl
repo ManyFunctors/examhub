@@ -8,7 +8,7 @@
 {"final_url": "https://admissions.nid.edu/NIDA2027/Default.aspx", "id": "https://admissions.nid.edu/", "refs": ["exam:in-nid-dat"], "since": "2026-10-17T11:57:58+05:30", "state": "ok", "status": 200, "title": "NID Admission: 2027-28"}
 {"final_url": "https://admissions.tiss.ac.in", "id": "https://admissions.tiss.edu/", "refs": ["body:in-tiss"], "since": "2026-10-17T11:57:59+05:30", "state": "redirected", "status": 200, "title": "Admissions | TISS"}
 {"final_url": "https://aiimsexams.ac.in/", "id": "https://aiimsexams.ac.in/", "refs": ["body:in-aiims"], "since": "2026-10-17T11:54:01+05:30", "state": "ok", "status": 200, "title": "All India Institute of Medical Sciences"}
-{"final_url": "https://allindiabarexamination.com/", "id": "https://allindiabarexamination.com/", "refs": ["exam:in-aibe"], "since": "2026-10-17T11:58:00+05:30", "state": "ok", "status": 200, "title": "Login Page"}
+{"final_url": "https://allindiabarexamination.com/", "id": "https://allindiabarexamination.com/", "refs": ["exam:in-aibe"], "since": "2027-01-02T10:46:53+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
 {"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: andaman.gov.in.", "id": "https://andaman.gov.in/", "refs": ["body:an-admin"], "since": "2026-10-17T11:54:09+05:30", "state": "error"}
 {"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: apbse.org.in.", "id": "https://apbse.org.in/", "refs": ["body:ar-apbse"], "since": "2026-10-17T11:58:00+05:30", "state": "error"}
 {"final_url": "https://aphc.gov.in/", "id": "https://aphc.gov.in/", "refs": ["body:ap-hc"], "since": "2026-10-17T11:54:06+05:30", "state": "ok", "status": 200, "title": "High Court of Andhra Pradesh"}
@@ -47,9 +47,9 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://calcuttahighcourt.gov.in/", "refs": ["body:wb-calcutta-hc"], "since": "2026-10-17T11:54:36+05:30", "state": "error"}
 {"final_url": "https://careers.bhel.in/", "id": "https://careers.bhel.in/", "refs": ["body:in-bhel"], "since": "2026-10-17T11:54:06+05:30", "state": "blocked", "status": 403, "title": "Error 403"}
 {"final_url": "https://careers.ntpc.co.in/", "id": "https://careers.ntpc.co.in/", "refs": ["body:in-ntpc"], "since": "2026-10-17T11:35:06+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
-{"final_url": "https://cee.kerala.gov.in/cee/index.php", "id": "https://cee.kerala.gov.in/", "refs": ["body:kl-cee"], "since": "2026-10-17T11:54:07+05:30", "state": "ok", "status": 200, "title": "Office of the Commissioner for Entrance Examinations"}
+{"final_url": "https://cee.kerala.gov.in/cee/index-ml.php?url=in", "id": "https://cee.kerala.gov.in/", "refs": ["body:kl-cee"], "since": "2026-10-17T11:54:07+05:30", "state": "ok", "status": 200, "title": "Office of the Commissioner for Entrance Examinations"}
 {"final_url": "https://centralbank.bank.in/en", "id": "https://centralbank.bank.in/", "refs": ["body:in-central-bank"], "since": "2026-12-21T09:09:54+05:30", "state": "ok", "status": 200, "title": "Welcome to Central Bank of India | Central Bank of India"}
-{"final_url": "https://cetcell.mahacet.org/", "id": "https://cetcell.mahacet.org/", "refs": ["body:mh-cet-cell"], "since": "2026-10-17T11:35:12+05:30", "state": "ok", "status": 200, "title": "Home - State Common Entrance Test Cell"}
+{"final_url": "https://cetcell.mahacet.org/", "id": "https://cetcell.mahacet.org/", "refs": ["body:mh-cet-cell"], "since": "2026-10-17T11:35:12+05:30", "state": "ok", "status": 200, "title": "Website Changed | Maharashtra State CET Cell"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://cetonline.karnataka.gov.in/kea/", "refs": ["body:ka-kea"], "since": "2026-10-17T11:54:37+05:30", "state": "error"}
 {"final_url": "https://cets.apsche.ap.gov.in/APSCHE/APSCHEHome.aspx", "id": "https://cets.apsche.ap.gov.in/", "refs": ["body:ap-apsche"], "since": "2026-12-17T10:03:24+05:30", "state": "ok", "status": 200, "title": "APCETs"}
 {"final_url": "https://cewacor.nic.in/", "id": "https://cewacor.nic.in/", "refs": ["body:in-cwc"], "since": "2026-10-23T06:05:42+05:30", "state": "ok", "status": 200, "title": "CWC - Central Warehousing Corporation"}
@@ -60,7 +60,7 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://chseodisha.nic.in/", "refs": ["body:od-chse"], "since": "2026-12-10T18:13:36+05:30", "state": "error"}
 {"final_url": "https://cisce.org/", "id": "https://cisce.org/", "refs": ["body:in-cisce"], "since": "2026-10-17T11:35:48+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://cisfrectt.cisf.gov.in/", "refs": ["body:in-cisf"], "since": "2026-10-17T11:54:39+05:30", "state": "error"}
-{"error": "CannotResolveHostError: DNS lookup failed: no results for hostname lookup: citizenportal.hppolice.gov.in.", "id": "https://citizenportal.hppolice.gov.in/", "refs": ["body:hp-police"], "since": "2026-12-13T17:36:33+05:30", "state": "error"}
+{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://citizenportal.hppolice.gov.in/", "refs": ["body:hp-police"], "since": "2026-12-13T17:36:33+05:30", "state": "error"}
 {"final_url": "https://cochinshipyard.in/", "id": "https://cochinshipyard.in/", "refs": ["body:in-csl"], "since": "2026-10-17T11:35:54+05:30", "state": "ok", "status": 200, "title": "Welcome to Cochin Shipyard : ISO 9001 Certified - The biggest greenfield Shipyard of the Millenium"}
 {"final_url": "https://cohsem.nic.in/", "id": "https://cohsem.nic.in/", "refs": ["body:mn-cohsem"], "since": "2026-10-17T11:35:54+05:30", "state": "ok", "status": 200, "title": "Welcome to Council of Higher Secondary Education, Manipur"}
 {"final_url": "https://www.concorindia.co.in/", "id": "https://concorindia.co.in/", "refs": ["body:in-concor"], "since": "2026-10-17T11:54:19+05:30", "state": "ok", "status": 200, "title": "CONCOR"}
@@ -108,12 +108,12 @@
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://gsssb.gujarat.gov.in/", "refs": ["body:gj-gsssb"], "since": "2026-10-17T11:55:07+05:30", "state": "error"}
 {"final_url": "https://gujacpc.admissions.nic.in/", "id": "https://gujacpc.admissions.nic.in/", "refs": ["body:gj-acpc"], "since": "2026-10-17T11:38:14+05:30", "state": "ok", "status": 200, "title": "Admission Committee for Professional Courses (ACPC) | India"}
 {"final_url": "https://gujarathighcourt.nic.in/", "id": "https://gujarathighcourt.nic.in/", "refs": ["body:gj-hc"], "since": "2026-10-17T11:37:49+05:30", "state": "ok", "status": 200, "title": "High Court of Gujarat"}
-{"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hal-india.co.in/", "refs": ["body:in-hal"], "since": "2027-01-01T10:44:16+05:30", "state": "error"}
+{"final_url": "https://hal-india.co.in/", "id": "https://hal-india.co.in/", "refs": ["body:in-hal"], "since": "2027-01-02T10:29:27+05:30", "state": "ok", "status": 200, "title": "HAL – Hindustan Aeronautics Limited"}
 {"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://haryanapolice.gov.in/", "refs": ["body:hr-police"], "since": "2026-10-27T06:27:01+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hckrecruitment.keralacourts.in/", "refs": ["body:kl-hc"], "since": "2026-12-08T15:38:36+05:30", "state": "error"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://hckrecruitment.keralacourts.in/hckrecruitment/", "refs": ["body:kl-hc"], "since": "2026-12-07T11:10:39+05:30", "state": "error"}
 {"final_url": "https://hcmimphal.nic.in/", "id": "https://hcmimphal.nic.in/", "refs": ["body:mn-hc"], "since": "2026-10-17T11:37:58+05:30", "state": "ok", "status": 200, "title": "High Court of Manipur at Imphal"}
-{"final_url": "https://hcraj.nic.in/hcraj/", "id": "https://hcraj.nic.in/", "refs": ["body:rj-hc"], "since": "2026-10-17T11:54:39+05:30", "state": "ok", "status": 200, "title": "Rajasthan High Court ^"}
+{"final_url": "https://hcraj.nic.in/hcraj/", "id": "https://hcraj.nic.in/", "refs": ["body:rj-hc"], "since": "2026-10-17T11:54:39+05:30", "state": "ok", "status": 200, "title": "Rajasthan High Court ~"}
 {"error": "DownloadTimeoutError: Getting https://hcraj.nic.in/hcraj/ took longer than 30.0 seconds.", "id": "https://hcraj.nic.in/hcraj/", "refs": ["body:rj-hc"], "since": "2026-12-29T12:32:36+05:30", "state": "error"}
 {"final_url": "https://highcourt.cg.gov.in/", "id": "https://highcourt.cg.gov.in/", "refs": ["body:cg-hc"], "since": "2026-10-17T11:38:05+05:30", "state": "ok", "status": 200, "title": "High Court of Chhattisgarh"}
 {"error": "DownloadConnectionRefusedError: Connection was refused by other side: 111: Connection refused.", "id": "https://highcourtchd.gov.in/", "refs": ["body:ch-phhc"], "since": "2026-10-17T11:55:09+05:30", "state": "error"}
@@ -341,7 +341,7 @@
 {"final_url": "https://www.canarabank.bank.in/", "id": "https://www.canarabank.bank.in/", "refs": ["body:in-canara"], "since": "2026-12-30T10:34:25+05:30", "state": "ok", "status": 202, "title": ""}
 {"final_url": "https://www.cbic.gov.in/", "id": "https://www.cbic.gov.in/", "refs": ["body:in-cbic"], "since": "2026-10-17T11:48:13+05:30", "state": "ok", "status": 200, "title": "CBIC – Home | Central Board of Indirect Taxes and Customs"}
 {"final_url": "https://www.cbse.gov.in/", "id": "https://www.cbse.gov.in/", "refs": ["body:in-cbse"], "since": "2026-10-17T11:48:14+05:30", "state": "ok", "status": 200, "title": "CBSE - Central Board of Secondary Education"}
-{"final_url": "https://www.ceed.iitb.ac.in/", "id": "https://www.ceed.iitb.ac.in/", "refs": ["exam:in-ceed"], "since": "2026-10-17T11:48:15+05:30", "state": "ok", "status": 200, "title": "CEED 2027"}
+{"final_url": "https://www.ceed.iitb.ac.in/", "id": "https://www.ceed.iitb.ac.in/", "refs": ["exam:in-ceed"], "since": "2027-01-02T10:50:05+05:30", "state": "error", "status": 502, "title": "502 Bad Gateway"}
 {"final_url": "https://celindia.co.in/", "id": "https://www.celindia.co.in/", "refs": ["body:in-cel"], "since": "2026-10-27T06:29:20+05:30", "state": "ok", "status": 200, "title": "Welcome to Central Electronics Limited - Central Electronics Limited"}
 {"final_url": "https://www.centacpuducherry.in/", "id": "https://www.centacpuducherry.in/", "refs": ["body:py-centac"], "since": "2026-10-17T11:48:17+05:30", "state": "ok", "status": 200, "title": "CENTAC - Govt. of Puducherry"}
 {"final_url": "https://www.cmi.ac.in/", "id": "https://www.cmi.ac.in/", "refs": ["body:in-cmi"], "since": "2026-10-17T11:48:20+05:30", "state": "ok", "status": 200, "title": "Chennai Mathematical Institute"}
@@ -422,6 +422,7 @@
 {"final_url": "https://www.newindia.co.in/", "id": "https://www.newindia.co.in/", "refs": ["body:in-niacl"], "since": "2026-10-17T11:50:30+05:30", "state": "ok", "status": 200, "title": ""}
 {"final_url": "https://www.nhpcindia.com/", "id": "https://www.nhpcindia.com/", "refs": ["body:in-nhpc"], "since": "2026-10-17T11:50:17+05:30", "state": "ok", "status": 200, "title": "होम - एनएचपीसी लिमिटेड"}
 {"final_url": "https://www.nid.edu/home.html", "id": "https://www.nid.edu/", "refs": ["body:in-nid"], "since": "2026-10-17T11:57:10+05:30", "state": "ok", "status": 200, "title": "National Institute of Design"}
+{"error": "DownloadTimeoutError: Getting https://www.nid.edu/home.html took longer than 30.0 seconds.", "id": "https://www.nid.edu/home.html", "refs": ["body:in-nid"], "since": "2027-01-02T10:51:50+05:30", "state": "error"}
 {"final_url": "https://www.nift.ac.in/", "id": "https://www.nift.ac.in/", "refs": ["body:in-nift"], "since": "2026-10-17T11:50:27+05:30", "state": "ok", "status": 200, "title": "Home | National Institute of Fashion Technology"}
 {"error": "DownloadTimeoutError: User timeout caused connection failure.", "id": "https://www.nios.ac.in/", "refs": ["body:in-nios"], "since": "2026-10-17T11:57:39+05:30", "state": "error"}
 {"final_url": "https://www.niser.ac.in/", "id": "https://www.niser.ac.in/", "refs": ["body:in-niser"], "since": "2026-10-24T06:16:09+05:30", "state": "ok", "status": 200, "title": "NISER"}
@@ -479,7 +480,7 @@
 {"final_url": "https://www.tgpsc.gov.in/", "id": "https://www.tgpsc.gov.in/", "refs": ["body:tg-tgpsc"], "since": "2026-12-24T10:15:09+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
 {"error": "IgnoreRequest: Forbidden by robots.txt", "id": "https://www.tifr.res.in/", "refs": ["body:in-tifr"], "since": "2026-10-17T11:53:42+05:30", "state": "error"}
 {"final_url": "https://www.tneaonline.org/", "id": "https://www.tneaonline.org/", "refs": ["body:tn-tnea"], "since": "2026-12-24T10:15:11+05:30", "state": "blocked", "status": 403, "title": "403 Forbidden"}
-{"final_url": "https://www.uceed.iitb.ac.in/", "id": "https://www.uceed.iitb.ac.in/", "refs": ["exam:in-uceed"], "since": "2026-10-17T11:53:47+05:30", "state": "ok", "status": 200, "title": "UCEED 2027"}
+{"final_url": "https://www.uceed.iitb.ac.in/", "id": "https://www.uceed.iitb.ac.in/", "refs": ["exam:in-uceed"], "since": "2027-01-02T10:51:10+05:30", "state": "error", "status": 502, "title": "502 Bad Gateway"}
 {"final_url": "https://www.uco.bank.in/en/", "id": "https://www.uco.bank.in/", "refs": ["body:in-uco"], "since": "2026-10-17T11:57:54+05:30", "state": "ok", "status": 200, "title": "Welcome to UCO Bank | Trusted Banking for Every Need"}
 {"error": "DownloadTimeoutError: Getting https://www.uco.bank.in/en/ took longer than 30.0 seconds.", "id": "https://www.uco.bank.in/en/", "refs": ["body:in-uco"], "since": "2027-01-01T10:48:09+05:30", "state": "error"}
 {"final_url": "https://www.ugc.gov.in/", "id": "https://www.ugc.gov.in/", "refs": ["body:in-ugc"], "since": "2026-10-17T11:53:48+05:30", "state": "ok", "status": 200, "title": "Welcome to UGC, New Delhi, India"}
