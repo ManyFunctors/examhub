@@ -1,0 +1,58 @@
+{
+ "schema": 6,
+ "notice": {
+  "id": "56cd0572e21125e273a2a3a157ca1879ce4399cf2b25d79fc0b58056b0a78c61",
+  "url": "https://keralapsc.gov.in/sites/default/files/2027-01/RL_379_2025_JCI_KKVIB.pdf",
+  "title": "2027, Featured Latest, Statewide JUNIOR CO-OPERATIVE INSPECTOR - STATEWIDE (Category No. 379/2025) in Kerala Khadi and Village Industries Board Ranked List No. : 01/2027/SS VI with effect from 01.01.2027. JUNIOR CO-OPERATIVE INSPECTOR - STATEWIDE (Category No. 379/2025) in Kerala Khadi and Village Industries Board Download 01-01-2027",
+  "body": "kl-kpsc",
+  "exam": "kl-kpsc-other",
+  "feed": "kl-kpsc/ranked-lists",
+  "published": "2027-01-01",
+  "doc_type": "other"
+ },
+ "document": {
+  "sha256": "a602a7271aabc4e794a7135c62d2fdb99ec90370287d18b1b8ca4ff4544f41af",
+  "bytes": 126523,
+  "pages": 8,
+  "chars": 15321,
+  "ocr": false,
+  "indic_share": 0.0,
+  "fetched": "2027-01-02T05:33:17+05:30"
+ },
+ "kind": "notice",
+ "dates": {
+  "registration_deadline": {
+   "date": "2027-01-15",
+   "evidence": "A period of 15 (Fifteen) days to apply for rechecking of Answer Scripts will be allowed to candidates with effect from the date on which the Ranked list is uploaded in the website of the Commission. (i.e. on or before 15.01.2027)",
+   "page": 7,
+   "from": "text"
+  },
+  "exam_date": {
+   "date": "2026-02-28",
+   "evidence": "Note: (7) The A part and B part of OMR scripts will be destroyed after completing 6 months period from the date of finalisation of last Ranked list included in the common test held on 28.02.2026 E - Ezhava/Thiyya/Billava, SC - Scheduled Cas",
+   "page": 8,
+   "from": "text"
+  }
+ },
+ "exam": {
+  "mode": {
+   "value": "OMR",
+   "page": 7
+  },
+  "negative_marking": {
+   "value": "Half of the marks assigned for each wrong answer",
+   "page": 1
+  }
+ },
+ "links": {
+  "other": [
+   "https://www.keralapsc.gov.in"
+  ]
+ },
+ "summary": {
+  "apply": {
+   "until": "2027-01-15"
+  },
+  "exam_date": "2026-02-28"
+ }
+}
